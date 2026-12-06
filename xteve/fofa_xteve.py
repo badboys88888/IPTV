@@ -25,6 +25,7 @@ TIMEOUT      = 10
 MAX_WORKERS  = 30
 MIN_CHANNELS = 5
 CACHE_HOURS  = 48
+USER_AGENT   = "VLC/3.0.20 LibVLC/3.0.20"  # 写入每条频道 EXTVLCOPT，源站要求 VLC UA
 # ──────────────────────────────────────────────────────
 
 
@@ -187,8 +188,16 @@ def expand_m3u(valid_by_country):
                     ch_added = 0
                     while i < len(lines):
                         line = lines[i].strip()
-                        if line.startswith("#EXTINF") and i + 1 < len(lines):
-                            ch_url = lines[i + 1].strip()
+                        if line.startswith("#EXTINF"):
+                            # 收集 EXTINF 与流地址之间的选项行（如源自带的 EXTVLCOPT）
+                            opts = []
+                            j = i + 1
+                            while j < len(lines) and lines[j].strip().startswith("#"):
+                                opt = lines[j].strip()
+                                if not opt.lower().startswith("#extvlcopt:http-user-agent"):
+                                    opts.append(opt)
+                                j += 1
+                            ch_url = lines[j].strip() if j < len(lines) else ""
                             if ch_url and not ch_url.startswith("#"):
                                 if ch_url not in seen_ch_urls:
                                     seen_ch_urls.add(ch_url)
@@ -197,10 +206,14 @@ def expand_m3u(valid_by_country):
                                         line = re.sub(r'group-title="[^"]*"', f'group-title="{country}"', line)
                                     else:
                                         line = line.rstrip() + f' group-title="{country}"'
-                                    out.write(f"{line}\n{ch_url}\n")
+                                    out.write(f"{line}\n")
+                                    out.write(f"#EXTVLCOPT:http-user-agent={USER_AGENT}\n")
+                                    for opt in opts:
+                                        out.write(f"{opt}\n")
+                                    out.write(f"{ch_url}\n")
                                     ch_added += 1
                                     total_channels += 1
-                                i += 2
+                                i = j + 1
                                 continue
                         i += 1
 
@@ -288,3 +301,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
