@@ -1,261 +1,261 @@
 input,proxyIP,portRemote,success,colo,responseTime,message,timestamp,error,raw,colo_value,location
-103.63.30.230:443,103.63.30.230,443,True,DFW,281,第1次验证有效ProxyIP,2026-12-06T09:22:09.232Z,,,DFW,Switzerland (CH)
-103.63.30.73:443,103.63.30.73,443,False,DFW,-1,无法通过ProxyIP访问Cloudflare,2026-12-06T09:22:08.746Z,,,DFW,Switzerland (CH)
-107.189.30.77:443,107.189.30.77,443,True,DFW,266,第1次验证有效ProxyIP,2026-12-06T09:22:09.725Z,,,DFW,Luxembourg (LU)
-107.189.7.124:2053,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:13.602Z,,,DFW,N/A
-132.243.161.155:2053,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:14.160Z,,,DFW,N/A
-132.243.162.182:8443,132.243.162.182,8443,False,DFW,-1,无法通过ProxyIP访问Cloudflare,2026-12-06T09:22:08.656Z,,,DFW,Switzerland (CH)
-140.238.209.8:443,140.238.209.8,443,True,DFW,260,第1次验证有效ProxyIP,2026-12-06T09:22:09.265Z,,,DFW,Switzerland (CH)
-141.227.139.175:443,141.227.139.175,443,True,DFW,255,第1次验证有效ProxyIP,2026-12-06T09:22:09.276Z,,,DFW,Switzerland (CH)
-141.227.139.82:443,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:08.243Z,,,DFW,N/A
-146.70.233.25:443,146.70.233.25,443,False,DFW,-1,无法通过ProxyIP访问Cloudflare,2026-12-06T09:22:09.010Z,,,DFW,Switzerland (CH)
-146.70.71.157:443,146.70.71.157,443,True,DFW,281,第1次验证有效ProxyIP,2026-12-06T09:22:09.178Z,,,DFW,Switzerland (CH)
-149.33.15.96:2053,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:08.485Z,,,DFW,N/A
-151.158.1.228:443,151.158.1.228,443,False,DFW,-1,无法通过ProxyIP访问Cloudflare,2026-12-06T09:22:09.206Z,,,DFW,Switzerland (CH)
-152.67.64.55:443,152.67.64.55,443,True,DFW,259,第1次验证有效ProxyIP,2026-12-06T09:22:08.429Z,,,DFW,Switzerland (CH)
-152.67.68.62:8443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:13.119Z,,,DFW,N/A
-152.67.84.47:443,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:08.224Z,,,DFW,N/A
-152.67.85.239:443,152.67.85.239,443,True,DFW,250,第1次验证有效ProxyIP,2026-12-06T09:22:08.473Z,,,DFW,Switzerland (CH)
-167.17.181.190:443,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:08.035Z,,,DFW,N/A
-167.17.181.45:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:12.952Z,,,DFW,N/A
-167.17.181.72:443,167.17.181.72,443,False,DFW,-1,无法通过ProxyIP访问Cloudflare,2026-12-06T09:22:08.091Z,,,DFW,Switzerland (CH)
-167.17.183.183:2083,167.17.183.183,2083,True,DFW,266,第1次验证有效ProxyIP,2026-12-06T09:22:10.571Z,,,DFW,Germany (DE)
-167.17.183.184:443,167.17.183.184,443,True,DFW,265,第1次验证有效ProxyIP,2026-12-06T09:22:09.681Z,,,DFW,Germany (DE)
-171.22.16.231:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:15.030Z,,,DFW,N/A
-171.22.16.237:443,171.22.16.237,443,True,DFW,262,第1次验证有效ProxyIP,2026-12-06T09:22:10.930Z,,,DFW,Switzerland (CH)
-171.22.16.238:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:14.366Z,,,DFW,N/A
-185.191.239.218:443,185.191.239.218,443,True,DFW,374,第1次验证有效ProxyIP,2026-12-06T09:22:10.842Z,,,DFW,Switzerland (CH)
-185.191.239.21:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:14.628Z,,,DFW,N/A
-185.195.69.119:2053,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:10.814Z,,,DFW,N/A
-185.195.69.119:8443,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:10.021Z,,,DFW,N/A
-185.195.69.158:443,185.195.69.158,443,True,DFW,273,第1次验证有效ProxyIP,2026-12-06T09:22:10.659Z,,,DFW,Switzerland (CH)
-185.195.69.200:8443,185.195.69.200,8443,True,DFW,273,第1次验证有效ProxyIP,2026-12-06T09:22:10.756Z,,,DFW,Switzerland (CH)
-185.195.69.209:2053,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:09.909Z,,,DFW,N/A
-185.195.69.64:443,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:10.912Z,,,DFW,N/A
-185.195.69.72:443,185.195.69.72,443,True,DFW,268,第1次验证有效ProxyIP,2026-12-06T09:22:11.480Z,,,DFW,Switzerland (CH)
-185.237.225.47:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:15.776Z,,,DFW,N/A
-186.190.215.78:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:16.412Z,,,DFW,N/A
-193.108.54.86:443,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:12.571Z,,,DFW,N/A
-194.156.102.142:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:16.189Z,,,DFW,N/A
-194.246.118.199:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:15.868Z,,,DFW,N/A
-194.87.178.222:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:17.589Z,,,DFW,N/A
-194.87.18.208:443,194.87.18.208,443,False,DFW,-1,无法通过ProxyIP访问Cloudflare,2026-12-06T09:22:12.256Z,,,DFW,Switzerland (CH)
-194.87.18.92:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:16.535Z,,,DFW,N/A
-199.68.196.119:443,199.68.196.119,443,False,DFW,-1,无法通过ProxyIP访问Cloudflare,2026-12-06T09:22:11.832Z,,,DFW,Switzerland (CH)
-199.68.196.180:443,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:12.530Z,,,DFW,N/A
-199.68.196.28:443,199.68.196.28,443,True,DFW,274,第1次验证有效ProxyIP,2026-12-06T09:22:12.579Z,,,DFW,Switzerland (CH)
-213.176.18.108:443,213.176.18.108,443,True,DFW,259,第1次验证有效ProxyIP,2026-12-06T09:22:13.338Z,,,DFW,Switzerland (CH)
-213.176.18.42:443,213.176.18.42,443,True,DFW,5274,第3次验证有效ProxyIP,2026-12-06T09:22:19.176Z,,,DFW,Switzerland (CH)
-38.180.84.40:443,38.180.84.40,443,True,DFW,319,第1次验证有效ProxyIP,2026-12-06T09:22:14.522Z,,,DFW,Switzerland (CH)
-38.180.84.86:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:18.314Z,,,DFW,N/A
-38.180.85.203:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:18.271Z,,,DFW,N/A
-38.244.145.50:443,38.244.145.50,443,False,DFW,-1,无法通过ProxyIP访问Cloudflare,2026-12-06T09:22:13.806Z,,,DFW,Switzerland (CH)
-45.128.52.237:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:18.923Z,,,DFW,N/A
-45.143.200.135:443,45.143.200.135,443,False,DFW,-1,无法通过ProxyIP访问Cloudflare,2026-12-06T09:22:13.943Z,,,DFW,Switzerland (CH)
-45.143.200.141:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:18.782Z,,,DFW,N/A
-45.143.200.211:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:19.306Z,,,DFW,N/A
-45.143.200.245:443,45.143.200.245,443,False,DFW,-1,无法通过ProxyIP访问Cloudflare,2026-12-06T09:22:15.357Z,,,DFW,Switzerland (CH)
-45.143.200.68:8443,45.143.200.68,8443,False,DFW,-1,无法通过ProxyIP访问Cloudflare,2026-12-06T09:22:14.822Z,,,DFW,Switzerland (CH)
-45.143.200.82:443,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:15.209Z,,,DFW,N/A
-45.148.102.20:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:20.266Z,,,DFW,N/A
-45.148.102.244:443,45.148.102.244,443,True,DFW,262,第1次验证有效ProxyIP,2026-12-06T09:22:15.951Z,,,DFW,Seychelles (SC)
-45.148.102.70:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:21.147Z,,,DFW,N/A
-45.148.118.116:443,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:15.453Z,,,DFW,N/A
-45.59.113.66:8443,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:16.202Z,,,DFW,N/A
-45.59.114.151:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:21.156Z,,,DFW,N/A
-45.59.114.66:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:22.108Z,,,DFW,N/A
-45.59.114.66:8443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:21.160Z,,,DFW,N/A
-45.59.117.151:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:22.080Z,,,DFW,N/A
-45.59.117.171:443,45.59.117.171,443,True,DFW,282,第1次验证有效ProxyIP,2026-12-06T09:22:17.855Z,,,DFW,Switzerland (CH)
-45.59.122.134:8443,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:17.844Z,,,DFW,N/A
-45.59.122.195:443,45.59.122.195,443,False,DFW,-1,无法通过ProxyIP访问Cloudflare,2026-12-06T09:22:17.178Z,,,DFW,Switzerland (CH)
-45.59.122.215:443,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:16.932Z,,,DFW,N/A
-45.59.122.224:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:21.893Z,,,DFW,N/A
-45.59.123.139:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:23.041Z,,,DFW,N/A
-45.59.123.147:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:23.464Z,,,DFW,N/A
-45.59.124.133:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:22.976Z,,,DFW,N/A
-45.59.124.177:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:24.054Z,,,DFW,N/A
-45.59.124.39:443,45.59.124.39,443,True,DFW,265,第1次验证有效ProxyIP,2026-12-06T09:22:19.618Z,,,DFW,Switzerland (CH)
-45.59.124.93:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:23.707Z,,,DFW,N/A
-45.59.125.125:8443,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:18.553Z,,,DFW,N/A
-45.59.125.228:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:24.010Z,,,DFW,N/A
-45.59.125.242:443,45.59.125.242,443,False,DFW,-1,无法通过ProxyIP访问Cloudflare,2026-12-06T09:22:19.889Z,,,DFW,Switzerland (CH)
-45.90.57.139:8443,45.90.57.139,8443,False,DFW,-1,无法通过ProxyIP访问Cloudflare,2026-12-06T09:22:19.474Z,,,DFW,Switzerland (CH)
-45.90.59.186:443,45.90.59.186,443,True,DFW,252,第1次验证有效ProxyIP,2026-12-06T09:22:20.293Z,,,DFW,Switzerland (CH)
-45.90.59.18:443,45.90.59.18,443,True,DFW,253,第1次验证有效ProxyIP,2026-12-06T09:22:21.135Z,,,DFW,Switzerland (CH)
-45.95.232.18:2053,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:25.584Z,,,DFW,N/A
-45.95.232.18:8443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:26.147Z,,,DFW,N/A
-5.182.36.39:443,5.182.36.39,443,False,DFW,-1,无法通过ProxyIP访问Cloudflare,2026-12-06T09:22:20.613Z,,,DFW,Russia (RU)
-62.113.106.85:8443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:26.328Z,,,DFW,N/A
-79.132.141.152:443,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:22.013Z,,,DFW,N/A
-79.132.141.165:8443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:26.222Z,,,DFW,N/A
-79.132.141.205:8443,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:21.278Z,,,DFW,N/A
-79.132.141.96:443,79.132.141.96,443,False,DFW,-1,无法通过ProxyIP访问Cloudflare,2026-12-06T09:22:22.285Z,,,DFW,Switzerland (CH)
-80.68.159.75:443,80.68.159.75,443,False,DFW,-1,无法通过ProxyIP访问Cloudflare,2026-12-06T09:22:22.291Z,,,DFW,Switzerland (CH)
-82.38.139.218:8443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:26.950Z,,,DFW,N/A
-82.38.139.231:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:27.336Z,,,DFW,N/A
-82.38.64.162:443,82.38.64.162,443,False,DFW,-1,无法通过ProxyIP访问Cloudflare,2026-12-06T09:22:22.686Z,,,DFW,Switzerland (CH)
-82.38.64.166:443,82.38.64.166,443,False,DFW,-1,无法通过ProxyIP访问Cloudflare,2026-12-06T09:22:23.000Z,,,DFW,Switzerland (CH)
-83.228.193.108:443,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:25.386Z,,,DFW,N/A
-83.228.193.177:443,83.228.193.177,443,True,DFW,252,第1次验证有效ProxyIP,2026-12-06T09:22:23.959Z,,,DFW,Switzerland (CH)
-83.228.193.177:8443,83.228.193.177,8443,True,DFW,249,第1次验证有效ProxyIP,2026-12-06T09:22:24.205Z,,,DFW,Switzerland (CH)
-83.228.193.188:443,83.228.193.188,443,True,DFW,251,第1次验证有效ProxyIP,2026-12-06T09:22:24.607Z,,,DFW,Switzerland (CH)
-83.228.193.188:8443,83.228.193.188,8443,True,DFW,249,第1次验证有效ProxyIP,2026-12-06T09:22:24.209Z,,,DFW,Switzerland (CH)
-83.228.193.229:443,83.228.193.229,443,True,DFW,251,第1次验证有效ProxyIP,2026-12-06T09:22:24.575Z,,,DFW,Switzerland (CH)
-83.228.193.229:8443,83.228.193.229,8443,True,DFW,250,第1次验证有效ProxyIP,2026-12-06T09:22:25.202Z,,,DFW,Switzerland (CH)
-83.228.198.53:443,83.228.198.53,443,True,DFW,249,第1次验证有效ProxyIP,2026-12-06T09:22:24.608Z,,,DFW,Switzerland (CH)
-83.228.207.179:443,83.228.207.179,443,True,DFW,311,第1次验证有效ProxyIP,2026-12-06T09:22:25.013Z,,,DFW,Switzerland (CH)
-83.228.217.38:8443,83.228.217.38,8443,True,DFW,252,第1次验证有效ProxyIP,2026-12-06T09:22:24.845Z,,,DFW,Switzerland (CH)
-83.228.222.61:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:29.731Z,,,DFW,N/A
-83.228.242.220:443,83.228.242.220,443,True,DFW,257,第1次验证有效ProxyIP,2026-12-06T09:22:25.796Z,,,DFW,Switzerland (CH)
-84.234.16.169:443,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:26.043Z,,,DFW,N/A
-84.234.16.169:8443,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:25.527Z,,,DFW,N/A
-84.234.16.226:8443,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:25.774Z,,,DFW,N/A
-84.234.17.132:443,84.234.17.132,443,True,DFW,255,第1次验证有效ProxyIP,2026-12-06T09:22:25.668Z,,,DFW,Switzerland (CH)
-84.234.17.132:8443,84.234.17.132,8443,True,DFW,266,第1次验证有效ProxyIP,2026-12-06T09:22:26.789Z,,,DFW,Switzerland (CH)
-84.234.17.85:443,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:29.547Z,,,DFW,N/A
-85.4.221.234:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:30.870Z,,,DFW,N/A
-86.106.84.24:2083,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:31.036Z,,,DFW,N/A
-87.120.222.168:443,87.120.222.168,443,True,DFW,1672,第2次验证有效ProxyIP,2026-12-06T09:22:29.758Z,,,DFW,Switzerland (CH)
-87.120.222.188:443,87.120.222.188,443,False,DFW,-1,无法通过ProxyIP访问Cloudflare,2026-12-06T09:22:27.108Z,,,DFW,Switzerland (CH)
-87.120.222.207:443,87.120.222.207,443,True,DFW,263,第1次验证有效ProxyIP,2026-12-06T09:22:27.137Z,,,DFW,Switzerland (CH)
-87.120.222.63:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:30.935Z,,,DFW,N/A
-91.192.102.155:8443,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:28.696Z,,,DFW,N/A
-91.192.102.170:2053,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:29.484Z,,,DFW,N/A
-91.192.102.170:8443,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:29.484Z,,,DFW,N/A
-91.192.102.55:443,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:29.612Z,,,DFW,N/A
-91.245.225.17:443,91.245.225.17,443,True,DFW,273,第1次验证有效ProxyIP,2026-12-06T09:22:28.292Z,,,DFW,Switzerland (CH)
-91.245.225.69:443,91.245.225.69,443,True,DFW,275,第1次验证有效ProxyIP,2026-12-06T09:22:27.992Z,,,DFW,Switzerland (CH)
-91.245.225.79:2053,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:32.397Z,,,DFW,N/A
-91.245.225.79:8443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:32.926Z,,,DFW,N/A
-91.90.193.138:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:32.756Z,,,DFW,N/A
-91.90.193.19:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:32.763Z,,,DFW,N/A
-91.90.193.24:443,91.90.193.24,443,False,DFW,-1,无法通过ProxyIP访问Cloudflare,2026-12-06T09:22:28.547Z,,,DFW,Switzerland (CH)
-91.90.193.54:443,91.90.193.54,443,False,DFW,-1,无法通过ProxyIP访问Cloudflare,2026-12-06T09:22:28.776Z,,,DFW,Switzerland (CH)
-91.90.193.54:8443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:33.883Z,,,DFW,N/A
-94.131.12.15:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:34.111Z,,,DFW,N/A
-94.131.3.151:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:34.731Z,,,DFW,N/A
-94.131.3.152:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:34.352Z,,,DFW,N/A
-94.131.3.156:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:35.223Z,,,DFW,N/A
-94.131.3.4:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:35.656Z,,,DFW,N/A
-103.137.63.227:8443,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:32.343Z,,,DFW,N/A
-114.33.57.170:443,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:33.387Z,,,DFW,N/A
-125.228.236.138:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:36.235Z,,,DFW,N/A
-185.248.184.201:2053,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:31.006Z,,,DFW,N/A
-220.135.92.105:2087,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:36.080Z,,,DFW,N/A
-223.165.4.124:2053,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:32.685Z,,,DFW,N/A
-223.165.4.124:8443,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:32.712Z,,,DFW,N/A
-223.165.4.57:443,223.165.4.57,443,False,DFW,-1,无法通过ProxyIP访问Cloudflare,2026-12-06T09:22:32.011Z,,,DFW,Taiwan (TW)
-114.204.41.241:30003,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:34.223Z,,,DFW,N/A
-114.33.57.170:443,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:33.388Z,,,DFW,N/A
-118.217.122.70:37215,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:36.871Z,,,DFW,N/A
-119.195.168.105:13666,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:37.989Z,,,DFW,N/A
-119.197.75.101:37777,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:38.864Z,,,DFW,N/A
-119.205.235.58:443,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:33.712Z,,,DFW,N/A
-119.237.21.220:12345,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:38.701Z,,,DFW,N/A
-121.144.80.128:10291,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:34.115Z,,,DFW,N/A
-121.151.76.196:11965,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:39.307Z,,,DFW,N/A
-121.176.214.32:15001,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:38.920Z,,,DFW,N/A
-121.178.83.161:32409,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:39.347Z,,,DFW,N/A
-121.180.172.11:11002,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:39.828Z,,,DFW,N/A
-122.116.216.90:995,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:35.143Z,,,DFW,N/A
-124.13.145.248:10443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:39.414Z,,,DFW,N/A
-125.138.18.69:17249,125.138.18.69,17249,True,DFW,343,第1次验证有效ProxyIP,2026-12-06T09:22:35.275Z,,,DFW,South Korea (KR)
-126.220.82.161:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:39.929Z,,,DFW,N/A
-129.146.137.214:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:39.990Z,,,DFW,N/A
-129.146.196.8:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:40.560Z,,,DFW,N/A
-129.146.242.248:443,129.146.242.248,443,True,DFW,124,第1次验证有效ProxyIP,2026-12-06T09:22:35.967Z,,,DFW,United States (US)
-129.150.46.253:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:40.878Z,,,DFW,N/A
-129.150.48.17:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:42.096Z,,,DFW,N/A
-129.153.203.157:20000,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:41.515Z,,,DFW,N/A
-129.80.111.1:8443,129.80.111.1,8443,True,DFW,80,第1次验证有效ProxyIP,2026-12-06T09:22:37.242Z,,,DFW,United States (US)
-13.229.181.115:18246,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:41.325Z,,,DFW,N/A
-130.162.130.105:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:42.681Z,,,DFW,N/A
-130.162.131.60:9,130.162.131.60,9,True,DFW,337,第1次验证有效ProxyIP,2026-12-06T09:22:38.694Z,,,DFW,South Korea (KR)
-130.61.12.163:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:42.754Z,,,DFW,N/A
-130.61.48.18:443,130.61.48.18,443,True,DFW,255,第1次验证有效ProxyIP,2026-12-06T09:22:39.281Z,,,DFW,Germany (DE)
-132.145.77.22:8000,132.145.77.22,8000,True,DFW,276,第1次验证有效ProxyIP,2026-12-06T09:22:39.606Z,,,DFW,United Kingdom (GB)
-136.117.27.103:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:43.518Z,,,DFW,N/A
-137.131.4.105:443,137.131.4.105,443,False,DFW,-1,无法通过ProxyIP访问Cloudflare,2026-12-06T09:22:39.447Z,,,DFW,United States (US)
-138.2.88.192:8443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:44.363Z,,,DFW,N/A
-140.245.101.81:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:44.614Z,,,DFW,N/A
-140.245.86.172:443,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:40.181Z,,,DFW,N/A
-141.144.233.231:993,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:45.698Z,,,DFW,N/A
-141.147.85.167:8443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:45.004Z,,,DFW,N/A
-141.148.155.60:443,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:41.129Z,,,DFW,N/A
-143.47.237.199:8443,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:40.385Z,,,DFW,N/A
-144.24.155.126:4443,144.24.155.126,4443,True,DFW,591,第1次验证有效ProxyIP,2026-12-06T09:22:42.352Z,,,DFW,India (IN)
-146.235.16.191:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:45.184Z,,,DFW,N/A
-146.235.208.188:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:45.723Z,,,DFW,N/A
-146.235.59.153:8443,146.235.59.153,8443,True,DFW,291,第1次验证有效ProxyIP,2026-12-06T09:22:41.598Z,,,DFW,Brazil (BR)
-146.56.138.33:10443,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:40.697Z,,,DFW,N/A
-147.224.58.153:443,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:41.768Z,,,DFW,N/A
-150.230.41.59:443,150.230.41.59,443,True,DFW,91,第1次验证有效ProxyIP,2026-12-06T09:22:42.683Z,,,DFW,United States (US)
-152.67.125.174:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:47.479Z,,,DFW,N/A
-152.67.68.62:8443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:46.828Z,,,DFW,N/A
-158.101.139.31:7000,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:41.964Z,,,DFW,N/A
-158.101.190.78:443,158.101.190.78,443,True,DFW,272,第1次验证有效ProxyIP,2026-12-06T09:22:43.428Z,,,DFW,Germany (DE)
-158.101.7.107:443,158.101.7.107,443,True,DFW,149,第1次验证有效ProxyIP,2026-12-06T09:22:42.936Z,,,DFW,United States (US)
-161.153.21.107:443,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:42.368Z,,,DFW,N/A
-161.33.197.118:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:48.249Z,,,DFW,N/A
-161.33.3.222:443,161.33.3.222,443,False,DFW,-1,无法通过ProxyIP访问Cloudflare,2026-12-06T09:22:43.657Z,,,DFW,Japan (JP)
-162.230.251.4:443,162.230.251.4,443,True,DFW,83,第1次验证有效ProxyIP,2026-12-06T09:22:43.786Z,,,DFW,United States (US)
-165.1.66.231:443,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:42.820Z,,,DFW,N/A
-170.9.21.102:40000,170.9.21.102,40000,True,DFW,89,第1次验证有效ProxyIP,2026-12-06T09:22:44.133Z,,,DFW,United States (US)
-173.70.8.178:8443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:47.980Z,,,DFW,N/A
-175.208.111.195:50001,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:49.022Z,,,DFW,N/A
-178.198.243.225:40000,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:48.241Z,,,DFW,N/A
-178.198.243.225:40001,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:49.204Z,,,DFW,N/A
-178.198.243.225:40089,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:49.800Z,,,DFW,N/A
-178.198.243.225:40091,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:49.071Z,,,DFW,N/A
-183.104.5.134:26214,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:50.425Z,,,DFW,N/A
-192.18.136.255:443,192.18.136.255,443,True,DFW,86,第1次验证有效ProxyIP,2026-12-06T09:22:44.370Z,,,DFW,United States (US)
-192.9.159.222:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:49.945Z,,,DFW,N/A
-193.122.108.223:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:49.780Z,,,DFW,N/A
-193.122.154.82:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:50.812Z,,,DFW,N/A
-202.184.108.239:8443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:50.661Z,,,DFW,N/A
-207.211.157.214:443,207.211.157.214,443,True,DFW,403,第1次验证有效ProxyIP,2026-12-06T09:22:46.876Z,,,DFW,Australia (AU)
-210.61.201.195:10076,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:46.147Z,,,DFW,N/A
-210.61.201.196:10076,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:50.682Z,,,DFW,N/A
-211.104.99.209:32828,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:51.302Z,,,DFW,N/A
-211.184.99.67:10389,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:47.396Z,,,DFW,N/A
-216.36.127.148:52772,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:47.448Z,,,DFW,N/A
-218.208.125.60:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:52.561Z,,,DFW,N/A
-218.255.90.74:8081,218.255.90.74,8081,True,DFW,532,第1次验证有效ProxyIP,2026-12-06T09:22:49.124Z,,,DFW,Hong Kong (HK)
-218.55.175.15:10250,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:53.366Z,,,DFW,N/A
-219.77.26.53:20002,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:54.337Z,,,DFW,N/A
-220.118.83.101:60004,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:53.930Z,,,DFW,N/A
-221.147.196.150:18810,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:48.670Z,,,DFW,N/A
-221.151.204.241:38520,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:54.231Z,,,DFW,N/A
-221.152.242.211:24937,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:54.135Z,,,DFW,N/A
-221.157.12.225:10003,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:54.179Z,,,DFW,N/A
-222.110.16.126:32768,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:55.094Z,,,DFW,N/A
-222.117.231.32:38241,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:54.940Z,,,DFW,N/A
-222.96.225.202:20201,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:54.784Z,,,DFW,N/A
-34.15.140.53:80,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:55.272Z,,,DFW,N/A
-34.159.197.21:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:54.823Z,,,DFW,N/A
-34.159.197.21:8443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:56.777Z,,,DFW,N/A
-35.194.248.70:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:56.730Z,,,DFW,N/A
-35.197.23.75:443,35.197.23.75,443,False,DFW,-1,第4次重试失败: 第4次重试：未收到任何响应数据,2026-12-06T09:22:53.317Z,,,DFW, (GOOGLE)
-35.230.79.26:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:56.235Z,,,DFW,N/A
-36.232.84.91:8443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:56.667Z,,,DFW,N/A
-40.233.68.138:443,40.233.68.138,443,True,DFW,75,第1次验证有效ProxyIP,2026-12-06T09:22:52.268Z,,,DFW,Canada (CA)
-47.178.17.219:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:57.139Z,,,DFW,N/A
-58.230.174.87:12000,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:57.036Z,,,DFW,N/A
-59.0.58.42:12238,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:53.140Z,,,DFW,N/A
-59.10.176.213:10243,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:59.460Z,,,DFW,N/A
-60.248.139.106:11017,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:54.932Z,,,DFW,N/A
-64.110.81.226:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:22:58.867Z,,,DFW,N/A
-64.110.86.221:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:23:00.004Z,,,DFW,N/A
-66.253.7.79:443,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:54.956Z,,,DFW,N/A
-67.150.153.55:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:23:00.918Z,,,DFW,N/A
-67.160.245.225:443,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:58.719Z,,,DFW,N/A
-69.143.174.201:8443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:23:00.931Z,,,DFW,N/A
-70.39.194.17:52069,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:56.286Z,,,DFW,N/A
-73.60.177.89:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:23:01.550Z,,,DFW,N/A
-81.102.249.85:8443,81.102.249.85,8443,True,DFW,313,第1次验证有效ProxyIP,2026-12-06T09:22:56.919Z,,,DFW,United Kingdom (GB)
-81.102.249.85:8444,81.102.249.85,8444,True,DFW,314,第1次验证有效ProxyIP,2026-12-06T09:22:56.942Z,,,DFW,United Kingdom (GB)
-84.235.160.223:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:23:00.891Z,,,DFW,N/A
-85.4.221.234:443,-1,-1,False,DFW,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-06T09:23:01.240Z,,,DFW,N/A
-86.53.181.13:443,-1,-1,False,DFW,-1,Stream was cancelled.,2026-12-06T09:22:56.235Z,,,DFW,N/A
-89.168.110.240:443,89.168.110.240,443,False,DFW,-1,无法通过ProxyIP访问Cloudflare,2026-12-06T09:22:57.059Z,,,DFW,Germany (DE)
+103.63.30.230:443,103.63.30.230,443,True,ORD,315,第1次验证有效ProxyIP,2026-12-07T10:25:57.425Z,,,ORD,Switzerland (CH)
+103.63.30.73:443,103.63.30.73,443,False,ORD,-1,无法通过ProxyIP访问Cloudflare,2026-12-07T10:25:57.285Z,,,ORD,Switzerland (CH)
+107.189.30.77:443,107.189.30.77,443,True,ORD,235,第1次验证有效ProxyIP,2026-12-07T10:25:57.755Z,,,ORD,Luxembourg (LU)
+107.189.7.124:2053,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:01.753Z,,,ORD,N/A
+132.243.161.155:2053,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:01.680Z,,,ORD,N/A
+132.243.162.182:8443,132.243.162.182,8443,False,ORD,-1,无法通过ProxyIP访问Cloudflare,2026-12-07T10:25:57.058Z,,,ORD,Switzerland (CH)
+140.238.209.8:443,140.238.209.8,443,True,ORD,218,第1次验证有效ProxyIP,2026-12-07T10:25:57.808Z,,,ORD,Switzerland (CH)
+141.227.139.175:443,141.227.139.175,443,True,ORD,231,第1次验证有效ProxyIP,2026-12-07T10:25:57.383Z,,,ORD,Switzerland (CH)
+141.227.139.82:443,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:25:57.061Z,,,ORD,N/A
+146.70.233.25:443,146.70.233.25,443,False,ORD,-1,无法通过ProxyIP访问Cloudflare,2026-12-07T10:25:56.559Z,,,ORD,Switzerland (CH)
+146.70.71.157:443,146.70.71.157,443,True,ORD,241,第1次验证有效ProxyIP,2026-12-07T10:25:57.790Z,,,ORD,Switzerland (CH)
+149.33.15.96:2053,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:25:57.008Z,,,ORD,N/A
+151.158.1.228:443,151.158.1.228,443,False,ORD,-1,无法通过ProxyIP访问Cloudflare,2026-12-07T10:25:56.591Z,,,ORD,Switzerland (CH)
+152.67.64.55:443,152.67.64.55,443,True,ORD,218,第1次验证有效ProxyIP,2026-12-07T10:25:56.842Z,,,ORD,Switzerland (CH)
+152.67.68.62:8443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:01.451Z,,,ORD,N/A
+152.67.84.47:443,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:25:57.283Z,,,ORD,N/A
+152.67.85.239:443,152.67.85.239,443,True,ORD,226,第1次验证有效ProxyIP,2026-12-07T10:25:56.732Z,,,ORD,Switzerland (CH)
+167.17.181.190:443,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:25:56.359Z,,,ORD,N/A
+167.17.181.45:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:01.776Z,,,ORD,N/A
+167.17.181.72:443,167.17.181.72,443,False,ORD,-1,无法通过ProxyIP访问Cloudflare,2026-12-07T10:25:56.490Z,,,ORD,Switzerland (CH)
+167.17.183.183:2083,167.17.183.183,2083,True,ORD,230,第1次验证有效ProxyIP,2026-12-07T10:25:58.782Z,,,ORD,Germany (DE)
+167.17.183.184:443,167.17.183.184,443,True,ORD,452,第1次验证有效ProxyIP,2026-12-07T10:25:59.260Z,,,ORD,Germany (DE)
+171.22.16.231:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:03.102Z,,,ORD,N/A
+171.22.16.237:443,171.22.16.237,443,True,ORD,226,第1次验证有效ProxyIP,2026-12-07T10:25:58.355Z,,,ORD,Switzerland (CH)
+171.22.16.238:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:02.465Z,,,ORD,N/A
+185.191.239.218:443,185.191.239.218,443,True,ORD,303,第1次验证有效ProxyIP,2026-12-07T10:25:58.370Z,,,ORD,Switzerland (CH)
+185.191.239.21:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:03.756Z,,,ORD,N/A
+185.195.69.119:2053,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:25:57.903Z,,,ORD,N/A
+185.195.69.119:8443,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:25:57.710Z,,,ORD,N/A
+185.195.69.158:443,185.195.69.158,443,True,ORD,535,第1次验证有效ProxyIP,2026-12-07T10:25:59.983Z,,,ORD,Switzerland (CH)
+185.195.69.200:8443,185.195.69.200,8443,True,ORD,230,第1次验证有效ProxyIP,2026-12-07T10:25:59.460Z,,,ORD,Switzerland (CH)
+185.195.69.209:2053,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:25:58.248Z,,,ORD,N/A
+185.195.69.64:443,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:25:59.004Z,,,ORD,N/A
+185.195.69.72:443,185.195.69.72,443,True,ORD,239,第1次验证有效ProxyIP,2026-12-07T10:25:58.839Z,,,ORD,Switzerland (CH)
+185.237.225.47:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:03.916Z,,,ORD,N/A
+186.190.215.78:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:04.294Z,,,ORD,N/A
+193.108.54.86:443,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:01.588Z,,,ORD,N/A
+194.156.102.142:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:04.802Z,,,ORD,N/A
+194.246.118.199:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:04.837Z,,,ORD,N/A
+194.87.178.222:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:04.865Z,,,ORD,N/A
+194.87.18.208:443,194.87.18.208,443,False,ORD,-1,无法通过ProxyIP访问Cloudflare,2026-12-07T10:26:00.212Z,,,ORD,Switzerland (CH)
+194.87.18.92:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:04.607Z,,,ORD,N/A
+199.68.196.119:443,199.68.196.119,443,False,ORD,-1,无法通过ProxyIP访问Cloudflare,2026-12-07T10:26:00.081Z,,,ORD,Switzerland (CH)
+199.68.196.180:443,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:00.415Z,,,ORD,N/A
+199.68.196.28:443,199.68.196.28,443,True,ORD,230,第1次验证有效ProxyIP,2026-12-07T10:26:01.389Z,,,ORD,Switzerland (CH)
+213.176.18.108:443,213.176.18.108,443,True,ORD,234,第1次验证有效ProxyIP,2026-12-07T10:26:02.951Z,,,ORD,Switzerland (CH)
+213.176.18.42:443,213.176.18.42,443,True,ORD,220,第1次验证有效ProxyIP,2026-12-07T10:26:01.857Z,,,ORD,Switzerland (CH)
+38.180.84.40:443,38.180.84.40,443,True,ORD,275,第1次验证有效ProxyIP,2026-12-07T10:26:01.521Z,,,ORD,Switzerland (CH)
+38.180.84.86:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:05.901Z,,,ORD,N/A
+38.180.85.203:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:06.042Z,,,ORD,N/A
+38.244.145.50:443,38.244.145.50,443,False,ORD,-1,无法通过ProxyIP访问Cloudflare,2026-12-07T10:26:02.846Z,,,ORD,Switzerland (CH)
+45.128.52.237:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:07.034Z,,,ORD,N/A
+45.143.200.135:443,45.143.200.135,443,False,ORD,-1,无法通过ProxyIP访问Cloudflare,2026-12-07T10:26:03.093Z,,,ORD,Switzerland (CH)
+45.143.200.141:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:07.778Z,,,ORD,N/A
+45.143.200.211:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:07.952Z,,,ORD,N/A
+45.143.200.245:443,45.143.200.245,443,False,ORD,-1,无法通过ProxyIP访问Cloudflare,2026-12-07T10:26:03.734Z,,,ORD,Switzerland (CH)
+45.143.200.68:8443,45.143.200.68,8443,False,ORD,-1,无法通过ProxyIP访问Cloudflare,2026-12-07T10:26:03.653Z,,,ORD,Switzerland (CH)
+45.143.200.82:443,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:02.859Z,,,ORD,N/A
+45.148.102.20:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:08.128Z,,,ORD,N/A
+45.148.102.244:443,45.148.102.244,443,True,ORD,226,第1次验证有效ProxyIP,2026-12-07T10:26:04.763Z,,,ORD,Seychelles (SC)
+45.148.102.70:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:09.361Z,,,ORD,N/A
+45.148.118.116:443,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:03.769Z,,,ORD,N/A
+45.59.113.66:8443,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:04.820Z,,,ORD,N/A
+45.59.114.151:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:09.722Z,,,ORD,N/A
+45.59.114.66:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:09.394Z,,,ORD,N/A
+45.59.114.66:8443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:09.667Z,,,ORD,N/A
+45.59.117.151:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:10.598Z,,,ORD,N/A
+45.59.117.171:443,45.59.117.171,443,True,ORD,231,第1次验证有效ProxyIP,2026-12-07T10:26:05.419Z,,,ORD,Switzerland (CH)
+45.59.122.134:8443,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:05.784Z,,,ORD,N/A
+45.59.122.195:443,45.59.122.195,443,False,ORD,-1,无法通过ProxyIP访问Cloudflare,2026-12-07T10:26:06.378Z,,,ORD,Switzerland (CH)
+45.59.122.215:443,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:06.276Z,,,ORD,N/A
+45.59.122.224:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:11.267Z,,,ORD,N/A
+45.59.123.139:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:11.777Z,,,ORD,N/A
+45.59.123.147:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:10.482Z,,,ORD,N/A
+45.59.124.133:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:11.250Z,,,ORD,N/A
+45.59.124.177:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:11.658Z,,,ORD,N/A
+45.59.124.39:443,45.59.124.39,443,True,ORD,225,第1次验证有效ProxyIP,2026-12-07T10:26:07.652Z,,,ORD,Switzerland (CH)
+45.59.124.93:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:11.813Z,,,ORD,N/A
+45.59.125.125:8443,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:06.763Z,,,ORD,N/A
+45.59.125.228:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:12.876Z,,,ORD,N/A
+45.59.125.242:443,45.59.125.242,443,False,ORD,-1,无法通过ProxyIP访问Cloudflare,2026-12-07T10:26:07.604Z,,,ORD,Switzerland (CH)
+45.90.57.139:8443,45.90.57.139,8443,False,ORD,-1,无法通过ProxyIP访问Cloudflare,2026-12-07T10:26:07.382Z,,,ORD,Switzerland (CH)
+45.90.59.186:443,45.90.59.186,443,True,ORD,237,第1次验证有效ProxyIP,2026-12-07T10:26:08.061Z,,,ORD,Switzerland (CH)
+45.90.59.18:443,45.90.59.18,443,True,ORD,208,第1次验证有效ProxyIP,2026-12-07T10:26:08.190Z,,,ORD,Switzerland (CH)
+45.95.232.18:2053,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:13.984Z,,,ORD,N/A
+45.95.232.18:8443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:14.447Z,,,ORD,N/A
+5.182.36.39:443,5.182.36.39,443,False,ORD,-1,无法通过ProxyIP访问Cloudflare,2026-12-07T10:26:09.785Z,,,ORD,Russia (RU)
+62.113.106.85:8443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:14.523Z,,,ORD,N/A
+79.132.141.152:443,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:08.813Z,,,ORD,N/A
+79.132.141.165:8443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:14.774Z,,,ORD,N/A
+79.132.141.205:8443,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:09.368Z,,,ORD,N/A
+79.132.141.96:443,79.132.141.96,443,False,ORD,-1,无法通过ProxyIP访问Cloudflare,2026-12-07T10:26:09.691Z,,,ORD,Switzerland (CH)
+80.68.159.75:443,80.68.159.75,443,False,ORD,-1,无法通过ProxyIP访问Cloudflare,2026-12-07T10:26:11.058Z,,,ORD,Switzerland (CH)
+82.38.139.218:8443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:15.045Z,,,ORD,N/A
+82.38.139.231:443,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:10.684Z,,,ORD,N/A
+82.38.64.162:443,82.38.64.162,443,False,ORD,-1,无法通过ProxyIP访问Cloudflare,2026-12-07T10:26:11.562Z,,,ORD,Switzerland (CH)
+82.38.64.166:443,82.38.64.166,443,False,ORD,-1,无法通过ProxyIP访问Cloudflare,2026-12-07T10:26:11.179Z,,,ORD,Switzerland (CH)
+83.228.193.108:443,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:12.967Z,,,ORD,N/A
+83.228.193.177:443,83.228.193.177,443,True,ORD,217,第1次验证有效ProxyIP,2026-12-07T10:26:11.107Z,,,ORD,Switzerland (CH)
+83.228.193.177:8443,83.228.193.177,8443,True,ORD,222,第1次验证有效ProxyIP,2026-12-07T10:26:11.662Z,,,ORD,Switzerland (CH)
+83.228.193.188:443,83.228.193.188,443,True,ORD,222,第1次验证有效ProxyIP,2026-12-07T10:26:12.164Z,,,ORD,Switzerland (CH)
+83.228.193.188:8443,83.228.193.188,8443,True,ORD,226,第1次验证有效ProxyIP,2026-12-07T10:26:12.017Z,,,ORD,Switzerland (CH)
+83.228.193.229:443,83.228.193.229,443,True,ORD,208,第1次验证有效ProxyIP,2026-12-07T10:26:12.486Z,,,ORD,Switzerland (CH)
+83.228.193.229:8443,83.228.193.229,8443,True,ORD,222,第1次验证有效ProxyIP,2026-12-07T10:26:12.381Z,,,ORD,Switzerland (CH)
+83.228.198.53:443,83.228.198.53,443,True,ORD,210,第1次验证有效ProxyIP,2026-12-07T10:26:13.459Z,,,ORD,Switzerland (CH)
+83.228.207.179:443,83.228.207.179,443,True,ORD,224,第1次验证有效ProxyIP,2026-12-07T10:26:13.486Z,,,ORD,Switzerland (CH)
+83.228.217.38:8443,83.228.217.38,8443,True,ORD,227,第1次验证有效ProxyIP,2026-12-07T10:26:12.765Z,,,ORD,Switzerland (CH)
+83.228.222.61:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:17.551Z,,,ORD,N/A
+83.228.242.220:443,83.228.242.220,443,True,ORD,209,第1次验证有效ProxyIP,2026-12-07T10:26:13.687Z,,,ORD,Switzerland (CH)
+84.234.16.169:443,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:12.954Z,,,ORD,N/A
+84.234.16.169:8443,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:12.642Z,,,ORD,N/A
+84.234.16.226:8443,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:13.368Z,,,ORD,N/A
+84.234.17.132:443,84.234.17.132,443,True,ORD,212,第1次验证有效ProxyIP,2026-12-07T10:26:14.113Z,,,ORD,Switzerland (CH)
+84.234.17.132:8443,84.234.17.132,8443,True,ORD,210,第1次验证有效ProxyIP,2026-12-07T10:26:14.041Z,,,ORD,Switzerland (CH)
+84.234.17.85:443,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:17.018Z,,,ORD,N/A
+85.4.221.234:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:18.068Z,,,ORD,N/A
+86.106.84.24:2083,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:18.880Z,,,ORD,N/A
+87.120.222.168:443,87.120.222.168,443,True,ORD,215,第1次验证有效ProxyIP,2026-12-07T10:26:14.410Z,,,ORD,Switzerland (CH)
+87.120.222.188:443,87.120.222.188,443,False,ORD,-1,无法通过ProxyIP访问Cloudflare,2026-12-07T10:26:14.693Z,,,ORD,Switzerland (CH)
+87.120.222.207:443,87.120.222.207,443,True,ORD,219,第1次验证有效ProxyIP,2026-12-07T10:26:14.254Z,,,ORD,Switzerland (CH)
+87.120.222.63:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:19.076Z,,,ORD,N/A
+91.192.102.155:8443,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:15.781Z,,,ORD,N/A
+91.192.102.170:2053,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:16.661Z,,,ORD,N/A
+91.192.102.170:8443,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:16.664Z,,,ORD,N/A
+91.192.102.55:443,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:17.396Z,,,ORD,N/A
+91.245.225.17:443,91.245.225.17,443,True,ORD,224,第1次验证有效ProxyIP,2026-12-07T10:26:15.968Z,,,ORD,Switzerland (CH)
+91.245.225.69:443,91.245.225.69,443,True,ORD,240,第1次验证有效ProxyIP,2026-12-07T10:26:15.124Z,,,ORD,Switzerland (CH)
+91.245.225.79:2053,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:19.873Z,,,ORD,N/A
+91.245.225.79:8443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:20.616Z,,,ORD,N/A
+91.90.193.138:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:20.450Z,,,ORD,N/A
+91.90.193.19:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:21.387Z,,,ORD,N/A
+91.90.193.24:443,91.90.193.24,443,False,ORD,-1,无法通过ProxyIP访问Cloudflare,2026-12-07T10:26:15.594Z,,,ORD,Switzerland (CH)
+91.90.193.54:443,91.90.193.54,443,False,ORD,-1,无法通过ProxyIP访问Cloudflare,2026-12-07T10:26:16.096Z,,,ORD,Switzerland (CH)
+91.90.193.54:8443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:20.929Z,,,ORD,N/A
+94.131.12.15:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:21.273Z,,,ORD,N/A
+94.131.3.151:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:20.769Z,,,ORD,N/A
+94.131.3.152:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:21.052Z,,,ORD,N/A
+94.131.3.156:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:21.237Z,,,ORD,N/A
+94.131.3.4:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:22.168Z,,,ORD,N/A
+103.137.63.227:8443,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:17.946Z,,,ORD,N/A
+114.33.57.170:443,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:19.323Z,,,ORD,N/A
+125.228.236.138:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:22.463Z,,,ORD,N/A
+185.248.184.201:2053,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:18.747Z,,,ORD,N/A
+220.135.92.105:2087,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:23.214Z,,,ORD,N/A
+223.165.4.124:2053,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:18.292Z,,,ORD,N/A
+223.165.4.124:8443,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:21.491Z,,,ORD,N/A
+223.165.4.57:443,223.165.4.57,443,False,ORD,-1,无法通过ProxyIP访问Cloudflare,2026-12-07T10:26:20.232Z,,,ORD,Taiwan (TW)
+114.204.41.241:30003,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:22.207Z,,,ORD,N/A
+114.33.57.170:443,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:22.433Z,,,ORD,N/A
+118.217.122.70:37215,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:24.499Z,,,ORD,N/A
+119.195.168.105:13666,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:25.598Z,,,ORD,N/A
+119.197.75.101:37777,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:25.653Z,,,ORD,N/A
+119.205.235.58:443,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:21.004Z,,,ORD,N/A
+119.237.21.220:12345,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:25.833Z,,,ORD,N/A
+121.144.80.128:10291,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:22.376Z,,,ORD,N/A
+121.151.76.196:11965,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:27.432Z,,,ORD,N/A
+121.176.214.32:15001,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:26.494Z,,,ORD,N/A
+121.178.83.161:32409,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:27.009Z,,,ORD,N/A
+121.180.172.11:11002,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:26.744Z,,,ORD,N/A
+122.116.216.90:995,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:21.844Z,,,ORD,N/A
+124.13.145.248:10443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:26.663Z,,,ORD,N/A
+125.138.18.69:17249,125.138.18.69,17249,True,ORD,442,第1次验证有效ProxyIP,2026-12-07T10:26:24.055Z,,,ORD,South Korea (KR)
+126.220.82.161:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:28.064Z,,,ORD,N/A
+129.146.137.214:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:27.865Z,,,ORD,N/A
+129.146.196.8:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:27.792Z,,,ORD,N/A
+129.146.242.248:443,129.146.242.248,443,True,ORD,168,第1次验证有效ProxyIP,2026-12-07T10:26:23.964Z,,,ORD,United States (US)
+129.150.46.253:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:28.551Z,,,ORD,N/A
+129.150.48.17:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:28.217Z,,,ORD,N/A
+129.153.203.157:20000,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:28.136Z,,,ORD,N/A
+129.80.111.1:8443,129.80.111.1,8443,True,ORD,47,第1次验证有效ProxyIP,2026-12-07T10:26:23.661Z,,,ORD,United States (US)
+13.229.181.115:18246,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:28.513Z,,,ORD,N/A
+130.162.130.105:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:28.829Z,,,ORD,N/A
+130.162.131.60:9,130.162.131.60,9,True,ORD,354,第1次验证有效ProxyIP,2026-12-07T10:26:25.835Z,,,ORD,South Korea (KR)
+130.61.12.163:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:30.829Z,,,ORD,N/A
+130.61.48.18:443,130.61.48.18,443,True,ORD,211,第1次验证有效ProxyIP,2026-12-07T10:26:25.716Z,,,ORD,Germany (DE)
+132.145.77.22:8000,132.145.77.22,8000,True,ORD,185,第1次验证有效ProxyIP,2026-12-07T10:26:25.896Z,,,ORD,United Kingdom (GB)
+136.117.27.103:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:31.343Z,,,ORD,N/A
+137.131.4.105:443,137.131.4.105,443,False,ORD,-1,无法通过ProxyIP访问Cloudflare,2026-12-07T10:26:26.498Z,,,ORD,United States (US)
+138.2.88.192:8443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:31.810Z,,,ORD,N/A
+140.245.101.81:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:32.400Z,,,ORD,N/A
+140.245.86.172:443,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:27.285Z,,,ORD,N/A
+141.144.233.231:993,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:32.325Z,,,ORD,N/A
+141.147.85.167:8443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:33.079Z,,,ORD,N/A
+141.148.155.60:443,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:28.064Z,,,ORD,N/A
+143.47.237.199:8443,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:28.451Z,,,ORD,N/A
+144.24.155.126:4443,144.24.155.126,4443,True,ORD,618,第1次验证有效ProxyIP,2026-12-07T10:26:29.663Z,,,ORD,India (IN)
+146.235.16.191:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:32.949Z,,,ORD,N/A
+146.235.208.188:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:33.559Z,,,ORD,N/A
+146.235.59.153:8443,146.235.59.153,8443,True,ORD,275,第1次验证有效ProxyIP,2026-12-07T10:26:28.854Z,,,ORD,Brazil (BR)
+146.56.138.33:10443,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:29.719Z,,,ORD,N/A
+147.224.58.153:443,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:29.315Z,,,ORD,N/A
+150.230.41.59:443,150.230.41.59,443,True,ORD,110,第1次验证有效ProxyIP,2026-12-07T10:26:29.804Z,,,ORD,United States (US)
+152.67.125.174:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:33.867Z,,,ORD,N/A
+152.67.68.62:8443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:34.875Z,,,ORD,N/A
+158.101.139.31:7000,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:29.517Z,,,ORD,N/A
+158.101.190.78:443,158.101.190.78,443,True,ORD,222,第1次验证有效ProxyIP,2026-12-07T10:26:30.713Z,,,ORD,Germany (DE)
+158.101.7.107:443,158.101.7.107,443,True,ORD,157,第1次验证有效ProxyIP,2026-12-07T10:26:30.709Z,,,ORD,United States (US)
+161.153.21.107:443,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:29.963Z,,,ORD,N/A
+161.33.197.118:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:35.841Z,,,ORD,N/A
+161.33.3.222:443,161.33.3.222,443,False,ORD,-1,无法通过ProxyIP访问Cloudflare,2026-12-07T10:26:30.274Z,,,ORD,Japan (JP)
+162.230.251.4:443,162.230.251.4,443,True,ORD,44,第1次验证有效ProxyIP,2026-12-07T10:26:30.586Z,,,ORD,United States (US)
+165.1.66.231:443,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:31.185Z,,,ORD,N/A
+170.9.21.102:40000,170.9.21.102,40000,True,ORD,108,第1次验证有效ProxyIP,2026-12-07T10:26:30.866Z,,,ORD,United States (US)
+173.70.8.178:8443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:36.076Z,,,ORD,N/A
+175.208.111.195:50001,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:35.858Z,,,ORD,N/A
+178.198.243.225:40000,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:36.514Z,,,ORD,N/A
+178.198.243.225:40001,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:36.553Z,,,ORD,N/A
+178.198.243.225:40089,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:37.021Z,,,ORD,N/A
+178.198.243.225:40091,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:36.542Z,,,ORD,N/A
+183.104.5.134:26214,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:36.986Z,,,ORD,N/A
+192.18.136.255:443,192.18.136.255,443,True,ORD,103,第1次验证有效ProxyIP,2026-12-07T10:26:32.775Z,,,ORD,United States (US)
+192.9.159.222:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:36.907Z,,,ORD,N/A
+193.122.108.223:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:37.969Z,,,ORD,N/A
+193.122.154.82:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:37.223Z,,,ORD,N/A
+202.184.108.239:8443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:37.369Z,,,ORD,N/A
+207.211.157.214:443,207.211.157.214,443,True,ORD,486,第1次验证有效ProxyIP,2026-12-07T10:26:33.867Z,,,ORD,Australia (AU)
+210.61.201.195:10076,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:33.809Z,,,ORD,N/A
+210.61.201.196:10076,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:38.368Z,,,ORD,N/A
+211.104.99.209:32828,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:39.760Z,,,ORD,N/A
+211.184.99.67:10389,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:34.310Z,,,ORD,N/A
+216.36.127.148:52772,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:35.490Z,,,ORD,N/A
+218.208.125.60:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:40.737Z,,,ORD,N/A
+218.255.90.74:8081,218.255.90.74,8081,True,ORD,494,第1次验证有效ProxyIP,2026-12-07T10:26:36.304Z,,,ORD,Hong Kong (HK)
+218.55.175.15:10250,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:39.407Z,,,ORD,N/A
+219.77.26.53:20002,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:39.835Z,,,ORD,N/A
+220.118.83.101:60004,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:41.419Z,,,ORD,N/A
+221.147.196.150:18810,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:36.748Z,,,ORD,N/A
+221.151.204.241:38520,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:42.769Z,,,ORD,N/A
+221.152.242.211:24937,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:42.464Z,,,ORD,N/A
+221.157.12.225:10003,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:42.442Z,,,ORD,N/A
+222.110.16.126:32768,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:43.100Z,,,ORD,N/A
+222.117.231.32:38241,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:43.368Z,,,ORD,N/A
+222.96.225.202:20201,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:43.524Z,,,ORD,N/A
+34.15.140.53:80,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:43.130Z,,,ORD,N/A
+34.159.197.21:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:43.397Z,,,ORD,N/A
+34.159.197.21:8443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:43.891Z,,,ORD,N/A
+35.194.248.70:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:43.714Z,,,ORD,N/A
+35.197.23.75:443,35.197.23.75,443,False,ORD,-1,第4次重试失败: 第4次重试：未收到任何响应数据,2026-12-07T10:26:40.807Z,,,ORD, (GOOGLE)
+35.230.79.26:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:42.896Z,,,ORD,N/A
+36.232.84.91:8443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:43.249Z,,,ORD,N/A
+40.233.68.138:443,40.233.68.138,443,True,ORD,48,第1次验证有效ProxyIP,2026-12-07T10:26:38.881Z,,,ORD,Canada (CA)
+47.178.17.219:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:44.947Z,,,ORD,N/A
+58.230.174.87:12000,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:44.984Z,,,ORD,N/A
+59.0.58.42:12238,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:40.549Z,,,ORD,N/A
+59.10.176.213:10243,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:45.371Z,,,ORD,N/A
+60.248.139.106:11017,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:40.880Z,,,ORD,N/A
+64.110.81.226:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:47.086Z,,,ORD,N/A
+64.110.86.221:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:47.317Z,,,ORD,N/A
+66.253.7.79:443,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:42.485Z,,,ORD,N/A
+67.150.153.55:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:46.509Z,,,ORD,N/A
+67.160.245.225:443,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:44.383Z,,,ORD,N/A
+69.143.174.201:8443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:48.893Z,,,ORD,N/A
+70.39.194.17:52069,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:43.478Z,,,ORD,N/A
+73.60.177.89:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:48.441Z,,,ORD,N/A
+81.102.249.85:8443,81.102.249.85,8443,True,ORD,286,第1次验证有效ProxyIP,2026-12-07T10:26:44.771Z,,,ORD,United Kingdom (GB)
+81.102.249.85:8444,81.102.249.85,8444,True,ORD,299,第1次验证有效ProxyIP,2026-12-07T10:26:44.395Z,,,ORD,United Kingdom (GB)
+84.235.160.223:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:49.918Z,,,ORD,N/A
+85.4.221.234:443,-1,-1,False,ORD,-1,Cannot call releaseLock() on a reader with outstanding read promises.,2026-12-07T10:26:49.152Z,,,ORD,N/A
+86.53.181.13:443,-1,-1,False,ORD,-1,Stream was cancelled.,2026-12-07T10:26:44.527Z,,,ORD,N/A
+89.168.110.240:443,89.168.110.240,443,False,ORD,-1,无法通过ProxyIP访问Cloudflare,2026-12-07T10:26:45.591Z,,,ORD,Germany (DE)
