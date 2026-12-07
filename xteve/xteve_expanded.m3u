@@ -1,5 +1,5 @@
 #EXTM3U
-# 展开版，更新时间: 2026-12-06 13:09:09
+# 展开版，更新时间: 2026-12-07 05:01:32
 
 #EXTINF:0 channelID="x-ID.0" tvg-chno="1000" tvg-name="US: TNT" tvg-id="1000" tvg-logo="https://logo.m3uassets.com/tnt.png" group-title="CA",US: TNT
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
@@ -571,582 +571,63 @@ http://xteve.tv.ncbr.wtf/stream/dd7f6963ab12164ebec6bd1e5a049dea
 #EXTINF:0 channelID="x-ID.7" tvg-chno="1007" tvg-name="LCN" tvg-id="1007" tvg-logo="https://logo.m3uassets.com/lcn.png" group-title="CA",LCN
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://xteve.tv.ncbr.wtf/stream/86650ac2b8160022519ccef3f45a3cd3
-#EXTINF:0 channelID="x-ID.0" tvg-chno="1000" tvg-name="CCTV1" tvg-id="1000" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV1.png" group-title="CN",CCTV1
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/c9caeeabe858f453f49b1c8c2a464ddf
-#EXTINF:0 channelID="x-ID.1" tvg-chno="1001" tvg-name="CCTV2" tvg-id="1001" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV2.png" group-title="CN",CCTV2
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/607c254f2fa837d5b38d61177df847b9
-#EXTINF:0 channelID="x-ID.2" tvg-chno="1002" tvg-name="CCTV3" tvg-id="1002" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV3.png" group-title="CN",CCTV3
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/ea6f7a74aeaf29006e5d1423f4b53f62
-#EXTINF:0 channelID="x-ID.3" tvg-chno="1003" tvg-name="CCTV4" tvg-id="1003" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV4.png" group-title="CN",CCTV4
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/4e8518d5e1c2a8482c23d92938bc96cf
-#EXTINF:0 channelID="x-ID.4" tvg-chno="1004" tvg-name="CCTV5" tvg-id="1004" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV5.png" group-title="CN",CCTV5
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/a918ba86c921e2594bb0b3145d740686
-#EXTINF:0 channelID="x-ID.5" tvg-chno="1005" tvg-name="CCTV6" tvg-id="1005" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV6.png" group-title="CN",CCTV6
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/cb3bf1690d4c469bc42ab0e3b79793a3
-#EXTINF:0 channelID="x-ID.6" tvg-chno="1006" tvg-name="CCTV7" tvg-id="1006" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV7.png" group-title="CN",CCTV7
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/4e13cf44a9d62a7cc4b47efbfe244e3a
-#EXTINF:0 channelID="x-ID.7" tvg-chno="1007" tvg-name="CCTV8" tvg-id="1007" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV8.png" group-title="CN",CCTV8
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/2033e17c8517bdeefe78d8eae57dd06e
-#EXTINF:0 channelID="x-ID.8" tvg-chno="1008" tvg-name="CCTV9" tvg-id="1008" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV9.png" group-title="CN",CCTV9
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/72fed4fbd78677c422586102e0f5da3e
-#EXTINF:0 channelID="x-ID.9" tvg-chno="1009" tvg-name="CCTV10" tvg-id="1009" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV10.png" group-title="CN",CCTV10
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/62827e90ae35570a5482a46090132918
-#EXTINF:0 channelID="x-ID.10" tvg-chno="1010" tvg-name="CCTV11" tvg-id="1010" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV11.png" group-title="CN",CCTV11
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/8b3521a040490e4dd9a4e9007c07d059
-#EXTINF:0 channelID="x-ID.11" tvg-chno="1011" tvg-name="CCTV12" tvg-id="1011" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV12.png" group-title="CN",CCTV12
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/ea5c3eec1192b2e612f1dbba28ab0301
-#EXTINF:0 channelID="x-ID.12" tvg-chno="1012" tvg-name="CCTV13" tvg-id="1012" tvg-logo="http://www.tvyan.com/uploads/dianshi/cctv13.jpg" group-title="CN",CCTV13
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/517b010029cd1d19f57e64382ecebf82
-#EXTINF:0 channelID="x-ID.13" tvg-chno="1013" tvg-name="CCTV14" tvg-id="1013" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV14.png" group-title="CN",CCTV14
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/8e23c7cebe636615c09af831beaf4d25
-#EXTINF:0 channelID="x-ID.14" tvg-chno="1014" tvg-name="CCTV15" tvg-id="1014" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV15.png" group-title="CN",CCTV15
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/a7935a75b75dfd13ccd68384d4a002e1
-#EXTINF:0 channelID="x-ID.15" tvg-chno="1015" tvg-name="CCTV16" tvg-id="1015" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV16.png" group-title="CN",CCTV16
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/0db0cd0c626a7d7a642bf9688d6a160f
-#EXTINF:0 channelID="x-ID.16" tvg-chno="1016" tvg-name="CCTV17" tvg-id="1016" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV17.png" group-title="CN",CCTV17
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/5e81b198a2d0a4774f4bed650e848a11
-#EXTINF:0 channelID="x-ID.17" tvg-chno="1017" tvg-name="CCTV5+" tvg-id="1017" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV5+.png" group-title="CN",CCTV5+
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/8bc279a9fa25edcfd693b7aab38890ba
-#EXTINF:0 channelID="x-ID.18" tvg-chno="1018" tvg-name="大连新闻综合HD" tvg-id="1018" tvg-logo="http://www.tvyan.com/uploads/dianshi/dltv1.jpg" group-title="CN",大连新闻综合HD
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/0a79bc8e28cb8129c6e4f1eb262920e6
-#EXTINF:0 channelID="x-ID.19" tvg-chno="1019" tvg-name="辽宁卫视" tvg-id="1019" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/liaoning.png" group-title="CN",辽宁卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/cb30db1c07fb7020bd5e6c434455c608
-#EXTINF:0 channelID="x-ID.20" tvg-chno="1020" tvg-name="辽宁都市" tvg-id="1020" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/LNTV2.png" group-title="CN",辽宁都市
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/0fb8b779db967c2a5ce8bb9ecbf70d10
-#EXTINF:0 channelID="x-ID.21" tvg-chno="1021" tvg-name="辽宁影视剧" tvg-id="1021" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/LNTV3.png" group-title="CN",辽宁影视剧
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/4ee5dd60e9858971a9347ebbe9c078f5
-#EXTINF:0 channelID="x-ID.22" tvg-chno="1022" tvg-name="辽宁体育" tvg-id="1022" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/LNTV-SPORT.png" group-title="CN",辽宁体育
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/7012c44a608413b2be4fece53ebc2449
-#EXTINF:0 channelID="x-ID.23" tvg-chno="1023" tvg-name="辽宁生活" tvg-id="1023" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/LNTV6.png" group-title="CN",辽宁生活
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/2c983e66d8146ba971642d801e452a7e
-#EXTINF:0 channelID="x-ID.24" tvg-chno="1024" tvg-name="辽宁教育青少" tvg-id="1024" tvg-logo="http://www.tvyan.com/uploads/dianshi/lnjy.jpg" group-title="CN",辽宁教育青少
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/8623468480da7eed1b17ab533f51e1dd
-#EXTINF:0 channelID="x-ID.25" tvg-chno="1025" tvg-name="辽宁北方" tvg-id="1025" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/LNTV8.png" group-title="CN",辽宁北方
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/29ab390c16d2bf875fd2fb26b07a2e10
-#EXTINF:0 channelID="x-ID.26" tvg-chno="1026" tvg-name="辽宁移动电视" tvg-id="1026" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/LNTV8.png" group-title="CN",辽宁移动电视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/a275696444422d7684fce288d6b1eab3
-#EXTINF:0 channelID="x-ID.27" tvg-chno="1027" tvg-name="辽宁公共" tvg-id="1027" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/LNTV7.png" group-title="CN",辽宁公共
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/67ee8972e5efd7e4f1b5ba072b047656
-#EXTINF:0 channelID="x-ID.28" tvg-chno="1028" tvg-name="辽宁经济" tvg-id="1028" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/LNTV-FINANCE.png" group-title="CN",辽宁经济
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/872e825534fcf44bcde28f2bff690481
-#EXTINF:0 channelID="x-ID.29" tvg-chno="1029" tvg-name="睛彩竞技" tvg-id="1029" tvg-logo="" group-title="CN",睛彩竞技
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/ea88e591619f2674c514f1c9dd3cb2b5
-#EXTINF:0 channelID="x-ID.30" tvg-chno="1030" tvg-name="睛彩篮球" tvg-id="1030" tvg-logo="" group-title="CN",睛彩篮球
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/769e020336db0ddd96f3464254e7bb33
-#EXTINF:0 channelID="x-ID.31" tvg-chno="1031" tvg-name="睛彩青少" tvg-id="1031" tvg-logo="" group-title="CN",睛彩青少
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/1a82003a19ae5eb5b5ffd324ed2b097b
-#EXTINF:0 channelID="x-ID.32" tvg-chno="1032" tvg-name="睛彩广场舞" tvg-id="1032" tvg-logo="" group-title="CN",睛彩广场舞
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/b52456e2b315bdec0ffc3008a53dd31d
-#EXTINF:0 channelID="x-ID.33" tvg-chno="1033" tvg-name="北京卫视" tvg-id="1033" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/beijing.png" group-title="CN",北京卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/4ddf4cbf3b4cad7055808209651c2c83
-#EXTINF:0 channelID="x-ID.34" tvg-chno="1034" tvg-name="天津卫视" tvg-id="1034" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/tianjin.png" group-title="CN",天津卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/bcc62984ec8a5f3d9976e3fd47c501ea
-#EXTINF:0 channelID="x-ID.35" tvg-chno="1035" tvg-name="东方卫视" tvg-id="1035" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/dongfang.png" group-title="CN",东方卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/6669dd58e5cc314b270118d271147ed4
-#EXTINF:0 channelID="x-ID.36" tvg-chno="1036" tvg-name="重庆卫视" tvg-id="1036" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/chongqing.png" group-title="CN",重庆卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/dc3b7fb477c4e980069cafcbdae38298
-#EXTINF:0 channelID="x-ID.37" tvg-chno="1037" tvg-name="浙江卫视" tvg-id="1037" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/zhejiang.png" group-title="CN",浙江卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/5443a72541c5008b95aabbda14d119f1
-#EXTINF:0 channelID="x-ID.38" tvg-chno="1038" tvg-name="江苏卫视" tvg-id="1038" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/jiangsu.png" group-title="CN",江苏卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/71239130ee1c5767ccfda32cd5babf4c
-#EXTINF:0 channelID="x-ID.39" tvg-chno="1039" tvg-name="安徽卫视" tvg-id="1039" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/anhui.png" group-title="CN",安徽卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/e2c1ed1cd04d7f708c318c4ecdfcad93
-#EXTINF:0 channelID="x-ID.40" tvg-chno="1040" tvg-name="湖南卫视" tvg-id="1040" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/hunan.png" group-title="CN",湖南卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/3cb18d57a6def8ab020676031e78b35d
-#EXTINF:0 channelID="x-ID.41" tvg-chno="1041" tvg-name="吉林卫视" tvg-id="1041" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/jilin.png" group-title="CN",吉林卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/caddcaafb87ea0abc592b9e156d921fc
-#EXTINF:0 channelID="x-ID.42" tvg-chno="1042" tvg-name="山东卫视" tvg-id="1042" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shandong.png" group-title="CN",山东卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/bc0fd6424cde7301cfb7f54ecd8be978
-#EXTINF:0 channelID="x-ID.43" tvg-chno="1043" tvg-name="四川卫视" tvg-id="1043" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/sichuan.png" group-title="CN",四川卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/30af3a58dc276156806b5c114f79546b
-#EXTINF:0 channelID="x-ID.44" tvg-chno="1044" tvg-name="广东卫视" tvg-id="1044" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/guangdong.png" group-title="CN",广东卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/3d080d98fb278c459276f98f99161dc4
-#EXTINF:0 channelID="x-ID.45" tvg-chno="1045" tvg-name="黑龙江卫视" tvg-id="1045" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/heilongjiang.png" group-title="CN",黑龙江卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/683142fe73ecedf3e9db3d16a38ef964
-#EXTINF:0 channelID="x-ID.46" tvg-chno="1046" tvg-name="湖北卫视" tvg-id="1046" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/hubei.png" group-title="CN",湖北卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/6dca234552b1a8291d4ebfaf3121784b
-#EXTINF:0 channelID="x-ID.47" tvg-chno="1047" tvg-name="江西卫视" tvg-id="1047" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/jiangxi.png" group-title="CN",江西卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/b30cd1557572897f5aee43c191001c4e
-#EXTINF:0 channelID="x-ID.48" tvg-chno="1048" tvg-name="河北卫视" tvg-id="1048" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/hebei.png" group-title="CN",河北卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/bda2ed7b1b96b64f6cf718b4a9f83f3c
-#EXTINF:0 channelID="x-ID.49" tvg-chno="1049" tvg-name="河南卫视" tvg-id="1049" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/henan.png" group-title="CN",河南卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/aa424baa09df758149004af60a9fb5b5
-#EXTINF:0 channelID="x-ID.50" tvg-chno="1050" tvg-name="东南卫视" tvg-id="1050" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/dongnan.png" group-title="CN",东南卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/455bfc1865ade024be02091be7b303ab
-#EXTINF:0 channelID="x-ID.51" tvg-chno="1051" tvg-name="海南卫视" tvg-id="1051" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/lvyou.png" group-title="CN",海南卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/b34dcf8d4f2675a74a413a76029a4c65
-#EXTINF:0 channelID="x-ID.52" tvg-chno="1052" tvg-name="云南卫视" tvg-id="1052" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/yunnan.png" group-title="CN",云南卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/d3e80935108e02661526019560a8f29b
-#EXTINF:0 channelID="x-ID.53" tvg-chno="1053" tvg-name="贵州卫视" tvg-id="1053" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/guizhou.png" group-title="CN",贵州卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/131f057a2260c9ca147627957a9c99e7
-#EXTINF:0 channelID="x-ID.54" tvg-chno="1054" tvg-name="广西卫视" tvg-id="1054" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/guangxi.png" group-title="CN",广西卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/3d25cb82dd2a84995e10c257c40a23e7
-#EXTINF:0 channelID="x-ID.55" tvg-chno="1055" tvg-name="深圳卫视" tvg-id="1055" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shenzhen.png" group-title="CN",深圳卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/0e4f3f1031429f8dcfee9389c317b366
-#EXTINF:0 channelID="x-ID.56" tvg-chno="1056" tvg-name="CETV1" tvg-id="1056" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/中国教育1台.png" group-title="CN",CETV1
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/524a7946d58b8dcd78412cf548f41a33
-#EXTINF:0 channelID="x-ID.57" tvg-chno="1057" tvg-name="青海卫视" tvg-id="1057" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/qinghai.png" group-title="CN",青海卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/23d4e61e99a9b6112b820038790e186f
-#EXTINF:0 channelID="x-ID.58" tvg-chno="1058" tvg-name="山西卫视" tvg-id="1058" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shanxi_.png" group-title="CN",山西卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/df58820bc9ef6dcd59ddb0253fcea720
-#EXTINF:0 channelID="x-ID.59" tvg-chno="1059" tvg-name="陕西卫视" tvg-id="1059" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shanxi.png" group-title="CN",陕西卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/70e6471eb896e9cfea7f0673464ca8b4
-#EXTINF:0 channelID="x-ID.60" tvg-chno="1060" tvg-name="内蒙古卫视" tvg-id="1060" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/neimeng.png" group-title="CN",内蒙古卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/fda0f9d3b5c344f064e3031aeabc6b57
-#EXTINF:0 channelID="x-ID.61" tvg-chno="1061" tvg-name="宁夏卫视" tvg-id="1061" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/ningxia.png" group-title="CN",宁夏卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/d66dd75488cc5dfbfecd361e6b6aa5e7
-#EXTINF:0 channelID="x-ID.62" tvg-chno="1062" tvg-name="厦门卫视" tvg-id="1062" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/xiamen.png" group-title="CN",厦门卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/82e4576bde50abc5adb43026b1e4168d
-#EXTINF:0 channelID="x-ID.63" tvg-chno="1063" tvg-name="新疆卫视" tvg-id="1063" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/xinjiang.png" group-title="CN",新疆卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/1d242d5b77d2b8ce6d5704b3e8a56405
-#EXTINF:0 channelID="x-ID.64" tvg-chno="1064" tvg-name="甘肃卫视" tvg-id="1064" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/gansu.png" group-title="CN",甘肃卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/c48a101865478b0c89f9946d64e7e1b2
-#EXTINF:0 channelID="x-ID.65" tvg-chno="1065" tvg-name="西藏卫视" tvg-id="1065" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/xizang.png" group-title="CN",西藏卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/f5aeb58f01ae0a94512a47e3e11b2f46
-#EXTINF:0 channelID="x-ID.66" tvg-chno="1066" tvg-name="山东教育卫视" tvg-id="1066" tvg-logo="https://material.1989.click/logo/東森購物.png" group-title="CN",山东教育卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/a9e35f908cc992acd0edf0c666d49640
-#EXTINF:0 channelID="x-ID.67" tvg-chno="1067" tvg-name="兵团卫视" tvg-id="1067" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/bingtuan.png" group-title="CN",兵团卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/c1bda5697fdf03b0e8fe5241760c7aae
-#EXTINF:0 channelID="x-ID.68" tvg-chno="1068" tvg-name="农林卫视" tvg-id="1068" tvg-logo="https://material.1989.click/logo/新唐人亚太台.png" group-title="CN",农林卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/4e6c969be3637f177a441c2a686641a7
-#EXTINF:0 channelID="x-ID.69" tvg-chno="1069" tvg-name="延边卫视" tvg-id="1069" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/YANBIAN1.png" group-title="CN",延边卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/9424ade939e263519d858f3e4c51ef5f
-#EXTINF:0 channelID="x-ID.70" tvg-chno="1070" tvg-name="新动漫" tvg-id="1070" tvg-logo="https://material.1989.click/logo/MTV.png" group-title="CN",新动漫
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/42d6dd6e54594b7fcf968fc4ca95ee65
-#EXTINF:0 channelID="x-ID.71" tvg-chno="1071" tvg-name="金鹰卡通" tvg-id="1071" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/jinyingkatong.png" group-title="CN",金鹰卡通
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/ea7955534fae782cf573ccefb4854491
-#EXTINF:0 channelID="x-ID.72" tvg-chno="1072" tvg-name="优漫卡通" tvg-id="1072" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/youman.png" group-title="CN",优漫卡通
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/a98a5c462afbbe1ee545b975db44af07
-#EXTINF:0 channelID="x-ID.73" tvg-chno="1073" tvg-name="嘉佳卡通" tvg-id="1073" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/jiajiakt.png" group-title="CN",嘉佳卡通
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/85b979bd33988b5302cdfde189831a85
-#EXTINF:0 channelID="x-ID.74" tvg-chno="1074" tvg-name="金鹰纪实" tvg-id="1074" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/jinyingjishi.png" group-title="CN",金鹰纪实
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/0e609d0ad5f016777809cb06467056b8
-#EXTINF:0 channelID="x-ID.75" tvg-chno="1075" tvg-name="纪实科教" tvg-id="1075" tvg-logo="http://epg.51zmt.top:8000/tb1/sheng/BTV科教.png" group-title="CN",纪实科教
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/197569ed8c61e9e4f894c1debae6fc0f
-#EXTINF:0 channelID="x-ID.76" tvg-chno="1076" tvg-name="家庭理财" tvg-id="1076" tvg-logo="" group-title="CN",家庭理财
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/839468e328ab323ad69b36da6c3dd597
-#EXTINF:0 channelID="x-ID.77" tvg-chno="1077" tvg-name="西藏藏语台" tvg-id="1077" tvg-logo="" group-title="CN",西藏藏语台
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/108c4f38bb107ceadbafcb95dc333649
-#EXTINF:0 channelID="x-ID.78" tvg-chno="1078" tvg-name="安多卫视" tvg-id="1078" tvg-logo="http://www.tvyan.com/uploads/dianshi/anduo.jpg" group-title="CN",安多卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/e4f94da54e3b48c9997fc422f18b2ea9
-#EXTINF:0 channelID="x-ID.79" tvg-chno="1079" tvg-name="康巴卫视" tvg-id="1079" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/kangba.png" group-title="CN",康巴卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/393d261a5b4060f40d0d7a94856146c3
-#EXTINF:0 channelID="x-ID.80" tvg-chno="1080" tvg-name="CCTV1标清" tvg-id="1080" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV1.png" group-title="CN",CCTV1标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/85fe9caed2e146d623468ef7fd7310fb
-#EXTINF:0 channelID="x-ID.81" tvg-chno="1081" tvg-name="CCTV2标清" tvg-id="1081" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV2.png" group-title="CN",CCTV2标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/54d30395786089eba5135c91e29da9be
-#EXTINF:0 channelID="x-ID.82" tvg-chno="1082" tvg-name="CCTV3标清" tvg-id="1082" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV3.png" group-title="CN",CCTV3标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/ce86633e66ca657cb56f35ddd75e2c90
-#EXTINF:0 channelID="x-ID.83" tvg-chno="1083" tvg-name="CCTV4标清" tvg-id="1083" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV4.png" group-title="CN",CCTV4标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/f9f3865c02aa3ca70a73f443bb1c5028
-#EXTINF:0 channelID="x-ID.84" tvg-chno="1084" tvg-name="CCTV5标清" tvg-id="1084" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV5.png" group-title="CN",CCTV5标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/922991c5e6b3a8d9ddca0b2126d110d1
-#EXTINF:0 channelID="x-ID.85" tvg-chno="1085" tvg-name="CCTV6标清" tvg-id="1085" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV6.png" group-title="CN",CCTV6标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/e0cd05a99f0f14b765e0ab07da2dc190
-#EXTINF:0 channelID="x-ID.86" tvg-chno="1086" tvg-name="CCTV7标清" tvg-id="1086" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV7.png" group-title="CN",CCTV7标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/c9025d9f666fe20a37526b47a1071cf6
-#EXTINF:0 channelID="x-ID.87" tvg-chno="1087" tvg-name="CCTV8标清" tvg-id="1087" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV8.png" group-title="CN",CCTV8标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/3a2de620c7528860a2372c87d15863fc
-#EXTINF:0 channelID="x-ID.88" tvg-chno="1088" tvg-name="CCTV9标清" tvg-id="1088" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV9.png" group-title="CN",CCTV9标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/7adf1e086edb86f9fce326a5b665f755
-#EXTINF:0 channelID="x-ID.89" tvg-chno="1089" tvg-name="CCTV10标清" tvg-id="1089" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV10.png" group-title="CN",CCTV10标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/a7374daa4b13bc57a330d4f41aae2a7f
-#EXTINF:0 channelID="x-ID.90" tvg-chno="1090" tvg-name="CCTV11标清" tvg-id="1090" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV11.png" group-title="CN",CCTV11标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/5f1d1b6a8778b8fe66858d29f1a423a2
-#EXTINF:0 channelID="x-ID.91" tvg-chno="1091" tvg-name="CCTV12标清" tvg-id="1091" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV12.png" group-title="CN",CCTV12标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/b1e9cf46d06cecbfd8ea51c18ce9bbe4
-#EXTINF:0 channelID="x-ID.92" tvg-chno="1092" tvg-name="CCTV13标清" tvg-id="1092" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV13.png" group-title="CN",CCTV13标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/957fd864d319258fc15439d7c6ff0d77
-#EXTINF:0 channelID="x-ID.93" tvg-chno="1093" tvg-name="CCTV14标清" tvg-id="1093" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV14.png" group-title="CN",CCTV14标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/8ee396a4994d254e7e6082c329e97f82
-#EXTINF:0 channelID="x-ID.94" tvg-chno="1094" tvg-name="CCTV15标清" tvg-id="1094" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV15.png" group-title="CN",CCTV15标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/5a48bbeb94eac63649ddaba81933cb70
-#EXTINF:0 channelID="x-ID.95" tvg-chno="1095" tvg-name="CCTV16标清" tvg-id="1095" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV16.png" group-title="CN",CCTV16标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/3502a4d3aeb3dd16657f484d7173298d
-#EXTINF:0 channelID="x-ID.96" tvg-chno="1096" tvg-name="CCTV17标清" tvg-id="1096" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV17.png" group-title="CN",CCTV17标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/fc652ecbb18d8b61aa641e9ca39c1028
-#EXTINF:0 channelID="x-ID.97" tvg-chno="1097" tvg-name="CCTV5+标清" tvg-id="1097" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV5+.png" group-title="CN",CCTV5+标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/44b7f9fd78e2b7f5d59a5d697aae116a
-#EXTINF:0 channelID="x-ID.98" tvg-chno="1098" tvg-name="辽宁卫视标清" tvg-id="1098" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/liaoning.png" group-title="CN",辽宁卫视标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/7ce45b8e6be8f7fa1a6cf1a33969bdb0
-#EXTINF:0 channelID="x-ID.99" tvg-chno="1099" tvg-name="北京卫视标清" tvg-id="1099" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/beijing.png" group-title="CN",北京卫视标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/a59ae1503e96d51f553cc809149b8a41
-#EXTINF:0 channelID="x-ID.100" tvg-chno="1100" tvg-name="天津卫视标清" tvg-id="1100" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/tianjin.png" group-title="CN",天津卫视标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/870a23dd4c5dbebf8ee12a9a59b86de7
-#EXTINF:0 channelID="x-ID.101" tvg-chno="1101" tvg-name="湖南卫视标清" tvg-id="1101" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/hunan.png" group-title="CN",湖南卫视标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/92e422dc6134d9e1a875ab152cd6d176
-#EXTINF:0 channelID="x-ID.102" tvg-chno="1102" tvg-name="浙江卫视标清" tvg-id="1102" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/zhejiang.png" group-title="CN",浙江卫视标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/05533cd352a8209f33c6daa80346af46
-#EXTINF:0 channelID="x-ID.103" tvg-chno="1103" tvg-name="江苏卫视标清" tvg-id="1103" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/jiangsu.png" group-title="CN",江苏卫视标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/4dbc29e27c6f69348373cb51c432eac7
-#EXTINF:0 channelID="x-ID.104" tvg-chno="1104" tvg-name="安徽卫视标清" tvg-id="1104" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/anhui.png" group-title="CN",安徽卫视标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/d17295b7dbc26491def9e83a793ed034
-#EXTINF:0 channelID="x-ID.105" tvg-chno="1105" tvg-name="东方卫视标清" tvg-id="1105" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/dongfang.png" group-title="CN",东方卫视标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/0370787850f7dfb54736227e1462a59d
-#EXTINF:0 channelID="x-ID.106" tvg-chno="1106" tvg-name="深圳卫视标清" tvg-id="1106" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shenzhen.png" group-title="CN",深圳卫视标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/589c9995bcaccdeadd2c508ce7bd82cc
-#EXTINF:0 channelID="x-ID.107" tvg-chno="1107" tvg-name="黑龙江卫视标清" tvg-id="1107" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/heilongjiang.png" group-title="CN",黑龙江卫视标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/5ae96fe96e0c031928e4f4a640fe9004
-#EXTINF:0 channelID="x-ID.108" tvg-chno="1108" tvg-name="山东卫视标清" tvg-id="1108" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shandong.png" group-title="CN",山东卫视标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/080ac4d3d3b43191030d9effdc9b3840
-#EXTINF:0 channelID="x-ID.109" tvg-chno="1109" tvg-name="广东卫视标清" tvg-id="1109" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/guangdong.png" group-title="CN",广东卫视标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/820e60be673ebdca52c7a3255a4e0f3e
-#EXTINF:0 channelID="x-ID.110" tvg-chno="1110" tvg-name="湖北卫视标清" tvg-id="1110" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/hubei.png" group-title="CN",湖北卫视标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/fbc7e588cda6a3f90f0446e1df911645
-#EXTINF:0 channelID="x-ID.111" tvg-chno="1111" tvg-name="四川卫视标清" tvg-id="1111" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/sichuan.png" group-title="CN",四川卫视标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/4672890631466ea3b74b40623c165fd4
-#EXTINF:0 channelID="x-ID.112" tvg-chno="1112" tvg-name="重庆卫视标清" tvg-id="1112" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/chongqing.png" group-title="CN",重庆卫视标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://47.93.47.174:443/stream/3273af4aec52b03af4cd4c51f159a834
-#EXTINF:0 channelID="x-ID.0" tvg-chno="1000" tvg-name="CCTV1" tvg-id="1000" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/CCTV1.png" group-title="CN",CCTV1
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/0986e8769496999691f270f7dcba7ccf
-#EXTINF:0 channelID="x-ID.1" tvg-chno="1001" tvg-name="CCTV2" tvg-id="1001" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/CCTV2.png" group-title="CN",CCTV2
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/94099f351f86beb2af38a5e1b3755b94
-#EXTINF:0 channelID="x-ID.2" tvg-chno="1002" tvg-name="CCTV3" tvg-id="1002" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/CCTV3.png" group-title="CN",CCTV3
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/a2cadb2a3ca4e70f2ce529cd3fbfbb18
-#EXTINF:0 channelID="x-ID.3" tvg-chno="1003" tvg-name="CCTV4" tvg-id="1003" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/CCTV4.png" group-title="CN",CCTV4
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/892fbb9123f3600d42e0d28f388c2680
-#EXTINF:0 channelID="x-ID.4" tvg-chno="1004" tvg-name="CCTV5" tvg-id="1004" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/CCTV5.png" group-title="CN",CCTV5
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/7e1543ae569c723e05d84b0ad7ea5dc4
-#EXTINF:0 channelID="x-ID.5" tvg-chno="1005" tvg-name="CCTV5+" tvg-id="1005" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/CCTV5+.png" group-title="CN",CCTV5+
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/bf46de721af953685f5b67f0ae1a31cd
-#EXTINF:0 channelID="x-ID.6" tvg-chno="1006" tvg-name="CCTV6" tvg-id="1006" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/CCTV6.png" group-title="CN",CCTV6
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/d6d608295b47c2c17f3b89eaea1a4eda
-#EXTINF:0 channelID="x-ID.7" tvg-chno="1007" tvg-name="CCTV7" tvg-id="1007" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/CCTV7.png" group-title="CN",CCTV7
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/6bd754ea33f66d9f697cd87cf7924578
-#EXTINF:0 channelID="x-ID.8" tvg-chno="1008" tvg-name="CCTV8" tvg-id="1008" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/CCTV8.png" group-title="CN",CCTV8
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/6405e6a221511c39fe31273db8d80dbb
-#EXTINF:0 channelID="x-ID.9" tvg-chno="1009" tvg-name="CCTV9" tvg-id="1009" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/CCTV9.png" group-title="CN",CCTV9
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/c5b2ed6b59714a43bf11ec0284478849
-#EXTINF:0 channelID="x-ID.10" tvg-chno="1010" tvg-name="CCTV10" tvg-id="1010" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/CCTV10.png" group-title="CN",CCTV10
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/be1a7a2d9f17596faf60988859255a32
-#EXTINF:0 channelID="x-ID.11" tvg-chno="1011" tvg-name="CCTV11" tvg-id="1011" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/CCTV11.png" group-title="CN",CCTV11
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/ae1dd5bf5bc12018e9ab81f9d41d16ca
-#EXTINF:0 channelID="x-ID.12" tvg-chno="1012" tvg-name="CCTV12" tvg-id="1012" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/CCTV12.png" group-title="CN",CCTV12
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/b037b4e151c6f408565cbc145275e7ad
-#EXTINF:0 channelID="x-ID.13" tvg-chno="1013" tvg-name="CCTV13" tvg-id="1013" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/CCTV13.png" group-title="CN",CCTV13
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/a82b1439ead5193b33005badcab6836a
-#EXTINF:0 channelID="x-ID.14" tvg-chno="1014" tvg-name="CCTV14" tvg-id="1014" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/CCTV14.png" group-title="CN",CCTV14
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/4ea2250b9990b0a4d1439fc1d95e79a7
-#EXTINF:0 channelID="x-ID.15" tvg-chno="1015" tvg-name="CCTV15" tvg-id="1015" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/CCTV15.png" group-title="CN",CCTV15
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/feda553dd42be8c8a781d98509228b72
-#EXTINF:0 channelID="x-ID.16" tvg-chno="1016" tvg-name="CCTV16" tvg-id="1016" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/CCTV16.png" group-title="CN",CCTV16
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/15364cd55f0a74d1e53de1203fe3cf32
-#EXTINF:0 channelID="x-ID.17" tvg-chno="1017" tvg-name="CCTV17" tvg-id="1017" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/CCTV17.png" group-title="CN",CCTV17
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/425db31db2f74b88e6a05e748d536a72
-#EXTINF:0 channelID="x-ID.18" tvg-chno="1018" tvg-name="北京卫视" tvg-id="1018" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/北京卫视.png" group-title="CN",北京卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/1c44b4150a7810210fc1571ffb41a629
-#EXTINF:0 channelID="x-ID.19" tvg-chno="1019" tvg-name="东方卫视" tvg-id="1019" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/东方卫视.png" group-title="CN",东方卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/d032dd43073cfeac4f0e5d0d31bae759
-#EXTINF:0 channelID="x-ID.20" tvg-chno="1020" tvg-name="江苏卫视" tvg-id="1020" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/江苏卫视.png" group-title="CN",江苏卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/382fd90d2a8c36c7906663480c7f6430
-#EXTINF:0 channelID="x-ID.21" tvg-chno="1021" tvg-name="天津卫视" tvg-id="1021" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/天津卫视.png" group-title="CN",天津卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/527e776970f807dd8aeddb5207cc472e
-#EXTINF:0 channelID="x-ID.22" tvg-chno="1022" tvg-name="浙江卫视" tvg-id="1022" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/浙江卫视.png" group-title="CN",浙江卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/4e25d75ca4c36e89c38c3314643343e5
-#EXTINF:0 channelID="x-ID.23" tvg-chno="1023" tvg-name="广东卫视" tvg-id="1023" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/广东卫视.png" group-title="CN",广东卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/553450d6d60310fc1a7223d7b6829135
-#EXTINF:0 channelID="x-ID.24" tvg-chno="1024" tvg-name="深圳卫视" tvg-id="1024" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/深圳卫视.png" group-title="CN",深圳卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/651ee9a5a25bd7c7b66750cb95dc48c5
-#EXTINF:0 channelID="x-ID.27" tvg-chno="1027" tvg-name="重庆卫视" tvg-id="1027" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/重庆卫视.png" group-title="CN",重庆卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/87f52be2bbb05b17ad9a11e43f0ec7ad
-#EXTINF:0 channelID="x-ID.28" tvg-chno="1028" tvg-name="四川卫视" tvg-id="1028" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/四川卫视.png" group-title="CN",四川卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/654a32ab8641bca9f9a2aef231753d7d
-#EXTINF:0 channelID="x-ID.29" tvg-chno="1029" tvg-name="东南卫视" tvg-id="1029" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/东南卫视.png" group-title="CN",东南卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/05860c51e416701dc2fccb4f89ecd734
-#EXTINF:0 channelID="x-ID.30" tvg-chno="1030" tvg-name="安徽卫视" tvg-id="1030" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/安徽卫视.png" group-title="CN",安徽卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/7a9e6bc0bd02757191a5127addb4a518
-#EXTINF:0 channelID="x-ID.31" tvg-chno="1031" tvg-name="河北卫视" tvg-id="1031" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/河北卫视.png" group-title="CN",河北卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/bf49cad10820c410f76eaced387e4744
-#EXTINF:0 channelID="x-ID.32" tvg-chno="1032" tvg-name="河南卫视" tvg-id="1032" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/河南卫视.png" group-title="CN",河南卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/a0b7429ab1b7bf73fb0abbda5d8ae073
-#EXTINF:0 channelID="x-ID.33" tvg-chno="1033" tvg-name="江西卫视" tvg-id="1033" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/江西卫视.png" group-title="CN",江西卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/8cd5d3dedac793a6285517f18fb7a415
-#EXTINF:0 channelID="x-ID.34" tvg-chno="1034" tvg-name="山西卫视" tvg-id="1034" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/山西卫视.png" group-title="CN",山西卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/2572417dfbc154072c6324c9d96d87ba
-#EXTINF:0 channelID="x-ID.35" tvg-chno="1035" tvg-name="陕西卫视" tvg-id="1035" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/陕西卫视.png" group-title="CN",陕西卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/0e3e32efa51b669b9da3dfac3a9b553d
-#EXTINF:0 channelID="x-ID.36" tvg-chno="1036" tvg-name="山东卫视" tvg-id="1036" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/山东卫视.png" group-title="CN",山东卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/c52207a9394f143c8ee90c8653b66fdf
-#EXTINF:0 channelID="x-ID.37" tvg-chno="1037" tvg-name="辽宁卫视" tvg-id="1037" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/辽宁卫视.png" group-title="CN",辽宁卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/ff1d8c4a813c9419b2374659a7de2f37
-#EXTINF:0 channelID="x-ID.38" tvg-chno="1038" tvg-name="吉林卫视" tvg-id="1038" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/吉林卫视.png" group-title="CN",吉林卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/bc2820c440bba98cc2e6e6e6d9a76bf5
-#EXTINF:0 channelID="x-ID.39" tvg-chno="1039" tvg-name="黑龙江卫视" tvg-id="1039" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/黑龙江卫视.png" group-title="CN",黑龙江卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/7fb97c3e32a1f1c9d72c6d76f709682e
-#EXTINF:0 channelID="x-ID.40" tvg-chno="1040" tvg-name="海峡卫视" tvg-id="1040" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/海峡卫视.png" group-title="CN",海峡卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/7782593fa60da94b1970d856d117fe84
-#EXTINF:0 channelID="x-ID.41" tvg-chno="1041" tvg-name="广西卫视" tvg-id="1041" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/广西卫视.png" group-title="CN",广西卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/da9afe7506c6090ce51cac22d05bafb3
-#EXTINF:0 channelID="x-ID.42" tvg-chno="1042" tvg-name="海南卫视" tvg-id="1042" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/海南卫视.png" group-title="CN",海南卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/1fee10bf0dda987c4797e5f123a27731
-#EXTINF:0 channelID="x-ID.43" tvg-chno="1043" tvg-name="三沙卫视" tvg-id="1043" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/三沙卫视.png" group-title="CN",三沙卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/13ed25bd5ca0b50c8a93c423abb9d342
-#EXTINF:0 channelID="x-ID.44" tvg-chno="1044" tvg-name="贵州卫视" tvg-id="1044" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/贵州卫视.png" group-title="CN",贵州卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/028edd0eca0dfcdebbaf2847b6308827
-#EXTINF:0 channelID="x-ID.45" tvg-chno="1045" tvg-name="云南卫视" tvg-id="1045" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/云南卫视.png" group-title="CN",云南卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/f7347823a43a4d27c6f80d3bef1510b9
-#EXTINF:0 channelID="x-ID.46" tvg-chno="1046" tvg-name="西藏卫视" tvg-id="1046" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/西藏卫视.png" group-title="CN",西藏卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/47a6556d9408c30d4c6f62debcf46189
-#EXTINF:0 channelID="x-ID.47" tvg-chno="1047" tvg-name="甘肃卫视" tvg-id="1047" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/甘肃卫视.png" group-title="CN",甘肃卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/65f897dc9aae9e157ad446f8611232b2
-#EXTINF:0 channelID="x-ID.48" tvg-chno="1048" tvg-name="青海卫视" tvg-id="1048" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/青海卫视.png" group-title="CN",青海卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/dca74a3de827228cc9f5b9be47e886d1
-#EXTINF:0 channelID="x-ID.49" tvg-chno="1049" tvg-name="新疆卫视" tvg-id="1049" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/新疆卫视.png" group-title="CN",新疆卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/671f94e2033780ac51ce708663e82fcf
-#EXTINF:0 channelID="x-ID.50" tvg-chno="1050" tvg-name="兵团卫视" tvg-id="1050" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/兵团卫视.png" group-title="CN",兵团卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/b87e9573f55849ebea24c57574e3575a
-#EXTINF:0 channelID="x-ID.51" tvg-chno="1051" tvg-name="内蒙古卫视" tvg-id="1051" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/内蒙古卫视.png" group-title="CN",内蒙古卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/feeee0b8a6a83ad1d022416bbf5ad60e
-#EXTINF:0 channelID="x-ID.52" tvg-chno="1052" tvg-name="延边卫视" tvg-id="1052" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/延边卫视.png" group-title="CN",延边卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/256d3d03237a33034d41fc317787cf38
-#EXTINF:0 channelID="x-ID.53" tvg-chno="1053" tvg-name="宁夏卫视" tvg-id="1053" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/宁夏卫视.png" group-title="CN",宁夏卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/a6c9f1e4978de5e24d7e8daa127aa687
-#EXTINF:0 channelID="x-ID.54" tvg-chno="1054" tvg-name="湖北综合" tvg-id="1054" tvg-logo="https://gitee.com/jdl243910/logo/raw/master/tv/IPTV.png" group-title="CN",湖北综合
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/206cc5bffa6303c7a3387ddea9799129
-#EXTINF:0 channelID="x-ID.55" tvg-chno="1055" tvg-name="湖北影视" tvg-id="1055" tvg-logo="https://gitee.com/jdl243910/logo/raw/master/tv/IPTV.png" group-title="CN",湖北影视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/53686d06ba80631f53afca2d65a859c4
-#EXTINF:0 channelID="x-ID.56" tvg-chno="1056" tvg-name="湖北生活" tvg-id="1056" tvg-logo="https://gitee.com/jdl243910/logo/raw/master/tv/IPTV.png" group-title="CN",湖北生活
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/5cdcdef80ec42ae6107324e91d6a63c7
-#EXTINF:0 channelID="x-ID.57" tvg-chno="1057" tvg-name="湖北教育" tvg-id="1057" tvg-logo="https://gitee.com/jdl243910/logo/raw/master/tv/IPTV.png" group-title="CN",湖北教育
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/eb29db5a4871432b92976c7e877a4183
-#EXTINF:0 channelID="x-ID.58" tvg-chno="1058" tvg-name="湖北经视" tvg-id="1058" tvg-logo="https://gitee.com/jdl243910/logo/raw/master/tv/IPTV.png" group-title="CN",湖北经视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/1db23f135eb6b935cb26b1173a00dbc5
-#EXTINF:0 channelID="x-ID.59" tvg-chno="1059" tvg-name="湖北垄上" tvg-id="1059" tvg-logo="https://gitee.com/jdl243910/logo/raw/master/tv/IPTV.png" group-title="CN",湖北垄上
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/9577d698d17193dfee293a8326f96f3c
-#EXTINF:0 channelID="x-ID.25" tvg-chno="2000" tvg-name="湖北卫视" tvg-id="2000" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/湖北卫视.png" group-title="CN",湖北卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/0d041111900643ddd1a4cb292a64bb47
-#EXTINF:0 channelID="x-ID.26" tvg-chno="2001" tvg-name="湖南卫视" tvg-id="2001" tvg-logo="https://gcore.jsdelivr.net/gh/fanmingming/live/tv/湖南卫视.png" group-title="CN",湖南卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://nas.netwalksimon.top:34400/stream/5e75f1d5c2b5de4026376e68c2e02953
 #EXTINF:0 channelID="x-ID.0" tvg-chno="1000" tvg-name="鳳凰衛視·資訊" tvg-id="1000" tvg-logo="/logo/凤凰资讯台.webp" group-title="CN",鳳凰衛視·資訊
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://xteve.yhlee.net/stream/f348b8d93eec39f85ff0397fd7b42e59
+http://xteve.yhlee.net/stream/19cc4dee3e298f41f91a653a89002da9
 #EXTINF:0 channelID="x-ID.1" tvg-chno="1001" tvg-name="鳳凰衛視·中文" tvg-id="1001" tvg-logo="/logo/凤凰中文台.webp" group-title="CN",鳳凰衛視·中文
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://xteve.yhlee.net/stream/4308501a3ae17eb2b6b14f505c782ff4
+http://xteve.yhlee.net/stream/6562ba18391398f62d4732f6dd34a038
 #EXTINF:0 channelID="x-ID.2" tvg-chno="1002" tvg-name="鳳凰衛視·香港" tvg-id="1002" tvg-logo="/logo/凤凰香港台.webp" group-title="CN",鳳凰衛視·香港
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://xteve.yhlee.net/stream/a8dacfdc4effe123e1538befc5f4092e
+http://xteve.yhlee.net/stream/031d568e5d9d59741a2cf0d46493476c
 #EXTINF:0 channelID="x-ID.3" tvg-chno="1003" tvg-name="翡翠台" tvg-id="1003" tvg-logo="https://iptv.yang-1989.xyz/logo/翡翠台.webp" group-title="CN",翡翠台
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://xteve.yhlee.net/stream/358340e9e8d90cc330cb3b748ae9c1fb
+http://xteve.yhlee.net/stream/cd25fe8e3c0cdae20bc7332efdea73ad
 #EXTINF:0 channelID="x-ID.4" tvg-chno="1004" tvg-name="無綫新聞台" tvg-id="1004" tvg-logo="https://iptv.yang-1989.xyz/logo/無綫新聞台.webp" group-title="CN",無綫新聞台
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://xteve.yhlee.net/stream/92b77de83767a011d08813998b930018
+http://xteve.yhlee.net/stream/03fe0f8aa85dddf80f694e92bea190a0
 #EXTINF:0 channelID="x-ID.5" tvg-chno="1005" tvg-name="明珠台" tvg-id="1005" tvg-logo="https://iptv.yang-1989.xyz/logo/明珠台.webp" group-title="CN",明珠台
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://xteve.yhlee.net/stream/65399a20c955c80eacba209f053bc4c1
+http://xteve.yhlee.net/stream/4a0e3c9dd4b068b59dcb12d399ff66b9
 #EXTINF:0 channelID="x-ID.6" tvg-chno="1006" tvg-name="TVB Plus" tvg-id="1006" tvg-logo="https://iptv.yang-1989.xyz/logo/TVB%20Plus.webp" group-title="CN",TVB Plus
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://xteve.yhlee.net/stream/9d28667006f77d90fdcddc83886601e9
+http://xteve.yhlee.net/stream/3eb563f8351d37300c3da883f3a8aa14
 #EXTINF:0 channelID="x-ID.7" tvg-chno="1007" tvg-name="Love Nature 4K" tvg-id="1007" tvg-logo="https://iptv.yang-1989.xyz/logo/Love%20Nature%204K.webp" group-title="CN",Love Nature 4K
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://xteve.yhlee.net/stream/8ce9fb305e31dae8c641f0446262cd68
+http://xteve.yhlee.net/stream/a1d6868334205fc829b9534429acbbf0
 #EXTINF:0 channelID="x-ID.8" tvg-chno="1008" tvg-name="美亞電影台" tvg-id="1008" tvg-logo="https://iptv.yang-1989.xyz/logo/美亞電影台.webp" group-title="CN",美亞電影台
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://xteve.yhlee.net/stream/8f4e71888187b4d62842fc5d4ea687e0
+http://xteve.yhlee.net/stream/df9b3317b4e28c86a6365eb11421eb7c
 #EXTINF:0 channelID="x-ID.9" tvg-chno="1009" tvg-name="PopC" tvg-id="1009" tvg-logo="https://iptv.yang-1989.xyz/logo/PopC.webp" group-title="CN",PopC
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://xteve.yhlee.net/stream/106d498f631214bc4364ef464c96a0cc
+http://xteve.yhlee.net/stream/61d0a0760106843fab48afd21afd04f7
 #EXTINF:0 channelID="x-ID.10" tvg-chno="1010" tvg-name="ViuTV" tvg-id="1010" tvg-logo="https://iptv.yang-1989.xyz/logo/ViuTV.webp" group-title="CN",ViuTV
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://xteve.yhlee.net/stream/ea41504a4bc1734c06e0bbb545c92112
+http://xteve.yhlee.net/stream/17f40cc31188d796ad816111ca17d7f0
 #EXTINF:0 channelID="x-ID.11" tvg-chno="1011" tvg-name="ViuTVsix" tvg-id="1011" tvg-logo="https://iptv.yang-1989.xyz/logo/ViuTVsix.webp" group-title="CN",ViuTVsix
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://xteve.yhlee.net/stream/155e17cdd2ceafe80a0ab17d9febc42c
+http://xteve.yhlee.net/stream/a5c98344dff2d696f60762fa028220d1
 #EXTINF:0 channelID="x-ID.12" tvg-chno="1012" tvg-name="Now直播台" tvg-id="1012" tvg-logo="https://iptv.yang-1989.xyz/logo/Now直播台.webp" group-title="CN",Now直播台
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://xteve.yhlee.net/stream/d2c584910bed0b2109cb538776905fcf
+http://xteve.yhlee.net/stream/8419747c4e01d4ed0b8db140bdb1276f
 #EXTINF:0 channelID="x-ID.13" tvg-chno="1013" tvg-name="Now新聞台" tvg-id="1013" tvg-logo="https://iptv.yang-1989.xyz/logo/Now新聞台.webp" group-title="CN",Now新聞台
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://xteve.yhlee.net/stream/bd9b2bf24c124f5e42ad085ba04cf4cd
+http://xteve.yhlee.net/stream/7563032045a93960b472385725450c24
 #EXTINF:0 channelID="x-ID.14" tvg-chno="1014" tvg-name="Now財經台" tvg-id="1014" tvg-logo="https://iptv.yang-1989.xyz/logo/Now財經台.webp" group-title="CN",Now財經台
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://xteve.yhlee.net/stream/423b8f943e248e2823a2ef57eae4fdcc
+http://xteve.yhlee.net/stream/7cbd728cd7767be3c8000db663c130e9
 #EXTINF:0 channelID="x-ID.15" tvg-chno="1015" tvg-name="Now Sports 精選" tvg-id="1015" tvg-logo="https://iptv.yang-1989.xyz/logo/Now%20Sports%20精選.webp" group-title="CN",Now Sports 精選
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://xteve.yhlee.net/stream/524a128b029d3b127eba796510a184b3
+http://xteve.yhlee.net/stream/cd6a1e73d796cb61f606c1847f5f15a4
 #EXTINF:0 channelID="x-ID.16" tvg-chno="1016" tvg-name="雷霆881" tvg-id="1016" tvg-logo="https://iptv.yang-1989.xyz/logo/雷霆881.webp" group-title="CN",雷霆881
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://xteve.yhlee.net/stream/c17e47ca665f6bd17289bc6122386d5b
+http://xteve.yhlee.net/stream/366ec01e5f5c0299c92ee263d39818d9
 #EXTINF:0 channelID="x-ID.17" tvg-chno="1017" tvg-name="叱咤903" tvg-id="1017" tvg-logo="https://iptv.yang-1989.xyz/logo/叱咤903.webp" group-title="CN",叱咤903
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://xteve.yhlee.net/stream/73b6afac31e5c6f75bd12d250adb5625
+http://xteve.yhlee.net/stream/f4aecb5194ce2430953c24b90e0880d2
 #EXTINF:0 channelID="x-ID.18" tvg-chno="1018" tvg-name="AM864" tvg-id="1018" tvg-logo="https://iptv.yang-1989.xyz/logo/AM864.webp" group-title="CN",AM864
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://xteve.yhlee.net/stream/fa8e233594a8c58b02047afdc6f50ba8
+http://xteve.yhlee.net/stream/f70e7c98059626c682e8e622bfd3e6e7
 #EXTINF:0 channelID="x-ID.19" tvg-chno="1019" tvg-name="RTHK 31" tvg-id="1019" tvg-logo="https://www.rthk.hk/img/tv_logo_31_s.svg" group-title="CN",RTHK 31
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://xteve.yhlee.net/stream/a38aae8375802c177573e0e2c84973a9
@@ -2599,345 +2080,6 @@ http://144.24.131.5/stream/ee52562f3df452ed308bef5b689de705
 #EXTINF:0 channelID="x-ID.212" tvg-chno="1212" tvg-name="UK-4K: CBBC" tvg-id="1212" tvg-logo="http://vodkom.com:25461/Logo/UK/LOGO/BBC_Three.png" group-title="IN",UK-4K: CBBC
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://144.24.131.5/stream/0e73ca08eea11d3303f8fa5464c74bd3
-#EXTINF:0 channelID="x-ID.0" tvg-chno="1000" tvg-name="CCTV1" tvg-id="1000" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV1.png" group-title="JP",CCTV1
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/c9caeeabe858f453f49b1c8c2a464ddf
-#EXTINF:0 channelID="x-ID.1" tvg-chno="1001" tvg-name="CCTV2" tvg-id="1001" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV2.png" group-title="JP",CCTV2
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/607c254f2fa837d5b38d61177df847b9
-#EXTINF:0 channelID="x-ID.2" tvg-chno="1002" tvg-name="CCTV3" tvg-id="1002" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV3.png" group-title="JP",CCTV3
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/ea6f7a74aeaf29006e5d1423f4b53f62
-#EXTINF:0 channelID="x-ID.3" tvg-chno="1003" tvg-name="CCTV4" tvg-id="1003" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV4.png" group-title="JP",CCTV4
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/4e8518d5e1c2a8482c23d92938bc96cf
-#EXTINF:0 channelID="x-ID.4" tvg-chno="1004" tvg-name="CCTV5" tvg-id="1004" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV5.png" group-title="JP",CCTV5
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/a918ba86c921e2594bb0b3145d740686
-#EXTINF:0 channelID="x-ID.5" tvg-chno="1005" tvg-name="CCTV6" tvg-id="1005" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV6.png" group-title="JP",CCTV6
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/cb3bf1690d4c469bc42ab0e3b79793a3
-#EXTINF:0 channelID="x-ID.6" tvg-chno="1006" tvg-name="CCTV7" tvg-id="1006" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV7.png" group-title="JP",CCTV7
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/4e13cf44a9d62a7cc4b47efbfe244e3a
-#EXTINF:0 channelID="x-ID.7" tvg-chno="1007" tvg-name="CCTV8" tvg-id="1007" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV8.png" group-title="JP",CCTV8
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/2033e17c8517bdeefe78d8eae57dd06e
-#EXTINF:0 channelID="x-ID.8" tvg-chno="1008" tvg-name="CCTV9" tvg-id="1008" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV9.png" group-title="JP",CCTV9
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/72fed4fbd78677c422586102e0f5da3e
-#EXTINF:0 channelID="x-ID.9" tvg-chno="1009" tvg-name="CCTV10" tvg-id="1009" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV10.png" group-title="JP",CCTV10
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/62827e90ae35570a5482a46090132918
-#EXTINF:0 channelID="x-ID.10" tvg-chno="1010" tvg-name="CCTV11" tvg-id="1010" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV11.png" group-title="JP",CCTV11
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/8b3521a040490e4dd9a4e9007c07d059
-#EXTINF:0 channelID="x-ID.11" tvg-chno="1011" tvg-name="CCTV12" tvg-id="1011" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV12.png" group-title="JP",CCTV12
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/ea5c3eec1192b2e612f1dbba28ab0301
-#EXTINF:0 channelID="x-ID.12" tvg-chno="1012" tvg-name="CCTV13" tvg-id="1012" tvg-logo="http://www.tvyan.com/uploads/dianshi/cctv13.jpg" group-title="JP",CCTV13
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/517b010029cd1d19f57e64382ecebf82
-#EXTINF:0 channelID="x-ID.13" tvg-chno="1013" tvg-name="CCTV14" tvg-id="1013" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV14.png" group-title="JP",CCTV14
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/8e23c7cebe636615c09af831beaf4d25
-#EXTINF:0 channelID="x-ID.14" tvg-chno="1014" tvg-name="CCTV15" tvg-id="1014" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV15.png" group-title="JP",CCTV15
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/a7935a75b75dfd13ccd68384d4a002e1
-#EXTINF:0 channelID="x-ID.15" tvg-chno="1015" tvg-name="CCTV16" tvg-id="1015" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV16.png" group-title="JP",CCTV16
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/0db0cd0c626a7d7a642bf9688d6a160f
-#EXTINF:0 channelID="x-ID.16" tvg-chno="1016" tvg-name="CCTV17" tvg-id="1016" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV17.png" group-title="JP",CCTV17
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/5e81b198a2d0a4774f4bed650e848a11
-#EXTINF:0 channelID="x-ID.17" tvg-chno="1017" tvg-name="CCTV5+" tvg-id="1017" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV5+.png" group-title="JP",CCTV5+
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/8bc279a9fa25edcfd693b7aab38890ba
-#EXTINF:0 channelID="x-ID.18" tvg-chno="1018" tvg-name="大连新闻综合HD" tvg-id="1018" tvg-logo="http://www.tvyan.com/uploads/dianshi/dltv1.jpg" group-title="JP",大连新闻综合HD
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/0a79bc8e28cb8129c6e4f1eb262920e6
-#EXTINF:0 channelID="x-ID.19" tvg-chno="1019" tvg-name="辽宁卫视" tvg-id="1019" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/liaoning.png" group-title="JP",辽宁卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/cb30db1c07fb7020bd5e6c434455c608
-#EXTINF:0 channelID="x-ID.20" tvg-chno="1020" tvg-name="辽宁都市" tvg-id="1020" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/LNTV2.png" group-title="JP",辽宁都市
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/0fb8b779db967c2a5ce8bb9ecbf70d10
-#EXTINF:0 channelID="x-ID.21" tvg-chno="1021" tvg-name="辽宁影视剧" tvg-id="1021" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/LNTV3.png" group-title="JP",辽宁影视剧
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/4ee5dd60e9858971a9347ebbe9c078f5
-#EXTINF:0 channelID="x-ID.22" tvg-chno="1022" tvg-name="辽宁体育" tvg-id="1022" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/LNTV-SPORT.png" group-title="JP",辽宁体育
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/7012c44a608413b2be4fece53ebc2449
-#EXTINF:0 channelID="x-ID.23" tvg-chno="1023" tvg-name="辽宁生活" tvg-id="1023" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/LNTV6.png" group-title="JP",辽宁生活
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/2c983e66d8146ba971642d801e452a7e
-#EXTINF:0 channelID="x-ID.24" tvg-chno="1024" tvg-name="辽宁教育青少" tvg-id="1024" tvg-logo="http://www.tvyan.com/uploads/dianshi/lnjy.jpg" group-title="JP",辽宁教育青少
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/8623468480da7eed1b17ab533f51e1dd
-#EXTINF:0 channelID="x-ID.25" tvg-chno="1025" tvg-name="辽宁北方" tvg-id="1025" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/LNTV8.png" group-title="JP",辽宁北方
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/29ab390c16d2bf875fd2fb26b07a2e10
-#EXTINF:0 channelID="x-ID.26" tvg-chno="1026" tvg-name="辽宁移动电视" tvg-id="1026" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/LNTV8.png" group-title="JP",辽宁移动电视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/a275696444422d7684fce288d6b1eab3
-#EXTINF:0 channelID="x-ID.27" tvg-chno="1027" tvg-name="辽宁公共" tvg-id="1027" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/LNTV7.png" group-title="JP",辽宁公共
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/67ee8972e5efd7e4f1b5ba072b047656
-#EXTINF:0 channelID="x-ID.28" tvg-chno="1028" tvg-name="辽宁经济" tvg-id="1028" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/LNTV-FINANCE.png" group-title="JP",辽宁经济
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/872e825534fcf44bcde28f2bff690481
-#EXTINF:0 channelID="x-ID.29" tvg-chno="1029" tvg-name="睛彩竞技" tvg-id="1029" tvg-logo="" group-title="JP",睛彩竞技
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/ea88e591619f2674c514f1c9dd3cb2b5
-#EXTINF:0 channelID="x-ID.30" tvg-chno="1030" tvg-name="睛彩篮球" tvg-id="1030" tvg-logo="" group-title="JP",睛彩篮球
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/769e020336db0ddd96f3464254e7bb33
-#EXTINF:0 channelID="x-ID.31" tvg-chno="1031" tvg-name="睛彩青少" tvg-id="1031" tvg-logo="" group-title="JP",睛彩青少
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/1a82003a19ae5eb5b5ffd324ed2b097b
-#EXTINF:0 channelID="x-ID.32" tvg-chno="1032" tvg-name="睛彩广场舞" tvg-id="1032" tvg-logo="" group-title="JP",睛彩广场舞
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/b52456e2b315bdec0ffc3008a53dd31d
-#EXTINF:0 channelID="x-ID.33" tvg-chno="1033" tvg-name="北京卫视" tvg-id="1033" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/beijing.png" group-title="JP",北京卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/4ddf4cbf3b4cad7055808209651c2c83
-#EXTINF:0 channelID="x-ID.34" tvg-chno="1034" tvg-name="天津卫视" tvg-id="1034" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/tianjin.png" group-title="JP",天津卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/bcc62984ec8a5f3d9976e3fd47c501ea
-#EXTINF:0 channelID="x-ID.35" tvg-chno="1035" tvg-name="东方卫视" tvg-id="1035" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/dongfang.png" group-title="JP",东方卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/6669dd58e5cc314b270118d271147ed4
-#EXTINF:0 channelID="x-ID.36" tvg-chno="1036" tvg-name="重庆卫视" tvg-id="1036" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/chongqing.png" group-title="JP",重庆卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/dc3b7fb477c4e980069cafcbdae38298
-#EXTINF:0 channelID="x-ID.37" tvg-chno="1037" tvg-name="浙江卫视" tvg-id="1037" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/zhejiang.png" group-title="JP",浙江卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/5443a72541c5008b95aabbda14d119f1
-#EXTINF:0 channelID="x-ID.38" tvg-chno="1038" tvg-name="江苏卫视" tvg-id="1038" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/jiangsu.png" group-title="JP",江苏卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/71239130ee1c5767ccfda32cd5babf4c
-#EXTINF:0 channelID="x-ID.39" tvg-chno="1039" tvg-name="安徽卫视" tvg-id="1039" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/anhui.png" group-title="JP",安徽卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/e2c1ed1cd04d7f708c318c4ecdfcad93
-#EXTINF:0 channelID="x-ID.40" tvg-chno="1040" tvg-name="湖南卫视" tvg-id="1040" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/hunan.png" group-title="JP",湖南卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/3cb18d57a6def8ab020676031e78b35d
-#EXTINF:0 channelID="x-ID.41" tvg-chno="1041" tvg-name="吉林卫视" tvg-id="1041" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/jilin.png" group-title="JP",吉林卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/caddcaafb87ea0abc592b9e156d921fc
-#EXTINF:0 channelID="x-ID.42" tvg-chno="1042" tvg-name="山东卫视" tvg-id="1042" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shandong.png" group-title="JP",山东卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/bc0fd6424cde7301cfb7f54ecd8be978
-#EXTINF:0 channelID="x-ID.43" tvg-chno="1043" tvg-name="四川卫视" tvg-id="1043" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/sichuan.png" group-title="JP",四川卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/30af3a58dc276156806b5c114f79546b
-#EXTINF:0 channelID="x-ID.44" tvg-chno="1044" tvg-name="广东卫视" tvg-id="1044" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/guangdong.png" group-title="JP",广东卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/3d080d98fb278c459276f98f99161dc4
-#EXTINF:0 channelID="x-ID.45" tvg-chno="1045" tvg-name="黑龙江卫视" tvg-id="1045" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/heilongjiang.png" group-title="JP",黑龙江卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/683142fe73ecedf3e9db3d16a38ef964
-#EXTINF:0 channelID="x-ID.46" tvg-chno="1046" tvg-name="湖北卫视" tvg-id="1046" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/hubei.png" group-title="JP",湖北卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/6dca234552b1a8291d4ebfaf3121784b
-#EXTINF:0 channelID="x-ID.47" tvg-chno="1047" tvg-name="江西卫视" tvg-id="1047" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/jiangxi.png" group-title="JP",江西卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/b30cd1557572897f5aee43c191001c4e
-#EXTINF:0 channelID="x-ID.48" tvg-chno="1048" tvg-name="河北卫视" tvg-id="1048" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/hebei.png" group-title="JP",河北卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/bda2ed7b1b96b64f6cf718b4a9f83f3c
-#EXTINF:0 channelID="x-ID.49" tvg-chno="1049" tvg-name="河南卫视" tvg-id="1049" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/henan.png" group-title="JP",河南卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/aa424baa09df758149004af60a9fb5b5
-#EXTINF:0 channelID="x-ID.50" tvg-chno="1050" tvg-name="东南卫视" tvg-id="1050" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/dongnan.png" group-title="JP",东南卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/455bfc1865ade024be02091be7b303ab
-#EXTINF:0 channelID="x-ID.51" tvg-chno="1051" tvg-name="海南卫视" tvg-id="1051" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/lvyou.png" group-title="JP",海南卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/b34dcf8d4f2675a74a413a76029a4c65
-#EXTINF:0 channelID="x-ID.52" tvg-chno="1052" tvg-name="云南卫视" tvg-id="1052" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/yunnan.png" group-title="JP",云南卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/d3e80935108e02661526019560a8f29b
-#EXTINF:0 channelID="x-ID.53" tvg-chno="1053" tvg-name="贵州卫视" tvg-id="1053" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/guizhou.png" group-title="JP",贵州卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/131f057a2260c9ca147627957a9c99e7
-#EXTINF:0 channelID="x-ID.54" tvg-chno="1054" tvg-name="广西卫视" tvg-id="1054" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/guangxi.png" group-title="JP",广西卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/3d25cb82dd2a84995e10c257c40a23e7
-#EXTINF:0 channelID="x-ID.55" tvg-chno="1055" tvg-name="深圳卫视" tvg-id="1055" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shenzhen.png" group-title="JP",深圳卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/0e4f3f1031429f8dcfee9389c317b366
-#EXTINF:0 channelID="x-ID.56" tvg-chno="1056" tvg-name="CETV1" tvg-id="1056" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/中国教育1台.png" group-title="JP",CETV1
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/524a7946d58b8dcd78412cf548f41a33
-#EXTINF:0 channelID="x-ID.57" tvg-chno="1057" tvg-name="青海卫视" tvg-id="1057" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/qinghai.png" group-title="JP",青海卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/23d4e61e99a9b6112b820038790e186f
-#EXTINF:0 channelID="x-ID.58" tvg-chno="1058" tvg-name="山西卫视" tvg-id="1058" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shanxi_.png" group-title="JP",山西卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/df58820bc9ef6dcd59ddb0253fcea720
-#EXTINF:0 channelID="x-ID.59" tvg-chno="1059" tvg-name="陕西卫视" tvg-id="1059" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shanxi.png" group-title="JP",陕西卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/70e6471eb896e9cfea7f0673464ca8b4
-#EXTINF:0 channelID="x-ID.60" tvg-chno="1060" tvg-name="内蒙古卫视" tvg-id="1060" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/neimeng.png" group-title="JP",内蒙古卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/fda0f9d3b5c344f064e3031aeabc6b57
-#EXTINF:0 channelID="x-ID.61" tvg-chno="1061" tvg-name="宁夏卫视" tvg-id="1061" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/ningxia.png" group-title="JP",宁夏卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/d66dd75488cc5dfbfecd361e6b6aa5e7
-#EXTINF:0 channelID="x-ID.62" tvg-chno="1062" tvg-name="厦门卫视" tvg-id="1062" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/xiamen.png" group-title="JP",厦门卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/82e4576bde50abc5adb43026b1e4168d
-#EXTINF:0 channelID="x-ID.63" tvg-chno="1063" tvg-name="新疆卫视" tvg-id="1063" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/xinjiang.png" group-title="JP",新疆卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/1d242d5b77d2b8ce6d5704b3e8a56405
-#EXTINF:0 channelID="x-ID.64" tvg-chno="1064" tvg-name="甘肃卫视" tvg-id="1064" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/gansu.png" group-title="JP",甘肃卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/c48a101865478b0c89f9946d64e7e1b2
-#EXTINF:0 channelID="x-ID.65" tvg-chno="1065" tvg-name="西藏卫视" tvg-id="1065" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/xizang.png" group-title="JP",西藏卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/f5aeb58f01ae0a94512a47e3e11b2f46
-#EXTINF:0 channelID="x-ID.66" tvg-chno="1066" tvg-name="山东教育卫视" tvg-id="1066" tvg-logo="https://material.1989.click/logo/東森購物.png" group-title="JP",山东教育卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/a9e35f908cc992acd0edf0c666d49640
-#EXTINF:0 channelID="x-ID.67" tvg-chno="1067" tvg-name="兵团卫视" tvg-id="1067" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/bingtuan.png" group-title="JP",兵团卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/c1bda5697fdf03b0e8fe5241760c7aae
-#EXTINF:0 channelID="x-ID.68" tvg-chno="1068" tvg-name="农林卫视" tvg-id="1068" tvg-logo="https://material.1989.click/logo/新唐人亚太台.png" group-title="JP",农林卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/4e6c969be3637f177a441c2a686641a7
-#EXTINF:0 channelID="x-ID.69" tvg-chno="1069" tvg-name="延边卫视" tvg-id="1069" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/YANBIAN1.png" group-title="JP",延边卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/9424ade939e263519d858f3e4c51ef5f
-#EXTINF:0 channelID="x-ID.70" tvg-chno="1070" tvg-name="新动漫" tvg-id="1070" tvg-logo="https://material.1989.click/logo/MTV.png" group-title="JP",新动漫
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/42d6dd6e54594b7fcf968fc4ca95ee65
-#EXTINF:0 channelID="x-ID.71" tvg-chno="1071" tvg-name="金鹰卡通" tvg-id="1071" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/jinyingkatong.png" group-title="JP",金鹰卡通
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/ea7955534fae782cf573ccefb4854491
-#EXTINF:0 channelID="x-ID.72" tvg-chno="1072" tvg-name="优漫卡通" tvg-id="1072" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/youman.png" group-title="JP",优漫卡通
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/a98a5c462afbbe1ee545b975db44af07
-#EXTINF:0 channelID="x-ID.73" tvg-chno="1073" tvg-name="嘉佳卡通" tvg-id="1073" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/jiajiakt.png" group-title="JP",嘉佳卡通
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/85b979bd33988b5302cdfde189831a85
-#EXTINF:0 channelID="x-ID.74" tvg-chno="1074" tvg-name="金鹰纪实" tvg-id="1074" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/jinyingjishi.png" group-title="JP",金鹰纪实
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/0e609d0ad5f016777809cb06467056b8
-#EXTINF:0 channelID="x-ID.75" tvg-chno="1075" tvg-name="纪实科教" tvg-id="1075" tvg-logo="http://epg.51zmt.top:8000/tb1/sheng/BTV科教.png" group-title="JP",纪实科教
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/197569ed8c61e9e4f894c1debae6fc0f
-#EXTINF:0 channelID="x-ID.76" tvg-chno="1076" tvg-name="家庭理财" tvg-id="1076" tvg-logo="" group-title="JP",家庭理财
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/839468e328ab323ad69b36da6c3dd597
-#EXTINF:0 channelID="x-ID.77" tvg-chno="1077" tvg-name="西藏藏语台" tvg-id="1077" tvg-logo="" group-title="JP",西藏藏语台
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/108c4f38bb107ceadbafcb95dc333649
-#EXTINF:0 channelID="x-ID.78" tvg-chno="1078" tvg-name="安多卫视" tvg-id="1078" tvg-logo="http://www.tvyan.com/uploads/dianshi/anduo.jpg" group-title="JP",安多卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/e4f94da54e3b48c9997fc422f18b2ea9
-#EXTINF:0 channelID="x-ID.79" tvg-chno="1079" tvg-name="康巴卫视" tvg-id="1079" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/kangba.png" group-title="JP",康巴卫视
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/393d261a5b4060f40d0d7a94856146c3
-#EXTINF:0 channelID="x-ID.80" tvg-chno="1080" tvg-name="CCTV1标清" tvg-id="1080" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV1.png" group-title="JP",CCTV1标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/85fe9caed2e146d623468ef7fd7310fb
-#EXTINF:0 channelID="x-ID.81" tvg-chno="1081" tvg-name="CCTV2标清" tvg-id="1081" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV2.png" group-title="JP",CCTV2标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/54d30395786089eba5135c91e29da9be
-#EXTINF:0 channelID="x-ID.82" tvg-chno="1082" tvg-name="CCTV3标清" tvg-id="1082" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV3.png" group-title="JP",CCTV3标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/ce86633e66ca657cb56f35ddd75e2c90
-#EXTINF:0 channelID="x-ID.83" tvg-chno="1083" tvg-name="CCTV4标清" tvg-id="1083" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV4.png" group-title="JP",CCTV4标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/f9f3865c02aa3ca70a73f443bb1c5028
-#EXTINF:0 channelID="x-ID.84" tvg-chno="1084" tvg-name="CCTV5标清" tvg-id="1084" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV5.png" group-title="JP",CCTV5标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/922991c5e6b3a8d9ddca0b2126d110d1
-#EXTINF:0 channelID="x-ID.85" tvg-chno="1085" tvg-name="CCTV6标清" tvg-id="1085" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV6.png" group-title="JP",CCTV6标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/e0cd05a99f0f14b765e0ab07da2dc190
-#EXTINF:0 channelID="x-ID.86" tvg-chno="1086" tvg-name="CCTV7标清" tvg-id="1086" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV7.png" group-title="JP",CCTV7标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/c9025d9f666fe20a37526b47a1071cf6
-#EXTINF:0 channelID="x-ID.87" tvg-chno="1087" tvg-name="CCTV8标清" tvg-id="1087" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV8.png" group-title="JP",CCTV8标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/3a2de620c7528860a2372c87d15863fc
-#EXTINF:0 channelID="x-ID.88" tvg-chno="1088" tvg-name="CCTV9标清" tvg-id="1088" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV9.png" group-title="JP",CCTV9标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/7adf1e086edb86f9fce326a5b665f755
-#EXTINF:0 channelID="x-ID.89" tvg-chno="1089" tvg-name="CCTV10标清" tvg-id="1089" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV10.png" group-title="JP",CCTV10标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/a7374daa4b13bc57a330d4f41aae2a7f
-#EXTINF:0 channelID="x-ID.90" tvg-chno="1090" tvg-name="CCTV11标清" tvg-id="1090" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV11.png" group-title="JP",CCTV11标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/5f1d1b6a8778b8fe66858d29f1a423a2
-#EXTINF:0 channelID="x-ID.91" tvg-chno="1091" tvg-name="CCTV12标清" tvg-id="1091" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV12.png" group-title="JP",CCTV12标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/b1e9cf46d06cecbfd8ea51c18ce9bbe4
-#EXTINF:0 channelID="x-ID.92" tvg-chno="1092" tvg-name="CCTV13标清" tvg-id="1092" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV13.png" group-title="JP",CCTV13标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/957fd864d319258fc15439d7c6ff0d77
-#EXTINF:0 channelID="x-ID.93" tvg-chno="1093" tvg-name="CCTV14标清" tvg-id="1093" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV14.png" group-title="JP",CCTV14标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/8ee396a4994d254e7e6082c329e97f82
-#EXTINF:0 channelID="x-ID.94" tvg-chno="1094" tvg-name="CCTV15标清" tvg-id="1094" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV15.png" group-title="JP",CCTV15标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/5a48bbeb94eac63649ddaba81933cb70
-#EXTINF:0 channelID="x-ID.95" tvg-chno="1095" tvg-name="CCTV16标清" tvg-id="1095" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV16.png" group-title="JP",CCTV16标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/3502a4d3aeb3dd16657f484d7173298d
-#EXTINF:0 channelID="x-ID.96" tvg-chno="1096" tvg-name="CCTV17标清" tvg-id="1096" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV17.png" group-title="JP",CCTV17标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/fc652ecbb18d8b61aa641e9ca39c1028
-#EXTINF:0 channelID="x-ID.97" tvg-chno="1097" tvg-name="CCTV5+标清" tvg-id="1097" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV5+.png" group-title="JP",CCTV5+标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/44b7f9fd78e2b7f5d59a5d697aae116a
-#EXTINF:0 channelID="x-ID.98" tvg-chno="1098" tvg-name="辽宁卫视标清" tvg-id="1098" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/liaoning.png" group-title="JP",辽宁卫视标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/7ce45b8e6be8f7fa1a6cf1a33969bdb0
-#EXTINF:0 channelID="x-ID.99" tvg-chno="1099" tvg-name="北京卫视标清" tvg-id="1099" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/beijing.png" group-title="JP",北京卫视标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/a59ae1503e96d51f553cc809149b8a41
-#EXTINF:0 channelID="x-ID.100" tvg-chno="1100" tvg-name="天津卫视标清" tvg-id="1100" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/tianjin.png" group-title="JP",天津卫视标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/870a23dd4c5dbebf8ee12a9a59b86de7
-#EXTINF:0 channelID="x-ID.101" tvg-chno="1101" tvg-name="湖南卫视标清" tvg-id="1101" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/hunan.png" group-title="JP",湖南卫视标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/92e422dc6134d9e1a875ab152cd6d176
-#EXTINF:0 channelID="x-ID.102" tvg-chno="1102" tvg-name="浙江卫视标清" tvg-id="1102" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/zhejiang.png" group-title="JP",浙江卫视标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/05533cd352a8209f33c6daa80346af46
-#EXTINF:0 channelID="x-ID.103" tvg-chno="1103" tvg-name="江苏卫视标清" tvg-id="1103" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/jiangsu.png" group-title="JP",江苏卫视标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/4dbc29e27c6f69348373cb51c432eac7
-#EXTINF:0 channelID="x-ID.104" tvg-chno="1104" tvg-name="安徽卫视标清" tvg-id="1104" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/anhui.png" group-title="JP",安徽卫视标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/d17295b7dbc26491def9e83a793ed034
-#EXTINF:0 channelID="x-ID.105" tvg-chno="1105" tvg-name="东方卫视标清" tvg-id="1105" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/dongfang.png" group-title="JP",东方卫视标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/0370787850f7dfb54736227e1462a59d
-#EXTINF:0 channelID="x-ID.106" tvg-chno="1106" tvg-name="深圳卫视标清" tvg-id="1106" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shenzhen.png" group-title="JP",深圳卫视标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/589c9995bcaccdeadd2c508ce7bd82cc
-#EXTINF:0 channelID="x-ID.107" tvg-chno="1107" tvg-name="黑龙江卫视标清" tvg-id="1107" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/heilongjiang.png" group-title="JP",黑龙江卫视标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/5ae96fe96e0c031928e4f4a640fe9004
-#EXTINF:0 channelID="x-ID.108" tvg-chno="1108" tvg-name="山东卫视标清" tvg-id="1108" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shandong.png" group-title="JP",山东卫视标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/080ac4d3d3b43191030d9effdc9b3840
-#EXTINF:0 channelID="x-ID.109" tvg-chno="1109" tvg-name="广东卫视标清" tvg-id="1109" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/guangdong.png" group-title="JP",广东卫视标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/820e60be673ebdca52c7a3255a4e0f3e
-#EXTINF:0 channelID="x-ID.110" tvg-chno="1110" tvg-name="湖北卫视标清" tvg-id="1110" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/hubei.png" group-title="JP",湖北卫视标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/fbc7e588cda6a3f90f0446e1df911645
-#EXTINF:0 channelID="x-ID.111" tvg-chno="1111" tvg-name="四川卫视标清" tvg-id="1111" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/sichuan.png" group-title="JP",四川卫视标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/4672890631466ea3b74b40623c165fd4
-#EXTINF:0 channelID="x-ID.112" tvg-chno="1112" tvg-name="重庆卫视标清" tvg-id="1112" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/chongqing.png" group-title="JP",重庆卫视标清
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://141.147.174.228:4433/stream/3273af4aec52b03af4cd4c51f159a834
 #EXTINF:0 channelID="x-ID.0" tvg-chno="1000" tvg-name="TJB DTV" tvg-id="1000" tvg-logo="/customlogo/tjb_dtv_20260505_005354_24674782.svg" group-title="KR",TJB DTV
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://211.225.62.76:5678/stream/a648829b4fa66f11313b2771d173f27e
@@ -3268,6 +2410,9 @@ http://10.10.10.116:34400/stream/26b12e78b0b947a2e2b8d95b6fbf5003
 #EXTINF:0 channelID="x-ID.606" tvg-chno="540" tvg-name="H & I" tvg-id="540" tvg-logo="" group-title="US",H & I
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/b68063276e9804bad4f2594a9d3aa864
+#EXTINF:0 channelID="x-ID.427" tvg-chno="1000" tvg-name="Bravo" tvg-id="1000" tvg-logo="https://media.starlite.best/bravo.canada.ca.png" group-title="US",Bravo
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://10.10.10.116:34400/stream/40030d772b765c595be6a5fa48470d17
 #EXTINF:0 channelID="x-ID.687" tvg-chno="1007" tvg-name="Bravo (East)" tvg-id="1007" tvg-logo="https://media.starlite.best/bravo.usa.eastern.us.png" group-title="US",Bravo (East)
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/bcdf99bda084be6db2ee585ce7a8294a
@@ -3586,6 +2731,9 @@ http://10.10.10.116:34400/stream/e4aa3a48a0820a976c016ce0935a67fa
 #EXTINF:0 channelID="x-ID.92" tvg-chno="9092" tvg-name="Dog TV" tvg-id="9092" tvg-logo="https://media.starlite.best/dog.tv.us.png" group-title="US",Dog TV
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/f77ba57a109f0e6153b26142f475934b
+#EXTINF:0 channelID="x-ID.101" tvg-chno="9101" tvg-name="EWTN Latin America" tvg-id="9101" tvg-logo="https://media.starlite.best/ewtn.latin.america.us.png" group-title="US",EWTN Latin America
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://10.10.10.116:34400/stream/61054c059897086ac0d69c821bf7f9b1
 #EXTINF:0 channelID="x-ID.102" tvg-chno="9102" tvg-name="Canal+ Sport FR" tvg-id="9102" tvg-logo="https://media.starlite.best/canal.plus.sport.fr.png" group-title="US",Canal+ Sport FR
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/d763a0bf4dbb7fdb63952abb0a51adf9
@@ -3616,6 +2764,9 @@ http://10.10.10.116:34400/stream/df400ce66f24e134927080ba489df388
 #EXTINF:0 channelID="x-ID.128" tvg-chno="9129" tvg-name="NHL Center Ice Plus 06" tvg-id="9129" tvg-logo="https://media.starlite.best/nhl.center.ice.6.ca.png" group-title="US",NHL Center Ice Plus 06
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/73deea2b72e51615b306377f9829fff9
+#EXTINF:0 channelID="x-ID.129" tvg-chno="9131" tvg-name="ESPN 4" tvg-id="9131" tvg-logo="https://media.starlite.best/espn.4.nl.png" group-title="US",ESPN 4
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://10.10.10.116:34400/stream/52b6fc2a53ed4ab4e9f9fd4b46d34716
 #EXTINF:0 channelID="x-ID.135" tvg-chno="9135" tvg-name="TBS West" tvg-id="9135" tvg-logo="https://media.starlite.best/tbspacific.us.png" group-title="US",TBS West
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/5fe2f12accec9cf808720b788b168afa
@@ -3664,9 +2815,6 @@ http://10.10.10.116:34400/stream/b3c97ffd4f6fe7f992431b807bce7b94
 #EXTINF:0 channelID="x-ID.180" tvg-chno="9176" tvg-name="HBO (East) US" tvg-id="9176" tvg-logo="https://media.starlite.best/hbo.eastern.us.png" group-title="US",HBO (East) US
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/9b2826b966dd9a0b5febaf193568d118
-#EXTINF:0 channelID="x-ID.177" tvg-chno="9177" tvg-name="Sky Sport Uno" tvg-id="9177" tvg-logo="https://media.starlite.best/sky.sport.uno.it.png" group-title="US",Sky Sport Uno
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://10.10.10.116:34400/stream/9f84ff461dc16da11231b68ca089fbd6
 #EXTINF:0 channelID="x-ID.181" tvg-chno="9178" tvg-name="HBO (West) US" tvg-id="9178" tvg-logo="https://media.starlite.best/hbo.west.us.png" group-title="US",HBO (West) US
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/1e1bfc932681763cb6c10912daf28a7f
@@ -3682,6 +2830,9 @@ http://10.10.10.116:34400/stream/db5dbdb632bdb20c5c7d96c105aa1d2b
 #EXTINF:0 channelID="x-ID.189" tvg-chno="9186" tvg-name="HDNet Movies" tvg-id="9186" tvg-logo="https://media.starlite.best/hdnet.movies.us.png" group-title="US",HDNet Movies
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/a7ab52e4e6aff8b26ebdec65bed23a72
+#EXTINF:0 channelID="x-ID.179" tvg-chno="9188" tvg-name="CBS KCAL Los Angeles" tvg-id="9188" tvg-logo="https://media.starlite.best/kcal.los.angeles.us.png" group-title="US",CBS KCAL Los Angeles
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://10.10.10.116:34400/stream/6756d57652d8428d222ad26adbac9483
 #EXTINF:0 channelID="x-ID.192" tvg-chno="9189" tvg-name="HillSong" tvg-id="9189" tvg-logo="https://media.starlite.best/hillsong.channel.us.png" group-title="US",HillSong
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/30768bd0fbdacd35096e7cc1d01bb4d2
@@ -3835,6 +2986,9 @@ http://10.10.10.116:34400/stream/9f7970235fe64298904a993884256065
 #EXTINF:0 channelID="x-ID.296" tvg-chno="9293" tvg-name="The Movie Channel Extra" tvg-id="9293" tvg-logo="https://media.starlite.best/movie.channel.extra.us.png" group-title="US",The Movie Channel Extra
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/c710afd94bfefaf5c1c00a9e6a192e52
+#EXTINF:0 channelID="x-ID.261" tvg-chno="9295" tvg-name="Flix" tvg-id="9295" tvg-logo="https://media.starlite.best/flix.eastern.us.png" group-title="US",Flix
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://10.10.10.116:34400/stream/9b896152674b84c937412d5c00556aa5
 #EXTINF:0 channelID="x-ID.300" tvg-chno="9297" tvg-name="TMZ" tvg-id="9297" tvg-logo="https://media.starlite.best/tmz.us.png" group-title="US",TMZ
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/32525481a632ec8473bd44d89ee8f11d
@@ -3907,18 +3061,24 @@ http://10.10.10.116:34400/stream/f1ea09e30ec360d180d266f97b18e5d8
 #EXTINF:0 channelID="x-ID.303" tvg-chno="9335" tvg-name="Toros TV" tvg-id="9335" tvg-logo="https://media.starlite.best/toros.es.png" group-title="US",Toros TV
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/10eaa85dc679217c594f6146ed172f81
+#EXTINF:0 channelID="x-ID.309" tvg-chno="9341" tvg-name="NHL Center Ice Plus 02" tvg-id="9341" tvg-logo="https://media.starlite.best/nhl.center.ice.2.ca.png" group-title="US",NHL Center Ice Plus 02
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://10.10.10.116:34400/stream/ab987f93048861f8c1c3cb268735db9f
 #EXTINF:0 channelID="x-ID.355" tvg-chno="9346" tvg-name="beIN SPORTS 2" tvg-id="9346" tvg-logo="https://media.starlite.best/bein.sports.2.fr.png" group-title="US",beIN SPORTS 2
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/556825650bc71573246e831f65a5c0f1
-#EXTINF:0 channelID="x-ID.350" tvg-chno="9353" tvg-name="TVA Sports CA" tvg-id="9353" tvg-logo="https://media.starlite.best/tva.sports.ca.png" group-title="US",TVA Sports CA
+#EXTINF:0 channelID="x-ID.350" tvg-chno="9353" tvg-name="NHL Center Ice Plus 03" tvg-id="9353" tvg-logo="https://media.starlite.best/nhl.center.ice.3.ca.png" group-title="US",NHL Center Ice Plus 03
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://10.10.10.116:34400/stream/e1bf89b940721ebfe1a957ecbe0365c2
+http://10.10.10.116:34400/stream/5ee0a2093cb702cc497b32e00d989880
 #EXTINF:0 channelID="x-ID.160" tvg-chno="9357" tvg-name="Fox Sports MORE" tvg-id="9357" tvg-logo="https://media.starlite.best/nsw.sydney.fox.sports.more.au.png" group-title="US",Fox Sports MORE
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/eeb600e596fdd1257f0b4374be851452
 #EXTINF:0 channelID="x-ID.366" tvg-chno="9358" tvg-name="Blue Sport 2 CH" tvg-id="9358" tvg-logo="https://media.starlite.best/blue.sport.2.ch.png" group-title="US",Blue Sport 2 CH
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/7e1b68cdee08529b6067b1be3cf6cb34
+#EXTINF:0 channelID="x-ID.354" tvg-chno="9359" tvg-name="MGM US" tvg-id="9359" tvg-logo="https://media.starlite.best/mgm.usa.us.png" group-title="US",MGM US
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://10.10.10.116:34400/stream/4675c8337bf4520e220d814b302ec0d1
 #EXTINF:0 channelID="x-ID.371" tvg-chno="9361" tvg-name="Sport1" tvg-id="9361" tvg-logo="https://media.starlite.best/sport1.de.png" group-title="US",Sport1
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/9ba642823c0adc8708e108f822bfe6b0
@@ -3928,6 +3088,9 @@ http://10.10.10.116:34400/stream/45087ebdfa69bea9c71b17cb1e24dac3
 #EXTINF:0 channelID="x-ID.376" tvg-chno="9367" tvg-name="Combate" tvg-id="9367" tvg-logo="https://media.starlite.best/combate.br.png" group-title="US",Combate
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/0df0cdc69b3641b6c50d88822be24f3e
+#EXTINF:0 channelID="x-ID.368" tvg-chno="9370" tvg-name="Premiere 6 BR" tvg-id="9370" tvg-logo="https://media.starlite.best/premiere.6.br.png" group-title="US",Premiere 6 BR
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://10.10.10.116:34400/stream/bef41fc58a912ebfd278ae2dcfe757e4
 #EXTINF:0 channelID="x-ID.362" tvg-chno="9374" tvg-name="Music Choice Rap 2000" tvg-id="9374" tvg-logo="https://media.starlite.best/music.choice.2k.png" group-title="US",Music Choice Rap 2000
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/ac50c6907a22b5da47da513afc5255e4
@@ -3952,12 +3115,18 @@ http://10.10.10.116:34400/stream/bb8b0b8b7073d93764d8c9af178f1a4f
 #EXTINF:0 channelID="x-ID.401" tvg-chno="9392" tvg-name="Eleven Sports 2 PT" tvg-id="9392" tvg-logo="https://media.starlite.best/eleven.sports.2.pt.png" group-title="US",Eleven Sports 2 PT
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/e8d0799450cee4f2dce73f482e6850b9
+#EXTINF:0 channelID="x-ID.378" tvg-chno="9393" tvg-name="TVG 2 Horse Racing US" tvg-id="9393" tvg-logo="https://media.starlite.best/tvg.2.horse.racing.us.png" group-title="US",TVG 2 Horse Racing US
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://10.10.10.116:34400/stream/2b15009a4edf5d91c53da470d9f9c7b9
 #EXTINF:0 channelID="x-ID.403" tvg-chno="9394" tvg-name="Eleven Sports 4 PT" tvg-id="9394" tvg-logo="https://media.starlite.best/eleven.sports.4.pt.png" group-title="US",Eleven Sports 4 PT
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/eeea439a1cf570eed18ecd5d667b1978
 #EXTINF:0 channelID="x-ID.434" tvg-chno="9396" tvg-name="Viasat Golf DK" tvg-id="9396" tvg-logo="https://media.starlite.best/viasat.golf.dk.png" group-title="US",Viasat Golf DK
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/b1e7cd272422fc0c188aa0cf77b80fb2
+#EXTINF:0 channelID="x-ID.402" tvg-chno="9397" tvg-name="The Word Network US" tvg-id="9397" tvg-logo="https://media.starlite.best/the.word.network.us.png" group-title="US",The Word Network US
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://10.10.10.116:34400/stream/84067d0c0bdaf81e8e2fce253acf5204
 #EXTINF:0 channelID="x-ID.409" tvg-chno="9400" tvg-name="ESPN 2" tvg-id="9400" tvg-logo="https://media.starlite.best/espn.2.nl.png" group-title="US",ESPN 2
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/d38b661e5ac2ad3615d6652edc13fcee
@@ -3982,6 +3151,9 @@ http://10.10.10.116:34400/stream/e6dcb3b2aa0165fbafc0c4e61af87910
 #EXTINF:0 channelID="x-ID.430" tvg-chno="9421" tvg-name="Eurosport 2 DK" tvg-id="9421" tvg-logo="https://media.starlite.best/eurosport.2.dk.png" group-title="US",Eurosport 2 DK
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/c65ddb20fd2e3c91d6660deaeee1af37
+#EXTINF:0 channelID="x-ID.412" tvg-chno="9422" tvg-name="EIR Sports 1 UK" tvg-id="9422" tvg-logo="https://media.starlite.best/eir.sports.1.uk.png" group-title="US",EIR Sports 1 UK
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://10.10.10.116:34400/stream/7ff02aab16e88d82d77960b4fd516241
 #EXTINF:0 channelID="x-ID.416" tvg-chno="9424" tvg-name="TBS" tvg-id="9424" tvg-logo="https://media.starlite.best/tbs.east.us.png" group-title="US",TBS
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/f106ab583b6c9186fc57fc46a78eee9d
@@ -4012,15 +3184,27 @@ http://10.10.10.116:34400/stream/7c4d6242ea225e434cdc9d85a374c2fc
 #EXTINF:0 channelID="x-ID.465" tvg-chno="9455" tvg-name="Sport Klub" tvg-id="9455" tvg-logo="https://media.starlite.best/sk.hr.png" group-title="US",Sport Klub
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/127b34cedbdbad385422d7f24ffb0c4e
+#EXTINF:0 channelID="x-ID.466" tvg-chno="9459" tvg-name="Benfica TV PT" tvg-id="9459" tvg-logo="https://media.starlite.best/benfica.pt.png" group-title="US",Benfica TV PT
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://10.10.10.116:34400/stream/9c628705dfbf9c644345a50f34110ff5
 #EXTINF:0 channelID="x-ID.476" tvg-chno="9460" tvg-name="Willow Cricket" tvg-id="9460" tvg-logo="https://media.starlite.best/willow.cricket.us.png" group-title="US",Willow Cricket
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/0710c90397c5f41375c4e0ca0d885ec6
+#EXTINF:0 channelID="x-ID.469" tvg-chno="9461" tvg-name="Bola TV" tvg-id="9461" tvg-logo="https://media.starlite.best/bola.tv.pt.png" group-title="US",Bola TV
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://10.10.10.116:34400/stream/c87b9737ee847fa9bf6139737094997c
+#EXTINF:0 channelID="x-ID.473" tvg-chno="9463" tvg-name="Eleven Sports 3 PT" tvg-id="9463" tvg-logo="https://media.starlite.best/eleven.sports.3.pt.png" group-title="US",Eleven Sports 3 PT
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://10.10.10.116:34400/stream/31bb2a26bb7e2ce9417076f964572824
 #EXTINF:0 channelID="x-ID.470" tvg-chno="9464" tvg-name="Big Ten Network US" tvg-id="9464" tvg-logo="https://media.starlite.best/big.ten.network.us.png" group-title="US",Big Ten Network US
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/89cb232576cafdb1495041758aeb02b7
-#EXTINF:0 channelID="x-ID.477" tvg-chno="9466" tvg-name="EWTN Latin America" tvg-id="9466" tvg-logo="https://media.starlite.best/ewtn.latin.america.us.png" group-title="US",EWTN Latin America
+#EXTINF:0 channelID="x-ID.474" tvg-chno="9465" tvg-name="Eurosport 2 UK" tvg-id="9465" tvg-logo="https://media.starlite.best/eurosport.2.uk.png" group-title="US",Eurosport 2 UK
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://10.10.10.116:34400/stream/61054c059897086ac0d69c821bf7f9b1
+http://10.10.10.116:34400/stream/3f09c319a27cd610a6de6212c803c8cc
+#EXTINF:0 channelID="x-ID.477" tvg-chno="9467" tvg-name="GAME+" tvg-id="9467" tvg-logo="https://media.starlite.best/game.us.png" group-title="US",GAME+
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://10.10.10.116:34400/stream/7de0819dcc67de58a376c6621a109df7
 #EXTINF:0 channelID="x-ID.497" tvg-chno="9471" tvg-name="NBC Sports Philadelphia+ US" tvg-id="9471" tvg-logo="https://media.starlite.best/nbc.sports.philadelphia.plus.us.png" group-title="US",NBC Sports Philadelphia+ US
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/452598cfdb95785ea1f6573c35c3e307
@@ -4033,6 +3217,9 @@ http://10.10.10.116:34400/stream/67d8a3726188ffd47b4f57f4d2d872df
 #EXTINF:0 channelID="x-ID.501" tvg-chno="9479" tvg-name="DIGI Sport 4" tvg-id="9479" tvg-logo="https://media.starlite.best/digi.sport.4.ro.png" group-title="US",DIGI Sport 4
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/017b34616889528ac07060a54c2bff7f
+#EXTINF:0 channelID="x-ID.493" tvg-chno="9480" tvg-name="Ginx eSports TV CA" tvg-id="9480" tvg-logo="https://media.starlite.best/ginx.esports.tv.canada.us.png" group-title="US",Ginx eSports TV CA
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://10.10.10.116:34400/stream/8dfcb324379bd06df4771a990896c970
 #EXTINF:0 channelID="x-ID.512" tvg-chno="9481" tvg-name="Pro X" tvg-id="9481" tvg-logo="https://media.starlite.best/pro.x.ro.png" group-title="US",Pro X
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/6d42933480affb8f0df97fccf70c759e
@@ -4042,18 +3229,30 @@ http://10.10.10.116:34400/stream/ebc55348e69a7e5dd833d4e9be5baa6b
 #EXTINF:0 channelID="x-ID.515" tvg-chno="9492" tvg-name="Setanta Sports HD UA" tvg-id="9492" tvg-logo="https://media.starlite.best/1434.ua.png" group-title="US",Setanta Sports HD UA
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/364bdcbf70bb089ca2d57c01fef52178
-#EXTINF:0 channelID="x-ID.525" tvg-chno="9494" tvg-name="Flix" tvg-id="9494" tvg-logo="https://media.starlite.best/flix.eastern.us.png" group-title="US",Flix
+#EXTINF:0 channelID="x-ID.527" tvg-chno="9494" tvg-name="Premiere 2" tvg-id="9494" tvg-logo="https://media.starlite.best/premiere.2.br.png" group-title="US",Premiere 2
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://10.10.10.116:34400/stream/9b896152674b84c937412d5c00556aa5
+http://10.10.10.116:34400/stream/d03148a09188526f2a00442459a3257a
+#EXTINF:0 channelID="x-ID.532" tvg-chno="9496" tvg-name="Premiere 3" tvg-id="9496" tvg-logo="https://media.starlite.best/premiere.3.br.png" group-title="US",Premiere 3
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://10.10.10.116:34400/stream/59d898492cf4988b0a393653fb3b3c36
 #EXTINF:0 channelID="x-ID.509" tvg-chno="9500" tvg-name="Sky Sport 24" tvg-id="9500" tvg-logo="https://media.starlite.best/sky.sport24.it.png" group-title="US",Sky Sport 24
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/5da9646f47150d1b7c88dc34071b131b
+#EXTINF:0 channelID="x-ID.538" tvg-chno="9509" tvg-name="Premiere 5" tvg-id="9509" tvg-logo="https://media.starlite.best/premiere.5.br.png" group-title="US",Premiere 5
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://10.10.10.116:34400/stream/3e3f6464b86127440b31a3b89c66ed0e
 #EXTINF:0 channelID="x-ID.526" tvg-chno="9517" tvg-name="Sport Klub 1" tvg-id="9517" tvg-logo="https://media.starlite.best/sk.1.hr.png" group-title="US",Sport Klub 1
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/06c5f42173a1ac316f9b5df3867d3b21
+#EXTINF:0 channelID="x-ID.546" tvg-chno="9518" tvg-name="Premiere 8" tvg-id="9518" tvg-logo="https://media.starlite.best/premiere.8.br.png" group-title="US",Premiere 8
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://10.10.10.116:34400/stream/2df6a16c5169ae7826ab3440930bb37a
 #EXTINF:0 channelID="x-ID.531" tvg-chno="9522" tvg-name="Sport TV 1 PT" tvg-id="9522" tvg-logo="https://media.starlite.best/sport.tv1.pt.png" group-title="US",Sport TV 1 PT
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/130a77bdbca3a2ed13364d09869bc452
+#EXTINF:0 channelID="x-ID.548" tvg-chno="9523" tvg-name="Premiere Clubes" tvg-id="9523" tvg-logo="https://media.starlite.best/premiere.clubes.br.png" group-title="US",Premiere Clubes
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://10.10.10.116:34400/stream/b5bc01515fc7883d7401b3986b7ba0cb
 #EXTINF:0 channelID="x-ID.533" tvg-chno="9524" tvg-name="Sport TV 3 PT" tvg-id="9524" tvg-logo="https://media.starlite.best/sport.tv3.pt.png" group-title="US",Sport TV 3 PT
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/fcd43c078d51db8c65bf012702ae8677
@@ -4066,6 +3265,9 @@ http://10.10.10.116:34400/stream/5099a389ca2000bd07462074480ebba9
 #EXTINF:0 channelID="x-ID.537" tvg-chno="9528" tvg-name="Sport TV Plus PT" tvg-id="9528" tvg-logo="https://media.starlite.best/sport.tv.pt.png" group-title="US",Sport TV Plus PT
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/d0b0e03fa935f808c8f446621166ae4c
+#EXTINF:0 channelID="x-ID.558" tvg-chno="9529" tvg-name="RDS 2 FR" tvg-id="9529" tvg-logo="https://media.starlite.best/rds.2.ca.png" group-title="US",RDS 2 FR
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://10.10.10.116:34400/stream/19e4614eb509545325af4b8a4427e5bc
 #EXTINF:0 channelID="x-ID.540" tvg-chno="9531" tvg-name="SporTV" tvg-id="9531" tvg-logo="https://media.starlite.best/sportv.br.png" group-title="US",SporTV
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/536e359f507d285afb07e5395610444a
@@ -4075,15 +3277,39 @@ http://10.10.10.116:34400/stream/6ce460d9d1c2e575489cec45a99506ff
 #EXTINF:0 channelID="x-ID.542" tvg-chno="9533" tvg-name="SporTV3" tvg-id="9533" tvg-logo="https://media.starlite.best/sportv3.br.png" group-title="US",SporTV3
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/1aff518e81261d4ffa8ee212521edd32
+#EXTINF:0 channelID="x-ID.561" tvg-chno="9534" tvg-name="Sky Sport Uno" tvg-id="9534" tvg-logo="https://media.starlite.best/sky.sport.uno.it.png" group-title="US",Sky Sport Uno
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://10.10.10.116:34400/stream/9f84ff461dc16da11231b68ca089fbd6
 #EXTINF:0 channelID="x-ID.552" tvg-chno="9543" tvg-name="Teledeporte" tvg-id="9543" tvg-logo="https://media.starlite.best/teledeporte.es.png" group-title="US",Teledeporte
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/895c14ccefbdae895e684c11b38cd500
+#EXTINF:0 channelID="x-ID.562" tvg-chno="9547" tvg-name="Sport TV 2 PT" tvg-id="9547" tvg-logo="https://media.starlite.best/sport.tv2.pt.png" group-title="US",Sport TV 2 PT
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://10.10.10.116:34400/stream/e9019f8b28aec1f01ead1a98d70b4277
+#EXTINF:0 channelID="x-ID.567" tvg-chno="9549" tvg-name="Star Sport Select 1" tvg-id="9549" tvg-logo="https://media.starlite.best/star.sports.select.1.hd.in.png" group-title="US",Star Sport Select 1
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://10.10.10.116:34400/stream/2f50574239b2b24d53a7e28e42a338a1
 #EXTINF:0 channelID="x-ID.559" tvg-chno="9550" tvg-name="TV 2 Sportskanalen NO" tvg-id="9550" tvg-logo="https://media.starlite.best/tv2.sport.1.no.png" group-title="US",TV 2 Sportskanalen NO
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/cea7254fb1fc73fd646faf95ecbaa5a8
+#EXTINF:0 channelID="x-ID.571" tvg-chno="9552" tvg-name="Star Sport Select 2" tvg-id="9552" tvg-logo="https://media.starlite.best/star.sports.select.2.hd.in.png" group-title="US",Star Sport Select 2
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://10.10.10.116:34400/stream/06614dd6b18c011a0d97b81abb06d53a
+#EXTINF:0 channelID="x-ID.572" tvg-chno="9553" tvg-name="Star Sports 1" tvg-id="9553" tvg-logo="https://media.starlite.best/star.sports.1.in.png" group-title="US",Star Sports 1
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://10.10.10.116:34400/stream/2a6395763ff4d099579b1306af04cc24
+#EXTINF:0 channelID="x-ID.619" tvg-chno="9557" tvg-name="TVA Sports CA" tvg-id="9557" tvg-logo="https://media.starlite.best/tva.sports.ca.png" group-title="US",TVA Sports CA
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://10.10.10.116:34400/stream/e1bf89b940721ebfe1a957ecbe0365c2
+#EXTINF:0 channelID="x-ID.681" tvg-chno="9559" tvg-name="Win Sports" tvg-id="9559" tvg-logo="https://media.starlite.best/win.sports.co.png" group-title="US",Win Sports
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://10.10.10.116:34400/stream/9ca896da9791c67f8a37a3304de310a9
 #EXTINF:0 channelID="x-ID.569" tvg-chno="9560" tvg-name="Viasat Sport" tvg-id="9560" tvg-logo="https://media.starlite.best/viasat.sport.ru.png" group-title="US",Viasat Sport
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/7d0514e5c76f4927d38dc6519a236c75
+#EXTINF:0 channelID="x-ID.682" tvg-chno="9561" tvg-name="WooHoo" tvg-id="9561" tvg-logo="https://media.starlite.best/woohoo.br.png" group-title="US",WooHoo
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://10.10.10.116:34400/stream/1166a14505d57df0a9c406650300fa73
 #EXTINF:0 channelID="x-ID.574" tvg-chno="9565" tvg-name="Ziggo Sport Golf" tvg-id="9565" tvg-logo="https://media.starlite.best/ziggo.sport.golf.nl.png" group-title="US",Ziggo Sport Golf
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://10.10.10.116:34400/stream/11a33cb1d042c4b247b2faa3a1278a98
