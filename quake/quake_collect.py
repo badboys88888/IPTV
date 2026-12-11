@@ -244,8 +244,7 @@ def collect_nodes():
     pool = POOL_DIR / "ips_node.txt"
     for country in ["CN", "JP", "KR", "US", "SG", "DE", "HK", "TW"]:
         found = quake_search(
-            f'title:"Directory listing for /" AND body:"sub" AND country:"{COUNTRY[country]}" AND is_domain:"true"',
-            size=20)
+            f'title:"Directory listing for /" AND body:"sub" AND country:"{COUNTRY[country]}"', size=20)
         if found:
             added = save_pool(pool, found)
             log(f"[node {country}] 搜到 {len(found)}, 新增 {added}")
