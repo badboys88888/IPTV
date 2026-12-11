@@ -1,29 +1,271 @@
-import os;os.makedirs('quake',exist_ok=True)
 #!/usr/bin/env python3
-import json,os,urllib.request,time,urllib.parse
-KEY=os.getenv("QUAKE_KEY",""); COOKIE=os.getenv("QUAKE_COOKIE","")
-def q_cookie(query,size=100):
- url='https://quake.360.net/api/v3/search/quake_service'
- req=urllib.request.Request(url,data=json.dumps({"query":query,"start":0,"size":size}).encode(),headers={'Content-Type':'application/json','Cookie':COOKIE})
- d=json.load(urllib.request.urlopen(req,timeout=30)); return d
-def q_api(query,size=100):
- req=urllib.request.Request('https://quake.360.net/api/v3/search/quake_service',data=json.dumps({"query":query,"start":0,"size":size}).encode(),headers={'Content-Type':'application/json','X-QuakeToken':KEY})
- return json.load(urllib.request.urlopen(req,timeout=30))
-def q(query,size=20):
- d=None
- if COOKIE:
-  try: d=q_cookie(query,size)
-  except: pass
- if not d or not d.get('data'): print('cookie fail',query); return []
- out=[]
- for x in d.get('data',[]):
-  h=x.get('hostname') or x.get('ip')
-  if h and '*' not in h: out.append(f"{h}:{x['port']}")
- return out
-provs={"sciptv":"四川","bjiptv":"北京","cqiptv":"重庆","fjiptv":"福建","gdiptv":"广东","gxiptv":"广西","gziptv":"贵州","hbiptv":"湖北","hebiptv":"河北","henaniptv":"河南","hniptv":"湖南","jsiptv":"江苏","jxiptv":"江西","nmiptv":"内蒙古","sdiptv":"山东","shiptv":"上海","shxiptv":"陕西","sxiptv":"山西","tjiptv":"天津","xjiptv":"新疆","yniptv":"云南","zjiptv":"浙江"}
-for cat,prov in provs.items():
- hosts=q(f'udpxy AND province:"{prov}"'); print(cat,len(hosts))
- open(f'quake/ips_{cat}.txt','a').write('\n'.join(hosts)+'\n'); time.sleep(2)
-for country in ["CN","JP","KR","US","SG","DE","HK","TW"]:
- hosts=q(f'title:"Directory listing for /" AND body:"sub" AND country:"{country}"'); print('node',country,len(hosts))
- open('quake/ips_node.txt','a').write('\n'.join(hosts)+'\n'); time.sleep(2)
+# -*- coding: utf-8 -*-
+"""
+Quake cookie 版 IPTV 匹配:
+1. m3u/txt 里当前源能播 -> 不换
+2. 当前源坏了 -> 先测 quake/ips_<省>.txt 里保存的域名/IP
+3. txt 里也没有能播的 -> 用 QUAKE_COOKIE 网页接口搜索(不扣积分)
+4. 搜到的域名/IP 去重存回 txt, 下次先用 txt
+5. 找到能播的 -> 替换对应分组 m3u/txt
+API 已停用(每条扣1积分), 只用 cookie。
+"""
+import json, os, re, sys, time, urllib.request
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from datetime import datetime
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+if not (ROOT / "config.json").exists():
+    ROOT = Path.cwd()
+POOL_DIR = ROOT / "quake"
+POOL_DIR.mkdir(exist_ok=True)
+COOKIE = os.getenv("QUAKE_COOKIE", "")
+USED = set()
+SEARCH_CACHE = {}
+
+PROV_CAT = {"四川":"sciptv","北京":"bjiptv","重庆":"cqiptv","福建":"fjiptv","广东":"gdiptv",
+"广西":"gxiptv","贵州":"gziptv","湖北":"hbiptv","河北":"hebiptv","河南":"henaniptv",
+"湖南":"hniptv","江苏":"jsiptv","江西":"jxiptv","内蒙古":"nmiptv","山东":"sdiptv",
+"上海":"shiptv","陕西":"shxiptv","山西":"sxiptv","天津":"tjiptv","新疆":"xjiptv",
+"云南":"yniptv","浙江":"zjiptv"}
+COUNTRY = {"CH":"Switzerland","KR":"Korea","CN":"China","JP":"Japan","US":"United States",
+"SG":"Singapore","DE":"Germany","HK":"Hongkong","TW":"Taiwan"}
+
+def log(*a):
+    print(*a, flush=True)
+
+# ---------- Quake cookie 搜索 ----------
+def quake_search(query, size=20):
+    if query in SEARCH_CACHE:
+        return SEARCH_CACHE[query]
+    out = []
+    if not COOKIE:
+        log("  没设 QUAKE_COOKIE, 跳过搜索")
+        SEARCH_CACHE[query] = out
+        return out
+    try:
+        req = urllib.request.Request(
+            "https://quake.360.net/api/v3/search/quake_service",
+            data=json.dumps({"query": query, "start": 0, "size": size}).encode(),
+            headers={"Content-Type": "application/json", "Cookie": COOKIE})
+        d = json.load(urllib.request.urlopen(req, timeout=30))
+        for x in d.get("data", []):
+            h = x.get("hostname") or x.get("ip")
+            if h and "*" not in h and x.get("port"):
+                out.append(f"{h}:{x['port']}")
+    except Exception as e:
+        log(f"  Quake搜索失败: {e}")
+    out = list(dict.fromkeys(out))
+    SEARCH_CACHE[query] = out
+    log(f"  Quake搜到 {len(out)} 个: {query}")
+    return out
+
+def build_query(cfg):
+    q = cfg.get("fofa_query", "")
+    parts = ['server:"udpxy"']
+    region = cfg.get("prefer_region", "")
+    m = re.search(r'country\s*=\s*"?([A-Z]{2})"?', q)
+    if region and re.search(r"[\u4e00-\u9fff]", region) and not m:
+        parts.append(f'province:"{region}"')
+        parts.append('country:"China"')
+    elif m:
+        parts.append(f'country:"{COUNTRY.get(m.group(1), m.group(1))}"')
+    if cfg.get("require_domain") or "is_domain" in q:
+        parts.append('is_domain:"true"')
+    return " AND ".join(parts)
+
+# ---------- txt 池 ----------
+def pool_path(cfg):
+    region = cfg.get("prefer_region", "")
+    cat = PROV_CAT.get(region)
+    if not cat:
+        out = cfg.get("output_m3u", "")
+        cat = Path(out).stem if out and Path(out).stem != "iptv" else "all"
+    return POOL_DIR / f"ips_{cat}.txt"
+
+def load_pool(path):
+    if not path.exists():
+        return []
+    hosts = [l.strip() for l in path.read_text(encoding="utf-8", errors="ignore").splitlines()]
+    hosts = [h for h in hosts if h and "*" not in h and ":" in h]
+    return list(dict.fromkeys(hosts))
+
+def save_pool(path, hosts):
+    old = load_pool(path)
+    merged = list(dict.fromkeys(old + hosts))
+    # 域名优先, 管得久
+    merged.sort(key=lambda h: (bool(re.match(r"\d+\.\d+\.\d+\.\d+", h)), h))
+    path.write_text("\n".join(merged) + "\n", encoding="utf-8")
+    return len(merged) - len(old)
+
+# ---------- 测源 ----------
+def test_host(host, udp):
+    try:
+        req = urllib.request.Request(f"http://{host}/udp/{udp}",
+                                     headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=3) as r:
+            if r.status == 200:
+                chunk = r.read(4096)
+                if chunk and b"<html" not in chunk[:500].lower():
+                    return host
+    except Exception:
+        pass
+    return None
+
+def find_playable(hosts, udp, label):
+    hosts = [h for h in hosts if h not in USED]
+    if not hosts:
+        return None
+    # 域名先测
+    hosts.sort(key=lambda h: bool(re.match(r"\d+\.\d+\.\d+\.\d+", h)))
+    log(f"  {label}: 测 {len(hosts)} 个")
+    with ThreadPoolExecutor(max_workers=50) as ex:
+        futs = {ex.submit(test_host, h, udp): h for h in hosts}
+        for f in as_completed(futs):
+            host = f.result()
+            if host:
+                ex.shutdown(wait=False, cancel_futures=True)
+                return host
+    return None
+
+# ---------- m3u/txt 当前源与替换 ----------
+def current_host_m3u(text, group):
+    lines = text.splitlines()
+    for i, line in enumerate(lines):
+        if line.startswith("#EXTINF") and f'group-title="{group}"' in line:
+            if i + 1 < len(lines) and "/udp/" in lines[i + 1]:
+                m = re.match(r"https?://([^/]+)/udp/", lines[i + 1].strip())
+                if m:
+                    return m.group(1)
+    return None
+
+def current_host_txt(text, group):
+    in_group = False
+    for line in text.splitlines():
+        if "#genre#" in line:
+            in_group = group in line
+            continue
+        if in_group and "/udp/" in line:
+            m = re.search(r"https?://([^/]+)/udp/", line)
+            if m:
+                return m.group(1)
+    return None
+
+def replace_m3u(text, group, new_host):
+    lines, out, i = text.splitlines(), [], 0
+    while i < len(lines):
+        line = lines[i]
+        if line.startswith("#EXTINF") and f'group-title="{group}"' in line:
+            out.append(line)
+            if i + 1 < len(lines) and "/udp/" in lines[i + 1]:
+                stream = lines[i + 1].split("/udp/")[-1].strip()
+                out.append(f"http://{new_host}/udp/{stream}")
+                i += 2
+                continue
+        out.append(line)
+        i += 1
+    return "\n".join(out) + "\n"
+
+def replace_txt(text, group, new_host):
+    out, in_group = [], False
+    for line in text.splitlines():
+        if "#genre#" in line:
+            in_group = group in line
+            out.append(line)
+            continue
+        if in_group and "," in line and "/udp/" in line:
+            name, url = line.split(",", 1)
+            stream = url.split("/udp/")[-1].strip()
+            out.append(f"{name},http://{new_host}/udp/{stream}")
+        else:
+            out.append(line)
+    return "\n".join(out) + "\n"
+
+FILE_CACHE = {}
+
+def read_file(name):
+    if name in FILE_CACHE:
+        return FILE_CACHE[name]
+    p = ROOT / name
+    return p.read_text(encoding="utf-8", errors="ignore") if p.exists() else ""
+
+def process_group(cfg):
+    name = cfg["name"]
+    udp = cfg.get("test_udp")
+    m3u_name, txt_name = cfg.get("output_m3u"), cfg.get("output_txt")
+    m3u_text = read_file(m3u_name) if m3u_name else ""
+    txt_text = read_file(txt_name) if txt_name else ""
+    if not udp:
+        m = re.search(r"/udp/([0-9.]+:\d+)", m3u_text or txt_text)
+        udp = m.group(1) if m else None
+    if not udp:
+        log(f"[{name}] 没测试流, 跳过")
+        return
+    log(f"\n[{name}] 测试流 udp/{udp}")
+
+    # 1. 当前源能播不换
+    cur = (current_host_m3u(m3u_text, name) if m3u_text else None) or \
+          (current_host_txt(txt_text, name) if txt_text else None)
+    if cur and test_host(cur, udp):
+        USED.add(cur)
+        log(f"[{name}] 当前源 {cur} 能播, 不换")
+        return
+    if cur:
+        log(f"[{name}] 当前源 {cur} 坏了, 找新的")
+
+    # 2. 先测 txt 池
+    pool = pool_path(cfg)
+    best = find_playable(load_pool(pool), udp, f"txt池 {pool.name}")
+
+    # 3. txt 没有 -> Quake cookie 搜, 存回 txt 再测
+    if not best:
+        found = quake_search(build_query(cfg), size=20)
+        if found:
+            added = save_pool(pool, found)
+            log(f"  存回 {pool.name}, 新增 {added} 个")
+            best = find_playable(found, udp, "Quake新搜")
+            time.sleep(2)
+
+    if not best:
+        log(f"[{name}] 没找到能播的, 保持原样")
+        return
+
+    USED.add(best)
+    ts = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+    if m3u_name and m3u_text:
+        updated = re.sub(r"# 更新时间:.*", f"# 更新时间: {ts}", replace_m3u(m3u_text, name, best))
+        FILE_CACHE[m3u_name] = updated
+    if txt_name and txt_text:
+        updated = re.sub(r"# 更新时间:.*", f"# 更新时间: {ts}", replace_txt(txt_text, name, best))
+        FILE_CACHE[txt_name] = updated
+    log(f"[{name}] 换成 {best}")
+
+def collect_nodes():
+    pool = POOL_DIR / "ips_node.txt"
+    for country in ["CN", "JP", "KR", "US", "SG", "DE", "HK", "TW"]:
+        found = quake_search(
+            f'title:"Directory listing for /" AND body:"sub" AND country:"{COUNTRY[country]}" AND is_domain:"true"',
+            size=20)
+        if found:
+            added = save_pool(pool, found)
+            log(f"[node {country}] 搜到 {len(found)}, 新增 {added}")
+        time.sleep(2)
+
+def main():
+    log(f"=== Quake匹配开始 {datetime.now():%Y-%m-%d %H:%M:%S} ===")
+    cfg_file = ROOT / "config.json"
+    groups = json.loads(cfg_file.read_text(encoding="utf-8")) if cfg_file.exists() else []
+    log(f"共 {len(groups)} 个分组")
+    for cfg in groups:
+        try:
+            process_group(cfg)
+        except Exception as e:
+            log(f"[{cfg.get('name','?')}] 异常: {e}")
+    for name, content in FILE_CACHE.items():
+        (ROOT / name).write_text(content, encoding="utf-8")
+        log(f"已写入 {name}")
+    collect_nodes()
+    log("=== 完成 ===")
+
+if __name__ == "__main__":
+    main()
