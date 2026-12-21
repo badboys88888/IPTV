@@ -58,17 +58,30 @@ def quake_search(query, size=20):
         return out
     try:
         req = urllib.request.Request(
-            "https://quake.360.net/api/v3/search/quake_service",
-            data=json.dumps({"query": query, "start": 0, "size": size}).encode(),
-            headers={"Content-Type": "application/json", "Cookie": COOKIE})
+            "https://quake.360.net/api/search/query_string/quake_service",
+            data=json.dumps({"query": query, "start": 0, "size": size, "latest": True,
+                             "ignore_cache": False, "shortcuts": [],
+                             "device": {"device_type": "pc", "os": "Windows", "os_version": "10",
+                                        "language": "zh-CN", "network": "", "browser_info": "Chrome",
+                                        "fingerprint": "", "user_agent": "Mozilla/5.0",
+                                        "date": "", "UUID": ""}}).encode(),
+            headers={"Content-Type": "application/json", "Cookie": COOKIE,
+                     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36",
+                     "Referer": "https://quake.360.net/quake/"})
         with urllib.request.urlopen(req, timeout=30) as resp:
             body = resp.read().decode("utf-8", "ignore")
             print(f"  Quake接口 HTTP {resp.status}, 返回前200字: {body[:200]}", flush=True)
             d = json.loads(body)
-        for x in d.get("data", []):
-            h = x.get("hostname") or x.get("ip")
-            if h and "*" not in h and x.get("port"):
-                out.append(f"{h}:{x['port']}")
+        items = d.get("data") or []
+        if isinstance(items, dict):
+            items = items.get("list") or items.get("data") or []
+        for x in items:
+            svc = x.get("service") or {}
+            loc = x.get("location") or {}
+            h = x.get("hostname") or svc.get("hostname") or loc.get("hostname") or x.get("ip") or svc.get("ip") or loc.get("ip")
+            port = x.get("port") or svc.get("port") or loc.get("port")
+            if h and "*" not in h and port:
+                out.append(f"{h}:{port}")
     except Exception as e:
         log(f"  Quake搜索失败: {e}")
     out = list(dict.fromkeys(out))
