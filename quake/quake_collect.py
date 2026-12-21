@@ -20,6 +20,19 @@ if not (ROOT / "config.json").exists():
 POOL_DIR = ROOT / "quake"
 POOL_DIR.mkdir(exist_ok=True)
 COOKIE = os.getenv("QUAKE_COOKIE", "")
+def _normalize_cookie(raw):
+    raw = (raw or "").strip()
+    if "\t" in raw or "\n" in raw:
+        pairs = []
+        for line in raw.splitlines():
+            parts = line.strip().split()
+            if len(parts) >= 7 and parts[0].startswith(".") or (len(parts) >= 7 and "360" in parts[0]):
+                pairs.append(f"{parts[5]}={parts[6]}")
+        if pairs:
+            return "; ".join(pairs)
+    return raw.replace("\n", "; ").strip("; ")
+COOKIE = _normalize_cookie(COOKIE)
+print(f"QUAKE_COOKIE 已载入: 长度{len(COOKIE)}, cookie个数{COOKIE.count('=')}", flush=True)
 USED = set()
 SEARCH_CACHE = {}
 
@@ -48,7 +61,10 @@ def quake_search(query, size=20):
             "https://quake.360.net/api/v3/search/quake_service",
             data=json.dumps({"query": query, "start": 0, "size": size}).encode(),
             headers={"Content-Type": "application/json", "Cookie": COOKIE})
-        d = json.load(urllib.request.urlopen(req, timeout=30))
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            body = resp.read().decode("utf-8", "ignore")
+            print(f"  Quake接口 HTTP {resp.status}, 返回前200字: {body[:200]}", flush=True)
+            d = json.loads(body)
         for x in d.get("data", []):
             h = x.get("hostname") or x.get("ip")
             if h and "*" not in h and x.get("port"):
