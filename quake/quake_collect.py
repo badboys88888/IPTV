@@ -101,6 +101,8 @@ def build_query(cfg):
         parts.append(f'country:"{COUNTRY.get(m.group(1), m.group(1))}"')
     if cfg.get("require_domain") or "is_domain" in q:
         parts.append('is_domain:"true"')
+    if cfg.get("org"):
+        parts.append(f'org:"{cfg["org"]}"')
     return " AND ".join(parts)
 
 # ---------- txt 池 ----------
