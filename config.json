@@ -692,5 +692,16 @@
     "test_udp": "239.0.0.10:5140",
     "prefer_region": "四川",
     "org": "China Unicom"
+  },
+  {
+    "name": "辽宁联通",
+    "fofa_query": "server=\"udpxy\" && region=\"Liaoning\"",
+    "target_repo": "badboys88888/IPTV",
+    "target_m3u": "lniptv.m3u",
+    "output_m3u": "lniptv.m3u",
+    "require_domain": false,
+    "test_udp": "232.0.0.27:1234",
+    "prefer_region": "辽宁",
+    "org": "China Unicom"
   }
 ]
