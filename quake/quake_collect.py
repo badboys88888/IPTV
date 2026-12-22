@@ -40,7 +40,7 @@ PROV_CAT = {"四川":"sciptv","北京":"bjiptv","重庆":"cqiptv","福建":"fjip
 "广西":"gxiptv","贵州":"gziptv","湖北":"hbiptv","河北":"hebiptv","河南":"henaniptv",
 "湖南":"hniptv","江苏":"jsiptv","江西":"jxiptv","内蒙古":"nmiptv","山东":"sdiptv",
 "上海":"shiptv","陕西":"shxiptv","山西":"sxiptv","天津":"tjiptv","新疆":"xjiptv",
-"云南":"yniptv","浙江":"zjiptv"}
+"云南":"yniptv","浙江":"zjiptv","辽宁":"lniptv"}
 COUNTRY = {"CH":"Switzerland","KR":"Korea","CN":"China","JP":"Japan","US":"United States",
 "SG":"Singapore","DE":"Germany","HK":"Hongkong","TW":"Taiwan"}
 
