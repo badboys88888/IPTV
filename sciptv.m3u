@@ -2494,17 +2494,17 @@ http://171.90.119.31:18888/udp/239.93.60.54:5140
 http://171.90.119.31:18888/udp/239.94.2.49:5140
 #EXTINF:-1 tvg-id="凤凰卫视中文台" tvg-name="凤凰卫视中文台" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[A]",凤凰卫视中文台
 http://171.90.119.31:18888/udp/239.94.2.51:5140
-#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/sichuan.png" group-title="四川电信[A]",四川卫视
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/sichuan.png" group-title="四川电信[A]" catchup="default" catchup-days="7" catchup-source="rtsp://182.139.235.40/PLTV/88888896/224/3221227981/10000100000000060000000003732199_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",四川卫视
 http://171.90.119.31:18888/udp/239.94.0.60:5140
-#EXTINF:-1 tvg-id="陕西农林" tvg-name="陕西农林" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/shanxinonglin.png" group-title="四川电信[A]",陕西农林
+#EXTINF:-1 tvg-id="陕西农林" tvg-name="陕西农林" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/shanxinonglin.png" group-title="四川电信[A]" catchup="default" catchup-days="7" catchup-source="rtsp://182.139.235.40/PLTV/88888896/224/3221228441/622878555.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",陕西农林
 http://171.90.119.31:18888/udp/239.94.0.108:5140
 #EXTINF:-1 tvg-id="泸州新闻综合" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[A]",泸州新闻综合 tvg-name="泸州新闻综合" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[A]",泸州新闻综合
 http://171.90.119.31:18888/udp/239.94.0.163:5140
 #EXTINF:-1 tvg-id="泸州科教生活" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[A]",泸州科教生活 tvg-name="泸州科教生活" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[A]",泸州科教生活
 http://171.90.119.31:18888/udp/239.94.0.182:5140
-#EXTINF:-1 tvg-id="哈哈炫动" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[A]",炫动卡通 tvg-name="哈哈炫动" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[A]",炫动卡通
+#EXTINF:-1 tvg-id="哈哈炫动" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[A]",炫动卡通 tvg-name="哈哈炫动" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[A]" catchup="default" catchup-days="7" catchup-source="rtsp://182.139.235.40/PLTV/88888893/224/3221227155/10000100000000060000000001098393_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",炫动卡通
 http://171.90.119.31:18888/udp/239.94.1.9:5140
-#EXTINF:-1 tvg-id="嘉佳卡通" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[A]",嘉佳卡通 tvg-name="嘉佳卡通" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[A]",嘉佳卡通
+#EXTINF:-1 tvg-id="嘉佳卡通" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[A]",嘉佳卡通 tvg-name="嘉佳卡通" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[A]" catchup="default" catchup-days="7" catchup-source="rtsp://182.139.235.40/PLTV/88888893/224/3221226286/10000100000000060000000000378082_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",嘉佳卡通
 http://171.90.119.31:18888/udp/239.93.34.246:5140
 #EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/cgtn.png" group-title="四川电信[A]",CGTN欧洲
 http://171.90.119.31:18888/udp/239.94.1.61:5140
@@ -2556,17 +2556,17 @@ http://171.90.119.31:18888/udp/239.93.60.54:5140
 http://171.90.119.31:18888/udp/239.94.2.49:5140
 #EXTINF:-1 tvg-id="凤凰卫视中文台" tvg-name="凤凰卫视中文台" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[B]",凤凰卫视中文台
 http://171.90.119.31:18888/udp/239.94.2.51:5140
-#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/sichuan.png" group-title="四川电信[B]",四川卫视
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/sichuan.png" group-title="四川电信[B]" catchup="default" catchup-days="7" catchup-source="rtsp://182.139.235.40/PLTV/88888896/224/3221227981/10000100000000060000000003732199_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",四川卫视
 http://171.90.119.31:18888/udp/239.94.0.60:5140
-#EXTINF:-1 tvg-id="陕西农林" tvg-name="陕西农林" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/shanxinonglin.png" group-title="四川电信[B]",陕西农林
+#EXTINF:-1 tvg-id="陕西农林" tvg-name="陕西农林" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/shanxinonglin.png" group-title="四川电信[B]" catchup="default" catchup-days="7" catchup-source="rtsp://182.139.235.40/PLTV/88888896/224/3221228441/622878555.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",陕西农林
 http://171.90.119.31:18888/udp/239.94.0.108:5140
 #EXTINF:-1 tvg-id="泸州新闻综合" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[B]",泸州新闻综合 tvg-name="泸州新闻综合" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[B]",泸州新闻综合
 http://171.90.119.31:18888/udp/239.94.0.163:5140
 #EXTINF:-1 tvg-id="泸州科教生活" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[B]",泸州科教生活 tvg-name="泸州科教生活" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[B]",泸州科教生活
 http://171.90.119.31:18888/udp/239.94.0.182:5140
-#EXTINF:-1 tvg-id="哈哈炫动" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[B]",炫动卡通 tvg-name="哈哈炫动" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[B]",炫动卡通
+#EXTINF:-1 tvg-id="哈哈炫动" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[B]",炫动卡通 tvg-name="哈哈炫动" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[B]" catchup="default" catchup-days="7" catchup-source="rtsp://182.139.235.40/PLTV/88888893/224/3221227155/10000100000000060000000001098393_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",炫动卡通
 http://171.90.119.31:18888/udp/239.94.1.9:5140
-#EXTINF:-1 tvg-id="嘉佳卡通" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[B]",嘉佳卡通 tvg-name="嘉佳卡通" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[B]",嘉佳卡通
+#EXTINF:-1 tvg-id="嘉佳卡通" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[B]",嘉佳卡通 tvg-name="嘉佳卡通" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[B]" catchup="default" catchup-days="7" catchup-source="rtsp://182.139.235.40/PLTV/88888893/224/3221226286/10000100000000060000000000378082_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",嘉佳卡通
 http://171.90.119.31:18888/udp/239.93.34.246:5140
 #EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/cgtn.png" group-title="四川电信[B]",CGTN欧洲
 http://171.90.119.31:18888/udp/239.94.1.61:5140
@@ -2618,17 +2618,17 @@ http://182.143.112.132:40000/udp/239.93.60.54:5140
 http://182.143.112.132:40000/udp/239.94.2.49:5140
 #EXTINF:-1 tvg-id="凤凰卫视中文台" tvg-name="凤凰卫视中文台" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[C]",凤凰卫视中文台
 http://182.143.112.132:40000/udp/239.94.2.51:5140
-#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/sichuan.png" group-title="四川电信[C]",四川卫视
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/sichuan.png" group-title="四川电信[C]" catchup="default" catchup-days="7" catchup-source="rtsp://182.139.235.40/PLTV/88888896/224/3221227981/10000100000000060000000003732199_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",四川卫视
 http://182.143.112.132:40000/udp/239.94.0.60:5140
-#EXTINF:-1 tvg-id="陕西农林" tvg-name="陕西农林" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/shanxinonglin.png" group-title="四川电信[C]",陕西农林
+#EXTINF:-1 tvg-id="陕西农林" tvg-name="陕西农林" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/shanxinonglin.png" group-title="四川电信[C]" catchup="default" catchup-days="7" catchup-source="rtsp://182.139.235.40/PLTV/88888896/224/3221228441/622878555.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",陕西农林
 http://182.143.112.132:40000/udp/239.94.0.108:5140
 #EXTINF:-1 tvg-id="泸州新闻综合" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[C]",泸州新闻综合 tvg-name="泸州新闻综合" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[C]",泸州新闻综合
 http://182.143.112.132:40000/udp/239.94.0.163:5140
 #EXTINF:-1 tvg-id="泸州科教生活" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[C]",泸州科教生活 tvg-name="泸州科教生活" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[C]",泸州科教生活
 http://182.143.112.132:40000/udp/239.94.0.182:5140
-#EXTINF:-1 tvg-id="哈哈炫动" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[C]",炫动卡通 tvg-name="哈哈炫动" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[C]",炫动卡通
+#EXTINF:-1 tvg-id="哈哈炫动" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[C]",炫动卡通 tvg-name="哈哈炫动" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[C]" catchup="default" catchup-days="7" catchup-source="rtsp://182.139.235.40/PLTV/88888893/224/3221227155/10000100000000060000000001098393_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",炫动卡通
 http://182.143.112.132:40000/udp/239.94.1.9:5140
-#EXTINF:-1 tvg-id="嘉佳卡通" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[C]",嘉佳卡通 tvg-name="嘉佳卡通" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[C]",嘉佳卡通
+#EXTINF:-1 tvg-id="嘉佳卡通" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[C]",嘉佳卡通 tvg-name="嘉佳卡通" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[C]" catchup="default" catchup-days="7" catchup-source="rtsp://182.139.235.40/PLTV/88888893/224/3221226286/10000100000000060000000000378082_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",嘉佳卡通
 http://182.143.112.132:40000/udp/239.93.34.246:5140
 #EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/cgtn.png" group-title="四川电信[C]",CGTN欧洲
 http://182.143.112.132:40000/udp/239.94.1.61:5140
@@ -2680,17 +2680,17 @@ http://47.108.60.108:8002/udp/239.93.60.54:5140
 http://47.108.60.108:8002/udp/239.94.2.49:5140
 #EXTINF:-1 tvg-id="凤凰卫视中文台" tvg-name="凤凰卫视中文台" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[D]",凤凰卫视中文台
 http://47.108.60.108:8002/udp/239.94.2.51:5140
-#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/sichuan.png" group-title="四川电信[D]",四川卫视
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/sichuan.png" group-title="四川电信[D]" catchup="default" catchup-days="7" catchup-source="rtsp://182.139.235.40/PLTV/88888896/224/3221227981/10000100000000060000000003732199_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",四川卫视
 http://47.108.60.108:8002/udp/239.94.0.60:5140
-#EXTINF:-1 tvg-id="陕西农林" tvg-name="陕西农林" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/shanxinonglin.png" group-title="四川电信[D]",陕西农林
+#EXTINF:-1 tvg-id="陕西农林" tvg-name="陕西农林" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/shanxinonglin.png" group-title="四川电信[D]" catchup="default" catchup-days="7" catchup-source="rtsp://182.139.235.40/PLTV/88888896/224/3221228441/622878555.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",陕西农林
 http://47.108.60.108:8002/udp/239.94.0.108:5140
 #EXTINF:-1 tvg-id="泸州新闻综合" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[D]",泸州新闻综合 tvg-name="泸州新闻综合" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[D]",泸州新闻综合
 http://47.108.60.108:8002/udp/239.94.0.163:5140
 #EXTINF:-1 tvg-id="泸州科教生活" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[D]",泸州科教生活 tvg-name="泸州科教生活" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[D]",泸州科教生活
 http://47.108.60.108:8002/udp/239.94.0.182:5140
-#EXTINF:-1 tvg-id="哈哈炫动" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[D]",炫动卡通 tvg-name="哈哈炫动" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[D]",炫动卡通
+#EXTINF:-1 tvg-id="哈哈炫动" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[D]",炫动卡通 tvg-name="哈哈炫动" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[D]" catchup="default" catchup-days="7" catchup-source="rtsp://182.139.235.40/PLTV/88888893/224/3221227155/10000100000000060000000001098393_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",炫动卡通
 http://47.108.60.108:8002/udp/239.94.1.9:5140
-#EXTINF:-1 tvg-id="嘉佳卡通" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[D]",嘉佳卡通 tvg-name="嘉佳卡通" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[D]",嘉佳卡通
+#EXTINF:-1 tvg-id="嘉佳卡通" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[D]",嘉佳卡通 tvg-name="嘉佳卡通" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/none.png" group-title="四川电信[D]" catchup="default" catchup-days="7" catchup-source="rtsp://182.139.235.40/PLTV/88888893/224/3221226286/10000100000000060000000000378082_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",嘉佳卡通
 http://47.108.60.108:8002/udp/239.93.34.246:5140
 #EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://raw.githubusercontent.com/badboys88888/IPTV/main/icon/cgtn.png" group-title="四川电信[D]",CGTN欧洲
 http://47.108.60.108:8002/udp/239.94.1.61:5140
