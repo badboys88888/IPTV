@@ -9,7 +9,7 @@ Quake cookie 版 IPTV 匹配:
 5. 找到能播的 -> 替换对应分组 m3u/txt
 API 已停用(每条扣1积分), 只用 cookie。
 """
-import json, os, re, sys, time, urllib.request
+import ipaddress, json, os, re, sys, time, urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime
 from pathlib import Path
@@ -48,13 +48,21 @@ def log(*a):
     print(*a, flush=True)
 
 # ---------- Quake cookie 搜索 ----------
-def quake_search(query, size=20):
-    if query in SEARCH_CACHE:
-        return SEARCH_CACHE[query]
+def is_ip_entry(entry):
+    try:
+        ipaddress.ip_address(entry.rsplit(":", 1)[0].strip("[]"))
+        return True
+    except ValueError:
+        return False
+
+def quake_search(query, size=20, ip_only=False):
+    cache_key = (query, ip_only)
+    if cache_key in SEARCH_CACHE:
+        return SEARCH_CACHE[cache_key]
     out = []
     if not COOKIE:
         log("  没设 QUAKE_COOKIE, 跳过搜索")
-        SEARCH_CACHE[query] = out
+        SEARCH_CACHE[cache_key] = out
         return out
     try:
         req = urllib.request.Request(
@@ -78,14 +86,19 @@ def quake_search(query, size=20):
         for x in items:
             svc = x.get("service") or {}
             loc = x.get("location") or {}
-            h = x.get("hostname") or svc.get("hostname") or loc.get("hostname") or x.get("ip") or svc.get("ip") or loc.get("ip")
+            if ip_only:
+                h = x.get("ip") or svc.get("ip") or loc.get("ip")
+            else:
+                h = x.get("hostname") or svc.get("hostname") or loc.get("hostname") or x.get("ip") or svc.get("ip") or loc.get("ip")
             port = x.get("port") or svc.get("port") or loc.get("port")
             if h and "*" not in h and port:
-                out.append(f"{h}:{port}")
+                entry = f"{h}:{port}"
+                if not ip_only or is_ip_entry(entry):
+                    out.append(entry)
     except Exception as e:
         log(f"  Quake搜索失败: {e}")
     out = list(dict.fromkeys(out))
-    SEARCH_CACHE[query] = out
+    SEARCH_CACHE[cache_key] = out
     log(f"  Quake搜到 {len(out)} 个: {query}")
     return out
 
@@ -273,13 +286,16 @@ def process_group(cfg):
 
 def collect_nodes():
     pool = POOL_DIR / "ips_node.txt"
-    for country in ["CN", "JP", "KR", "US", "SG", "DE", "HK", "TW"]:
-        found = quake_search(
-            f'title:"Directory listing for /" AND body:"sub" AND country:"{COUNTRY[country]}"', size=20)
-        if found:
-            added = save_pool(pool, found)
-            log(f"[node {country}] 搜到 {len(found)}, 新增 {added}")
-        time.sleep(2)
+    # 节点只用这一条搜索词, 不加国家等其它条件; 结果只要 IP, 域名不要
+    old = [h for h in load_pool(pool) if is_ip_entry(h)]
+    pool.write_text("\n".join(old) + ("\n" if old else ""), encoding="utf-8")
+    found = quake_search('title:"Directory listing for /" AND body:"sub"', size=20, ip_only=True)
+    found = [h for h in found if is_ip_entry(h)]
+    if found:
+        added = save_pool(pool, found)
+        log(f"[node] 搜到 {len(found)}, 新增 {added}")
+    else:
+        log("[node] 搜到 0")
 
 def main():
     log(f"=== Quake匹配开始 {datetime.now():%Y-%m-%d %H:%M:%S} ===")
