@@ -9,7 +9,7 @@ Quake cookie 版 IPTV 匹配:
 5. 找到能播的 -> 替换对应分组 m3u/txt
 API 已停用(每条扣1积分), 只用 cookie。
 """
-import ipaddress, json, os, re, sys, time, urllib.request
+import ipaddress, json, os, re, socket, sys, time, urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime
 from pathlib import Path
@@ -55,6 +55,84 @@ def is_ip_entry(entry):
     except ValueError:
         return False
 
+
+# 已知反解域名: 内嵌 IP 是倒序的 (实测 DNS 核对)
+_REVERSED_DOTTED_SUFFIXES = (".bc.googleusercontent.com", ".host.secureserver.net",
+                             ".clients.your-server.de", ".in-addr.arpa")
+_REVERSED_DASHED_SUFFIXES = (".static.solidrdns.com",)
+# Cloudflare 代理网段: 域名解析到这里说明走 CF 代理, IP 是 CF 边缘不是源站, 转 IP 无意义
+_CF_NETS = [ipaddress.ip_network(n) for n in (
+    "103.21.244.0/22","103.22.200.0/22","103.31.4.0/22","104.16.0.0/13",
+    "104.24.0.0/14","108.162.192.0/18","131.0.72.0/22","141.101.64.0/18",
+    "162.158.0.0/15","172.64.0.0/13","173.245.48.0/20","188.114.96.0/20",
+    "190.93.240.0/20","197.234.240.0/22","198.41.128.0/17")]
+
+def _valid_ip(s):
+    try:
+        ip = ipaddress.ip_address(s)
+    except ValueError:
+        return None
+    if ip.is_private or ip.is_loopback or ip.is_reserved or ip.is_multicast or ip.is_unspecified:
+        return None
+    return str(ip)
+
+def _embedded_ip(host):
+    """从云厂商反解域名里抠内嵌 IP。注意方向: googleusercontent/secureserver/
+    your-server/solidrdns/in-addr.arpa 是倒序, 其余 (amazonaws/vultr/16clouds/
+    colocrossing/elastic-ssl/sslip/linode/hwclouds...) 是正序。抠不到返回 None。"""
+    h = host.strip().lower().rstrip(".")
+    m = re.match(r"^static\.(\d{1,3})\.(\d{1,3})\.(\d{1,3})\.(\d{1,3})\.", h)
+    if m:  # static.<倒序IP>.clients.your-server.de 等
+        return _valid_ip(".".join(reversed(m.groups())))
+    m = re.match(r"^(\d{1,3})\.(\d{1,3})\.(\d{1,3})\.(\d{1,3})(\..+)$", h)
+    if m:
+        octets, suffix = m.groups()[:4], m.group(5)
+        if suffix in _REVERSED_DOTTED_SUFFIXES or suffix.endswith(_REVERSED_DOTTED_SUFFIXES):
+            return _valid_ip(".".join(reversed(octets)))
+        return _valid_ip(".".join(octets))  # vultrusercontent/16clouds/servers.guru 正序
+    # 虚线内嵌: ec2-1-2-3-4 / ecs-1-2-3-4 / 1-2-3-4-host / ip-1-2-3-4 / cm1-2-3-4 等
+    m = re.search(r"(?<![\d.])(\d{1,3})-(\d{1,3})-(\d{1,3})-(\d{1,3})(?!\d|-\d)", h)
+    if m:
+        if h.endswith(_REVERSED_DASHED_SUFFIXES):
+            return _valid_ip(".".join(reversed(m.groups())))
+        return _valid_ip(".".join(m.groups()))
+    return None
+
+def host_to_ip(host, resolve=True):
+    """域名 -> IP。先抠内嵌 IP (云厂商反解名 DNS 经常是假的, 如 vultr 全解析
+    127.0.0.1), 抠不到再 DNS 解析; 解析到 CF 代理网段/内网的不要 (转了也是垃圾)。"""
+    host = str(host or "").strip().strip("[]").rstrip(".")
+    if not host:
+        return None
+    ip = _valid_ip(host)
+    if ip:
+        return ip
+    ip = _embedded_ip(host)
+    if ip:
+        return ip
+    if not resolve:
+        return None
+    try:
+        infos = socket.getaddrinfo(host, None, socket.AF_INET, socket.SOCK_STREAM)
+    except OSError:
+        return None
+    for info in infos:
+        ip = _valid_ip(info[4][0])
+        if ip and not any(ipaddress.ip_address(ip) in net for net in _CF_NETS):
+            return ip
+    return None
+
+def entry_to_ip(entry, resolve=True):
+    """'host:port' -> 'ip:port', 转不了返回 None。"""
+    entry = str(entry or "").strip()
+    if ":" not in entry:
+        return None
+    host, port = entry.rsplit(":", 1)
+    if not port.isdigit():
+        return None
+    ip = host_to_ip(host, resolve=resolve)
+    return f"{ip}:{port}" if ip else None
+
 def quake_search(query, size=20, ip_only=False):
     cache_key = (query, ip_only)
     if cache_key in SEARCH_CACHE:
@@ -86,15 +164,21 @@ def quake_search(query, size=20, ip_only=False):
         for x in items:
             svc = x.get("service") or {}
             loc = x.get("location") or {}
-            if ip_only:
-                h = x.get("ip") or svc.get("ip") or loc.get("ip")
-            else:
-                h = x.get("hostname") or svc.get("hostname") or loc.get("hostname") or x.get("ip") or svc.get("ip") or loc.get("ip")
+            h = x.get("hostname") or svc.get("hostname") or loc.get("hostname")
+            ip = x.get("ip") or svc.get("ip") or loc.get("ip")
             port = x.get("port") or svc.get("port") or loc.get("port")
-            if h and "*" not in h and port:
-                entry = f"{h}:{port}"
-                if not ip_only or is_ip_entry(entry):
-                    out.append(entry)
+            if port and (h or ip):
+                if ip_only:
+                    # 只要 IP: 优先 Quake 给的 ip 字段, 没有就把 hostname 转 IP, 不直接丢
+                    entry = entry_to_ip(f"{ip}:{port}") if ip else None
+                    if entry is None and h and "*" not in h:
+                        entry = entry_to_ip(f"{h}:{port}")
+                    if entry:
+                        out.append(entry)
+                elif h and "*" not in h:
+                    out.append(f"{h}:{port}")
+                elif ip:
+                    out.append(f"{ip}:{port}")
     except Exception as e:
         log(f"  Quake搜索失败: {e}")
     out = list(dict.fromkeys(out))
@@ -286,11 +370,16 @@ def process_group(cfg):
 
 def collect_nodes():
     pool = POOL_DIR / "ips_node.txt"
-    # 节点只用这一条搜索词, 不加国家等其它条件; 结果只要 IP, 域名不要
-    old = [h for h in load_pool(pool) if is_ip_entry(h)]
+    # 节点只用这一条搜索词, 不加国家等其它条件; 结果只要 IP,
+    # 域名转 IP 入表 (内嵌 IP 抠取/DNS 解析), 不直接删, 删了丢节点
+    old = []
+    for h in load_pool(pool):
+        c = entry_to_ip(h)
+        if c and c not in old:
+            old.append(c)
     pool.write_text("\n".join(old) + ("\n" if old else ""), encoding="utf-8")
     found = quake_search('title:"Directory listing for /" AND body:"sub"', size=20, ip_only=True)
-    found = [h for h in found if is_ip_entry(h)]
+    found = [c for c in (entry_to_ip(h) for h in found) if c]
     if found:
         added = save_pool(pool, found)
         log(f"[node] 搜到 {len(found)}, 新增 {added}")
