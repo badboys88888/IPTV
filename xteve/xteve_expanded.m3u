@@ -1,282 +1,6 @@
 #EXTM3U
-# 展开版，更新时间: 2026-12-31 04:12:28
+# 展开版，更新时间: 2027-01-01 04:30:30
 
-#EXTINF:0 channelID="x-ID.0" tvg-chno="1000" tvg-name="US: TNT" tvg-id="1000" tvg-logo="https://logo.m3uassets.com/tnt.png" group-title="CA",US: TNT
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/20f98d85bf094be9cf633637e0536758
-#EXTINF:0 channelID="x-ID.1" tvg-chno="1001" tvg-name="US: HGTV" tvg-id="1001" tvg-logo="https://logo.m3uassets.com/hgtv.png" group-title="CA",US: HGTV
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/6992c69675256f13f8c23d378cb9e60b
-#EXTINF:0 channelID="x-ID.3" tvg-chno="1003" tvg-name="US: TBS" tvg-id="1003" tvg-logo="https://logo.m3uassets.com/tbs.png" group-title="CA",US: TBS
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/ce2ab11068efdcaa495a2e552d73d843
-#EXTINF:0 channelID="x-ID.5" tvg-chno="1005" tvg-name="US: Comedy Central" tvg-id="1005" tvg-logo="https://logo.m3uassets.com/comedycentral.png" group-title="CA",US: Comedy Central
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/4690402a75f724b0e52395c8ca945a5c
-#EXTINF:0 channelID="x-ID.7" tvg-chno="1007" tvg-name="US: History Channel" tvg-id="1007" tvg-logo="https://logo.iptveditor.com/historychannel.png" group-title="CA",US: History Channel
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/4ca262bdd4a8881010c77b5e224fa51f
-#EXTINF:0 channelID="x-ID.10" tvg-chno="1010" tvg-name="US: Food Network" tvg-id="1010" tvg-logo="https://logo.m3uassets.com/foodnetwork.png" group-title="CA",US: Food Network
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/574915302262508dd1f41c0b22d8022c
-#EXTINF:0 channelID="x-ID.11" tvg-chno="1011" tvg-name="CA: CP24 HD" tvg-id="1011" tvg-logo="https://logo.m3uassets.com/cp24.png" group-title="CA",CA: CP24 HD
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/e3016b6ef0bb0afb9f7aabe2e50fc5e6
-#EXTINF:0 channelID="x-ID.12" tvg-chno="1012" tvg-name="US: TLC" tvg-id="1012" tvg-logo="https://logo.m3uassets.com/tlc.png" group-title="CA",US: TLC
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/b3157e57264d4741853217a4e299483b
-#EXTINF:0 channelID="x-ID.13" tvg-chno="1013" tvg-name="US: Game Show Network" tvg-id="1013" tvg-logo="https://logo.m3uassets.com/gameshownetwork.png" group-title="CA",US: Game Show Network
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/50bfe2337c03cfe1e81d3b4e021af067
-#EXTINF:0 channelID="x-ID.14" tvg-chno="1014" tvg-name="US: Hallmark Channel" tvg-id="1014" tvg-logo="https://logo.m3uassets.com/hallmark.png" group-title="CA",US: Hallmark Channel
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/bfd59ca55c1ab7fae7896146c255293b
-#EXTINF:0 channelID="x-ID.15" tvg-chno="1015" tvg-name="US: Lifetime Network" tvg-id="1015" tvg-logo="https://logo.m3uassets.com/lifetimenetwork.png" group-title="CA",US: Lifetime Network
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/794640cc971a2990b512cca8eda295ce
-#EXTINF:0 channelID="x-ID.16" tvg-chno="1016" tvg-name="US: Discovery ID" tvg-id="1016" tvg-logo="https://logo.iptveditor.com/investigationdiscovery.png" group-title="CA",US: Discovery ID
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/7c3bf0fe0852ccfe92ecdfa977487b8a
-#EXTINF:0 channelID="x-ID.17" tvg-chno="1017" tvg-name="US: FX" tvg-id="1017" tvg-logo="https://logo.m3uassets.com/fx.png" group-title="CA",US: FX
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/607c9752a9ef8b73009ff4df7d28b29d
-#EXTINF:0 channelID="x-ID.18" tvg-chno="1018" tvg-name="US: REELZ" tvg-id="1018" tvg-logo="https://logo.m3uassets.com/reelzchannel.png" group-title="CA",US: REELZ
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/8acdb1ed6125794f0f1cfca1bfd04a7e
-#EXTINF:0 channelID="x-ID.20" tvg-chno="1020" tvg-name="US: Discovery" tvg-id="1020" tvg-logo="https://logo.m3uassets.com/discoverychannel.png" group-title="CA",US: Discovery
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/2c4f22c120ce7adf24fd5be1568dacb2
-#EXTINF:0 channelID="x-ID.21" tvg-chno="1021" tvg-name="US: AMC" tvg-id="1021" tvg-logo="https://logo.m3uassets.com/amc.png" group-title="CA",US: AMC
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/b9d97241345bb7bc55400839be28dfee
-#EXTINF:0 channelID="x-ID.22" tvg-chno="1022" tvg-name="US: FXX" tvg-id="1022" tvg-logo="https://logo.m3uassets.com/fxx.png" group-title="CA",US: FXX
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/f6eff7a048fdaa5564e157c8b0c97374
-#EXTINF:0 channelID="x-ID.23" tvg-chno="1023" tvg-name="US: Paramount Network" tvg-id="1023" tvg-logo="https://logo.m3uassets.com/paramountnetwork.png" group-title="CA",US: Paramount Network
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/acf973b2d66f09fa111a19b89a4c57b7
-#EXTINF:0 channelID="x-ID.25" tvg-chno="1025" tvg-name="US: BET" tvg-id="1025" tvg-logo="https://logo.m3uassets.com/bet.png" group-title="CA",US: BET
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/b93e5404f65a7e662f3c80996c90b0dc
-#EXTINF:0 channelID="x-ID.26" tvg-chno="1026" tvg-name="US: Bravo" tvg-id="1026" tvg-logo="https://logo.m3uassets.com/bravo.png" group-title="CA",US: Bravo
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/1cbf60b0a6b5219e20baa454ad12efa5
-#EXTINF:0 channelID="x-ID.28" tvg-chno="1028" tvg-name="US: MTV" tvg-id="1028" tvg-logo="https://logo.m3uassets.com/mtv.png" group-title="CA",US: MTV
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/001464e550e5eb57398eca06efaa1445
-#EXTINF:0 channelID="x-ID.29" tvg-chno="1029" tvg-name="US: iON TV" tvg-id="1029" tvg-logo="https://logo.m3uassets.com/ion.png" group-title="CA",US: iON TV
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/5e7a6a04905a27c1a9b4341e774a6bb7
-#EXTINF:0 channelID="x-ID.30" tvg-chno="1030" tvg-name="US: Bounce TV" tvg-id="1030" tvg-logo="https://logo.m3uassets.com/bouncetv.png" group-title="CA",US: Bounce TV
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/fc6dd4ffd03b6b754b508d41e1d9eb5f
-#EXTINF:0 channelID="x-ID.32" tvg-chno="1032" tvg-name="US: Cartoon Network" tvg-id="1032" tvg-logo="https://logo.m3uassets.com/cartoonnetwork.png" group-title="CA",US: Cartoon Network
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/e06867c689d6844cca7ca249ebaf8fda
-#EXTINF:0 channelID="x-ID.34" tvg-chno="1034" tvg-name="CA: CBC News" tvg-id="1034" tvg-logo="https://logo.m3uassets.com/bbcnews.png" group-title="CA",CA: CBC News
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/b320531f844deb519952196dfa669c43
-#EXTINF:0 channelID="x-ID.36" tvg-chno="1036" tvg-name="US: Freeform" tvg-id="1036" tvg-logo="https://logo.m3uassets.com/freeform.png" group-title="CA",US: Freeform
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/3dbdb4dfccbda76c218bd87360ecd304
-#EXTINF:0 channelID="x-ID.37" tvg-chno="1037" tvg-name="US: TV ONE" tvg-id="1037" tvg-logo="https://logo.m3uassets.com/tvone.png" group-title="CA",US: TV ONE
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/92be679659b65893fd739a622421304d
-#EXTINF:0 channelID="x-ID.38" tvg-chno="1038" tvg-name="US: GRIT" tvg-id="1038" tvg-logo="https://logo.m3uassets.com/grit.png" group-title="CA",US: GRIT
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/83dd81f12da339770324dae69c5b53f8
-#EXTINF:0 channelID="x-ID.40" tvg-chno="1040" tvg-name="US: INSP TV" tvg-id="1040" tvg-logo="https://logo.m3uassets.com/insp.png" group-title="CA",US: INSP TV
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/8e8c6e5a74c273cde8747da9a582e773
-#EXTINF:0 channelID="x-ID.41" tvg-chno="1041" tvg-name="US: BET Her" tvg-id="1041" tvg-logo="https://logo.m3uassets.com/bether.png" group-title="CA",US: BET Her
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/93d08b90e4892fa31f0e88d10823bf28
-#EXTINF:0 channelID="x-ID.42" tvg-chno="1042" tvg-name="US: SYFY" tvg-id="1042" tvg-logo="https://logo.iptveditor.com/syfy.png" group-title="CA",US: SYFY
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/2fca5e6106b143278de4c399ce13cf4c
-#EXTINF:0 channelID="x-ID.43" tvg-chno="1043" tvg-name="US: Magnolia Network" tvg-id="1043" tvg-logo="https://logo.m3uassets.com/magnolianetwork.png" group-title="CA",US: Magnolia Network
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/dfa24942460908005e63f54e21ac52ea
-#EXTINF:0 channelID="x-ID.44" tvg-chno="1044" tvg-name="US: ME TV" tvg-id="1044" tvg-logo="https://logo.m3uassets.com/metv.png" group-title="CA",US: ME TV
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/a438285ad453a303792021d396ec3549
-#EXTINF:0 channelID="x-ID.45" tvg-chno="1045" tvg-name="US: Cooking Channel" tvg-id="1045" tvg-logo="https://logo.iptveditor.com/cookingchannel.png" group-title="CA",US: Cooking Channel
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/7d4abc01d17aeead411e573e9a99984b
-#EXTINF:0 channelID="x-ID.46" tvg-chno="1046" tvg-name="US: Disney Junior" tvg-id="1046" tvg-logo="https://logo.iptveditor.com/disneyjunior.png" group-title="CA",US: Disney Junior
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/aa977197692a5e76793b10189336fa69
-#EXTINF:0 channelID="x-ID.47" tvg-chno="1047" tvg-name="US: VH1" tvg-id="1047" tvg-logo="https://logo.m3uassets.com/vh1.png" group-title="CA",US: VH1
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/10846bbd2447535bd30673ab382bb665
-#EXTINF:0 channelID="x-ID.48" tvg-chno="1048" tvg-name="US: Nicktoons" tvg-id="1048" tvg-logo="https://logo.m3uassets.com/nicktoons.png" group-title="CA",US: Nicktoons
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/1faff1a1306aaee490d44e145e1c3a9a
-#EXTINF:0 channelID="x-ID.50" tvg-chno="1050" tvg-name="US: TruTV" tvg-id="1050" tvg-logo="https://logo.m3uassets.com/trutv.png" group-title="CA",US: TruTV
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/040bc2e9cedd2e287b4041796e5faf57
-#EXTINF:0 channelID="x-ID.51" tvg-chno="1051" tvg-name="US: Nickelodeon" tvg-id="1051" tvg-logo="https://logo.m3uassets.com/nickelodeon.png" group-title="CA",US: Nickelodeon
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/1e0dba26e1289d9e349e4a1fa14a6675
-#EXTINF:0 channelID="x-ID.52" tvg-chno="1052" tvg-name="US: Discovery Science" tvg-id="1052" tvg-logo="https://logo.m3uassets.com/discoveryscience.png" group-title="CA",US: Discovery Science
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/75203fd739d1ec361593194b54a47db3
-#EXTINF:0 channelID="x-ID.53" tvg-chno="1053" tvg-name="US: Travel Channel" tvg-id="1053" tvg-logo="https://logo.m3uassets.com/bbctravel.png" group-title="CA",US: Travel Channel
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/19580360f62bb94340dc66f8555c0bc9
-#EXTINF:0 channelID="x-ID.54" tvg-chno="1054" tvg-name="US: Animal Planet" tvg-id="1054" tvg-logo="https://logo.m3uassets.com/animalplanet.png" group-title="CA",US: Animal Planet
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/03da261853ed1a45d1e5040fd265003f
-#EXTINF:0 channelID="x-ID.55" tvg-chno="1055" tvg-name="CA: CTV News" tvg-id="1055" tvg-logo="https://logo.iptveditor.com/ctvnews.png" group-title="CA",CA: CTV News
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/66501493d0b25664168801af54592d80
-#EXTINF:0 channelID="x-ID.56" tvg-chno="1056" tvg-name="US: OWN" tvg-id="1056" tvg-logo="https://logo.m3uassets.com/oprahwinfreynetwork.png" group-title="CA",US: OWN
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/cfb6fd8eca42582ee9d4ea21a02b0182
-#EXTINF:0 channelID="x-ID.58" tvg-chno="1058" tvg-name="US: Adult Swim" tvg-id="1058" tvg-logo="https://logo.m3uassets.com/adultswim.png" group-title="CA",US: Adult Swim
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/96441ff43ba822b05fbf15577c153f01
-#EXTINF:0 channelID="x-ID.59" tvg-chno="1059" tvg-name="US: Destination America" tvg-id="1059" tvg-logo="https://logo.m3uassets.com/destinationamerica.png" group-title="CA",US: Destination America
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/f71f0bb4272cff4454c000960fc6bb35
-#EXTINF:0 channelID="x-ID.60" tvg-chno="1060" tvg-name="US: Nick Jr" tvg-id="1060" tvg-logo="https://logo.m3uassets.com/nickjr.png" group-title="CA",US: Nick Jr
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/10487fe823e5c780b617fa5501f0aeba
-#EXTINF:0 channelID="x-ID.61" tvg-chno="1061" tvg-name="US: Smithsonian Channel" tvg-id="1061" tvg-logo="https://logo.m3uassets.com/smithsonianchannel.png" group-title="CA",US: Smithsonian Channel
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/0b27c035243744a4a242cd268e75debd
-#EXTINF:0 channelID="x-ID.62" tvg-chno="1062" tvg-name="US: CMT" tvg-id="1062" tvg-logo="https://logo.m3uassets.com/cmt.png" group-title="CA",US: CMT
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/e3ca455b770a011d8fb62aae5f987b03
-#EXTINF:0 channelID="x-ID.63" tvg-chno="1063" tvg-name="US: Boomerang" tvg-id="1063" tvg-logo="https://logo.m3uassets.com/boomerang.png" group-title="CA",US: Boomerang
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/b21b9192c44904c4c289b8ea46ad7de2
-#EXTINF:0 channelID="x-ID.64" tvg-chno="1064" tvg-name="US: WE TV" tvg-id="1064" tvg-logo="https://logo.m3uassets.com/wetv.png" group-title="CA",US: WE TV
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/0cdf75b047a8b7d09714f3ab6fac8084
-#EXTINF:0 channelID="x-ID.65" tvg-chno="1065" tvg-name="US: E! Entertainment" tvg-id="1065" tvg-logo="https://logo.m3uassets.com/eentertainment.png" group-title="CA",US: E! Entertainment
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/e8cf39aa31acc8efba04abde95880c3e
-#EXTINF:0 channelID="x-ID.66" tvg-chno="1066" tvg-name="US: Hallmark Family" tvg-id="1066" tvg-logo="https://logo.m3uassets.com/hallmarkfamily.png" group-title="CA",US: Hallmark Family
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/c026d3c8ee44180e7a2a4925d5e28eff
-#EXTINF:0 channelID="x-ID.67" tvg-chno="1067" tvg-name="US: AHC" tvg-id="1067" tvg-logo="https://logo.m3uassets.com/americanheroeschannel.png" group-title="CA",US: AHC
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/1860a7d43a93d5ea6c48bf667c836627
-#EXTINF:0 channelID="x-ID.69" tvg-chno="1069" tvg-name="US: National Geographic Wild" tvg-id="1069" tvg-logo="https://logo.m3uassets.com/natgeowild.png" group-title="CA",US: National Geographic Wild
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/c65076a198f4ebb9318d91deccf72b30
-#EXTINF:0 channelID="x-ID.70" tvg-chno="1070" tvg-name="US: FYI Network" tvg-id="1070" tvg-logo="https://logo.iptveditor.com/fyi.png" group-title="CA",US: FYI Network
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/0557c1774250c3b999677c9738cf1e90
-#EXTINF:0 channelID="x-ID.71" tvg-chno="1071" tvg-name="US: BBC America" tvg-id="1071" tvg-logo="https://logo.m3uassets.com/bbcamerica.png" group-title="CA",US: BBC America
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/9557ed80348dc6ecf0e1c31674da2f78
-#EXTINF:0 channelID="x-ID.73" tvg-chno="1073" tvg-name="US: Discovery Life" tvg-id="1073" tvg-logo="https://logo.m3uassets.com/discovery.png" group-title="CA",US: Discovery Life
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/fba87f8d3661b8406198405b5588c0dc
-#EXTINF:0 channelID="x-ID.74" tvg-chno="1074" tvg-name="US: BUZZR" tvg-id="1074" tvg-logo="https://logo.m3uassets.com/buzzer.png" group-title="CA",US: BUZZR
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/1dfd28b29aa9a0797d932d054c28621b
-#EXTINF:0 channelID="x-ID.75" tvg-chno="1075" tvg-name="US: COMET" tvg-id="1075" tvg-logo="https://logo.m3uassets.com/comet.png" group-title="CA",US: COMET
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/d56337acb0be5c8241e164e7bbd563ed
-#EXTINF:0 channelID="x-ID.76" tvg-chno="1076" tvg-name="US: COZI" tvg-id="1076" tvg-logo="https://logo.m3uassets.com/cozitv.png" group-title="CA",US: COZI
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/fb12029eb0d8354d955a0d1101c79630
-#EXTINF:0 channelID="x-ID.77" tvg-chno="1077" tvg-name="US: Disney XD" tvg-id="1077" tvg-logo="https://logo.iptveditor.com/disneyxd.png" group-title="CA",US: Disney XD
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/e8047e4d8849cf9e7ca09224dda8540d
-#EXTINF:0 channelID="x-ID.78" tvg-chno="1078" tvg-name="US: Viceland" tvg-id="1078" tvg-logo="https://logo.m3uassets.com/vice.png" group-title="CA",US: Viceland
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/c36582f8ebd2305eddca72a45c2f260c
-#EXTINF:0 channelID="x-ID.79" tvg-chno="1079" tvg-name="US: Cleo TV" tvg-id="1079" tvg-logo="https://logo.m3uassets.com/leo.png" group-title="CA",US: Cleo TV
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/243bfdeaf18434edb32f9f916ca1e36c
-#EXTINF:0 channelID="x-ID.80" tvg-chno="1080" tvg-name="US: Disney Channel" tvg-id="1080" tvg-logo="https://logo.m3uassets.com/disneychannel.png" group-title="CA",US: Disney Channel
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/52ceffd0f7fc18382e591e2d4b40f400
-#EXTINF:0 channelID="x-ID.82" tvg-chno="1082" tvg-name="US: TV Land (West)" tvg-id="1082" tvg-logo="https://logo.m3uassets.com/tvlandwest.png" group-title="CA",US: TV Land (West)
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/a5735d90e128d8465b6e96b810975f71
-#EXTINF:0 channelID="x-ID.83" tvg-chno="1083" tvg-name="US: LAFF TV" tvg-id="1083" tvg-logo="https://logo.m3uassets.com/lafftv.png" group-title="CA",US: LAFF TV
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/c98ed56a474c181544af8550b1bc5e76
-#EXTINF:0 channelID="x-ID.84" tvg-chno="1084" tvg-name="US: AXS TV" tvg-id="1084" tvg-logo="https://logo.m3uassets.com/axstv.png" group-title="CA",US: AXS TV
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/a651e9676c0de2e24c0502c02029b667
-#EXTINF:0 channelID="x-ID.85" tvg-chno="1085" tvg-name="US: REVOLT" tvg-id="1085" tvg-logo="https://logo.m3uassets.com/revolt.png" group-title="CA",US: REVOLT
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/9d9d59914ff18c9e0d3741f2351dcbb4
-#EXTINF:0 channelID="x-ID.87" tvg-chno="1087" tvg-name="US: Logo" tvg-id="1087" tvg-logo="https://logo.m3uassets.com/logo.png" group-title="CA",US: Logo
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/fea4e75c3450e542e9c192d0d3322671
-#EXTINF:0 channelID="x-ID.88" tvg-chno="1088" tvg-name="US: Cowboy Channel" tvg-id="1088" tvg-logo="https://logo.m3uassets.com/thecowboychannel.png" group-title="CA",US: Cowboy Channel
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/a1f3a3f0bc7a6f16a1d0af0a2789e406
-#EXTINF:0 channelID="x-ID.89" tvg-chno="1089" tvg-name="US: MTV Classic" tvg-id="1089" tvg-logo="https://logo.m3uassets.com/tvclassics.png" group-title="CA",US: MTV Classic
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/97a66fdceb0eb0f61db5bd4cf086f03c
-#EXTINF:0 channelID="x-ID.92" tvg-chno="1092" tvg-name="US: Discovery Family" tvg-id="1092" tvg-logo="https://logo.iptveditor.com/discoveryfamily.png" group-title="CA",US: Discovery Family
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/197bdaa134736be808885541dfc6280a
-#EXTINF:0 channelID="x-ID.93" tvg-chno="1093" tvg-name="US: AWE" tvg-id="1093" tvg-logo="https://logo.m3uassets.com/awe.png" group-title="CA",US: AWE
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/6028578452f7876f309c1e6399b553f4
-#EXTINF:0 channelID="x-ID.95" tvg-chno="1095" tvg-name="US: Outdoor TV" tvg-id="1095" tvg-logo="https://logo.m3uassets.com/outdoorchannel.png" group-title="CA",US: Outdoor TV
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/9b44139f0f984d2de99e845879af77a7
-#EXTINF:0 channelID="x-ID.96" tvg-chno="1096" tvg-name="US: Teen Nick" tvg-id="1096" tvg-logo="https://logo.m3uassets.com/teennick.png" group-title="CA",US: Teen Nick
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/63e1966662f1a0959a9910ff90bde718
-#EXTINF:0 channelID="x-ID.97" tvg-chno="1097" tvg-name="US: Dog TV" tvg-id="1097" tvg-logo="https://logo.m3uassets.com/dogtv.png" group-title="CA",US: Dog TV
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/b18a9e8ae9ca27b8cb850d50f8b5d9ff
-#EXTINF:0 channelID="x-ID.98" tvg-chno="1098" tvg-name="US: QVC" tvg-id="1098" tvg-logo="https://logo.iptveditor.com/qvc.png" group-title="CA",US: QVC
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/81fd192fe1da624537c213ecf7908aec
-#EXTINF:0 channelID="x-ID.99" tvg-chno="1099" tvg-name="US: VH1 (West)" tvg-id="1099" tvg-logo="https://logo.m3uassets.com/vh1west.png" group-title="CA",US: VH1 (West)
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/fb516f8f4f3a7781a4971c9ae58ebfa1
-#EXTINF:0 channelID="x-ID.100" tvg-chno="1100" tvg-name="US: Baby First" tvg-id="1100" tvg-logo="https://logo.m3uassets.com/babyfirst.png" group-title="CA",US: Baby First
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/725107c5a1f1b3c2b8fa48600ad05281
-#EXTINF:0 channelID="x-ID.102" tvg-chno="1102" tvg-name="US: PBS Kids" tvg-id="1102" tvg-logo="https://logo.m3uassets.com/pbskids.png" group-title="CA",US: PBS Kids
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/fedb410f7011944a647cfebcc04e6e08
-#EXTINF:0 channelID="x-ID.103" tvg-chno="1103" tvg-name="US: OVATION" tvg-id="1103" tvg-logo="https://logo.m3uassets.com/ovation.png" group-title="CA",US: OVATION
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/3fcaf86733044eec2f3a271ac69b6653
-#EXTINF:0 channelID="x-ID.106" tvg-chno="1106" tvg-name="US: BET Jams" tvg-id="1106" tvg-logo="https://logo.m3uassets.com/betjams.png" group-title="CA",US: BET Jams
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/a6548616d3d3169348e807c5825cd20b
-#EXTINF:0 channelID="x-ID.108" tvg-chno="1108" tvg-name="US: Baby TV" tvg-id="1108" tvg-logo="https://logo.m3uassets.com/babytv.png" group-title="CA",US: Baby TV
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/800585ed0642d750ba43a5651546cb60
-#EXTINF:0 channelID="x-ID.110" tvg-chno="1110" tvg-name="US: Outside" tvg-id="1110" tvg-logo="https://logo.m3uassets.com/outsidetv.png" group-title="CA",US: Outside
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/8af94e4026dbc106f4e497e6a84e7b53
-#EXTINF:0 channelID="x-ID.113" tvg-chno="1113" tvg-name="US: Aspire" tvg-id="1113" tvg-logo="https://logo.m3uassets.com/aspiretv.png" group-title="CA",US: Aspire
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/7f3fbafc11809a06ed0f031a40b6c508
-#EXTINF:0 channelID="x-ID.125" tvg-chno="1125" tvg-name="US: MTV2" tvg-id="1125" tvg-logo="https://logo.m3uassets.com/mtv2.png" group-title="CA",US: MTV2
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/a99a2057ac99eea6114347f2cfff4170
-#EXTINF:0 channelID="x-ID.127" tvg-chno="1127" tvg-name="US: Charge" tvg-id="1127" tvg-logo="https://logo.m3uassets.com/charge.png" group-title="CA",US: Charge
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/100e5f22b370cfcd3ed27e22243ebb27
-#EXTINF:0 channelID="x-ID.128" tvg-chno="1128" tvg-name="US: Great American Country" tvg-id="1128" tvg-logo="https://logo.m3uassets.com/gacfamily.png" group-title="CA",US: Great American Country
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/a7a91f765603428addef33563c710aa8
-#EXTINF:0 channelID="x-ID.129" tvg-chno="1129" tvg-name="US: FETV (Family Entertainment)" tvg-id="1129" tvg-logo="https://logo.m3uassets.com/fetv.png" group-title="CA",US: FETV (Family Entertainment)
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/bb7005680b7c7eb4207794ac488633ae
-#EXTINF:0 channelID="x-ID.130" tvg-chno="1130" tvg-name="US: UP TV" tvg-id="1130" tvg-logo="https://logo.m3uassets.com/uptv.png" group-title="CA",US: UP TV
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/238032b963f7273f9c13d0376b743078
-#EXTINF:0 channelID="x-ID.132" tvg-chno="1132" tvg-name="US: BET Soul" tvg-id="1132" tvg-logo="https://logo.m3uassets.com/betsoul.png" group-title="CA",US: BET Soul
-#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://169.150.219.152:12151/stream/0e26f6fb953736c971d97f1c587476d9
 #EXTINF:0 channelID="x-ID.0" tvg-chno="1000" tvg-name="US: TNT" tvg-id="1000" tvg-logo="https://logo.m3uassets.com/tnt.png" group-title="CA",US: TNT
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://169.150.219.151:12151/stream/20f98d85bf094be9cf633637e0536758
@@ -553,6 +277,282 @@ http://169.150.219.151:12151/stream/238032b963f7273f9c13d0376b743078
 #EXTINF:0 channelID="x-ID.132" tvg-chno="1132" tvg-name="US: BET Soul" tvg-id="1132" tvg-logo="https://logo.m3uassets.com/betsoul.png" group-title="CA",US: BET Soul
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://169.150.219.151:12151/stream/0e26f6fb953736c971d97f1c587476d9
+#EXTINF:0 channelID="x-ID.0" tvg-chno="1000" tvg-name="US: TNT" tvg-id="1000" tvg-logo="https://logo.m3uassets.com/tnt.png" group-title="CA",US: TNT
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/20f98d85bf094be9cf633637e0536758
+#EXTINF:0 channelID="x-ID.1" tvg-chno="1001" tvg-name="US: HGTV" tvg-id="1001" tvg-logo="https://logo.m3uassets.com/hgtv.png" group-title="CA",US: HGTV
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/6992c69675256f13f8c23d378cb9e60b
+#EXTINF:0 channelID="x-ID.3" tvg-chno="1003" tvg-name="US: TBS" tvg-id="1003" tvg-logo="https://logo.m3uassets.com/tbs.png" group-title="CA",US: TBS
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/ce2ab11068efdcaa495a2e552d73d843
+#EXTINF:0 channelID="x-ID.5" tvg-chno="1005" tvg-name="US: Comedy Central" tvg-id="1005" tvg-logo="https://logo.m3uassets.com/comedycentral.png" group-title="CA",US: Comedy Central
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/4690402a75f724b0e52395c8ca945a5c
+#EXTINF:0 channelID="x-ID.7" tvg-chno="1007" tvg-name="US: History Channel" tvg-id="1007" tvg-logo="https://logo.iptveditor.com/historychannel.png" group-title="CA",US: History Channel
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/4ca262bdd4a8881010c77b5e224fa51f
+#EXTINF:0 channelID="x-ID.10" tvg-chno="1010" tvg-name="US: Food Network" tvg-id="1010" tvg-logo="https://logo.m3uassets.com/foodnetwork.png" group-title="CA",US: Food Network
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/574915302262508dd1f41c0b22d8022c
+#EXTINF:0 channelID="x-ID.11" tvg-chno="1011" tvg-name="CA: CP24 HD" tvg-id="1011" tvg-logo="https://logo.m3uassets.com/cp24.png" group-title="CA",CA: CP24 HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/e3016b6ef0bb0afb9f7aabe2e50fc5e6
+#EXTINF:0 channelID="x-ID.12" tvg-chno="1012" tvg-name="US: TLC" tvg-id="1012" tvg-logo="https://logo.m3uassets.com/tlc.png" group-title="CA",US: TLC
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/b3157e57264d4741853217a4e299483b
+#EXTINF:0 channelID="x-ID.13" tvg-chno="1013" tvg-name="US: Game Show Network" tvg-id="1013" tvg-logo="https://logo.m3uassets.com/gameshownetwork.png" group-title="CA",US: Game Show Network
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/50bfe2337c03cfe1e81d3b4e021af067
+#EXTINF:0 channelID="x-ID.14" tvg-chno="1014" tvg-name="US: Hallmark Channel" tvg-id="1014" tvg-logo="https://logo.m3uassets.com/hallmark.png" group-title="CA",US: Hallmark Channel
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/bfd59ca55c1ab7fae7896146c255293b
+#EXTINF:0 channelID="x-ID.15" tvg-chno="1015" tvg-name="US: Lifetime Network" tvg-id="1015" tvg-logo="https://logo.m3uassets.com/lifetimenetwork.png" group-title="CA",US: Lifetime Network
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/794640cc971a2990b512cca8eda295ce
+#EXTINF:0 channelID="x-ID.16" tvg-chno="1016" tvg-name="US: Discovery ID" tvg-id="1016" tvg-logo="https://logo.iptveditor.com/investigationdiscovery.png" group-title="CA",US: Discovery ID
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/7c3bf0fe0852ccfe92ecdfa977487b8a
+#EXTINF:0 channelID="x-ID.17" tvg-chno="1017" tvg-name="US: FX" tvg-id="1017" tvg-logo="https://logo.m3uassets.com/fx.png" group-title="CA",US: FX
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/607c9752a9ef8b73009ff4df7d28b29d
+#EXTINF:0 channelID="x-ID.18" tvg-chno="1018" tvg-name="US: REELZ" tvg-id="1018" tvg-logo="https://logo.m3uassets.com/reelzchannel.png" group-title="CA",US: REELZ
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/8acdb1ed6125794f0f1cfca1bfd04a7e
+#EXTINF:0 channelID="x-ID.20" tvg-chno="1020" tvg-name="US: Discovery" tvg-id="1020" tvg-logo="https://logo.m3uassets.com/discoverychannel.png" group-title="CA",US: Discovery
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/2c4f22c120ce7adf24fd5be1568dacb2
+#EXTINF:0 channelID="x-ID.21" tvg-chno="1021" tvg-name="US: AMC" tvg-id="1021" tvg-logo="https://logo.m3uassets.com/amc.png" group-title="CA",US: AMC
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/b9d97241345bb7bc55400839be28dfee
+#EXTINF:0 channelID="x-ID.22" tvg-chno="1022" tvg-name="US: FXX" tvg-id="1022" tvg-logo="https://logo.m3uassets.com/fxx.png" group-title="CA",US: FXX
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/f6eff7a048fdaa5564e157c8b0c97374
+#EXTINF:0 channelID="x-ID.23" tvg-chno="1023" tvg-name="US: Paramount Network" tvg-id="1023" tvg-logo="https://logo.m3uassets.com/paramountnetwork.png" group-title="CA",US: Paramount Network
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/acf973b2d66f09fa111a19b89a4c57b7
+#EXTINF:0 channelID="x-ID.25" tvg-chno="1025" tvg-name="US: BET" tvg-id="1025" tvg-logo="https://logo.m3uassets.com/bet.png" group-title="CA",US: BET
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/b93e5404f65a7e662f3c80996c90b0dc
+#EXTINF:0 channelID="x-ID.26" tvg-chno="1026" tvg-name="US: Bravo" tvg-id="1026" tvg-logo="https://logo.m3uassets.com/bravo.png" group-title="CA",US: Bravo
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/1cbf60b0a6b5219e20baa454ad12efa5
+#EXTINF:0 channelID="x-ID.28" tvg-chno="1028" tvg-name="US: MTV" tvg-id="1028" tvg-logo="https://logo.m3uassets.com/mtv.png" group-title="CA",US: MTV
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/001464e550e5eb57398eca06efaa1445
+#EXTINF:0 channelID="x-ID.29" tvg-chno="1029" tvg-name="US: iON TV" tvg-id="1029" tvg-logo="https://logo.m3uassets.com/ion.png" group-title="CA",US: iON TV
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/5e7a6a04905a27c1a9b4341e774a6bb7
+#EXTINF:0 channelID="x-ID.30" tvg-chno="1030" tvg-name="US: Bounce TV" tvg-id="1030" tvg-logo="https://logo.m3uassets.com/bouncetv.png" group-title="CA",US: Bounce TV
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/fc6dd4ffd03b6b754b508d41e1d9eb5f
+#EXTINF:0 channelID="x-ID.32" tvg-chno="1032" tvg-name="US: Cartoon Network" tvg-id="1032" tvg-logo="https://logo.m3uassets.com/cartoonnetwork.png" group-title="CA",US: Cartoon Network
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/e06867c689d6844cca7ca249ebaf8fda
+#EXTINF:0 channelID="x-ID.34" tvg-chno="1034" tvg-name="CA: CBC News" tvg-id="1034" tvg-logo="https://logo.m3uassets.com/bbcnews.png" group-title="CA",CA: CBC News
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/b320531f844deb519952196dfa669c43
+#EXTINF:0 channelID="x-ID.36" tvg-chno="1036" tvg-name="US: Freeform" tvg-id="1036" tvg-logo="https://logo.m3uassets.com/freeform.png" group-title="CA",US: Freeform
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/3dbdb4dfccbda76c218bd87360ecd304
+#EXTINF:0 channelID="x-ID.37" tvg-chno="1037" tvg-name="US: TV ONE" tvg-id="1037" tvg-logo="https://logo.m3uassets.com/tvone.png" group-title="CA",US: TV ONE
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/92be679659b65893fd739a622421304d
+#EXTINF:0 channelID="x-ID.38" tvg-chno="1038" tvg-name="US: GRIT" tvg-id="1038" tvg-logo="https://logo.m3uassets.com/grit.png" group-title="CA",US: GRIT
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/83dd81f12da339770324dae69c5b53f8
+#EXTINF:0 channelID="x-ID.40" tvg-chno="1040" tvg-name="US: INSP TV" tvg-id="1040" tvg-logo="https://logo.m3uassets.com/insp.png" group-title="CA",US: INSP TV
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/8e8c6e5a74c273cde8747da9a582e773
+#EXTINF:0 channelID="x-ID.41" tvg-chno="1041" tvg-name="US: BET Her" tvg-id="1041" tvg-logo="https://logo.m3uassets.com/bether.png" group-title="CA",US: BET Her
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/93d08b90e4892fa31f0e88d10823bf28
+#EXTINF:0 channelID="x-ID.42" tvg-chno="1042" tvg-name="US: SYFY" tvg-id="1042" tvg-logo="https://logo.iptveditor.com/syfy.png" group-title="CA",US: SYFY
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/2fca5e6106b143278de4c399ce13cf4c
+#EXTINF:0 channelID="x-ID.43" tvg-chno="1043" tvg-name="US: Magnolia Network" tvg-id="1043" tvg-logo="https://logo.m3uassets.com/magnolianetwork.png" group-title="CA",US: Magnolia Network
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/dfa24942460908005e63f54e21ac52ea
+#EXTINF:0 channelID="x-ID.44" tvg-chno="1044" tvg-name="US: ME TV" tvg-id="1044" tvg-logo="https://logo.m3uassets.com/metv.png" group-title="CA",US: ME TV
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/a438285ad453a303792021d396ec3549
+#EXTINF:0 channelID="x-ID.45" tvg-chno="1045" tvg-name="US: Cooking Channel" tvg-id="1045" tvg-logo="https://logo.iptveditor.com/cookingchannel.png" group-title="CA",US: Cooking Channel
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/7d4abc01d17aeead411e573e9a99984b
+#EXTINF:0 channelID="x-ID.46" tvg-chno="1046" tvg-name="US: Disney Junior" tvg-id="1046" tvg-logo="https://logo.iptveditor.com/disneyjunior.png" group-title="CA",US: Disney Junior
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/aa977197692a5e76793b10189336fa69
+#EXTINF:0 channelID="x-ID.47" tvg-chno="1047" tvg-name="US: VH1" tvg-id="1047" tvg-logo="https://logo.m3uassets.com/vh1.png" group-title="CA",US: VH1
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/10846bbd2447535bd30673ab382bb665
+#EXTINF:0 channelID="x-ID.48" tvg-chno="1048" tvg-name="US: Nicktoons" tvg-id="1048" tvg-logo="https://logo.m3uassets.com/nicktoons.png" group-title="CA",US: Nicktoons
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/1faff1a1306aaee490d44e145e1c3a9a
+#EXTINF:0 channelID="x-ID.50" tvg-chno="1050" tvg-name="US: TruTV" tvg-id="1050" tvg-logo="https://logo.m3uassets.com/trutv.png" group-title="CA",US: TruTV
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/040bc2e9cedd2e287b4041796e5faf57
+#EXTINF:0 channelID="x-ID.51" tvg-chno="1051" tvg-name="US: Nickelodeon" tvg-id="1051" tvg-logo="https://logo.m3uassets.com/nickelodeon.png" group-title="CA",US: Nickelodeon
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/1e0dba26e1289d9e349e4a1fa14a6675
+#EXTINF:0 channelID="x-ID.52" tvg-chno="1052" tvg-name="US: Discovery Science" tvg-id="1052" tvg-logo="https://logo.m3uassets.com/discoveryscience.png" group-title="CA",US: Discovery Science
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/75203fd739d1ec361593194b54a47db3
+#EXTINF:0 channelID="x-ID.53" tvg-chno="1053" tvg-name="US: Travel Channel" tvg-id="1053" tvg-logo="https://logo.m3uassets.com/bbctravel.png" group-title="CA",US: Travel Channel
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/19580360f62bb94340dc66f8555c0bc9
+#EXTINF:0 channelID="x-ID.54" tvg-chno="1054" tvg-name="US: Animal Planet" tvg-id="1054" tvg-logo="https://logo.m3uassets.com/animalplanet.png" group-title="CA",US: Animal Planet
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/03da261853ed1a45d1e5040fd265003f
+#EXTINF:0 channelID="x-ID.55" tvg-chno="1055" tvg-name="CA: CTV News" tvg-id="1055" tvg-logo="https://logo.iptveditor.com/ctvnews.png" group-title="CA",CA: CTV News
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/66501493d0b25664168801af54592d80
+#EXTINF:0 channelID="x-ID.56" tvg-chno="1056" tvg-name="US: OWN" tvg-id="1056" tvg-logo="https://logo.m3uassets.com/oprahwinfreynetwork.png" group-title="CA",US: OWN
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/cfb6fd8eca42582ee9d4ea21a02b0182
+#EXTINF:0 channelID="x-ID.58" tvg-chno="1058" tvg-name="US: Adult Swim" tvg-id="1058" tvg-logo="https://logo.m3uassets.com/adultswim.png" group-title="CA",US: Adult Swim
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/96441ff43ba822b05fbf15577c153f01
+#EXTINF:0 channelID="x-ID.59" tvg-chno="1059" tvg-name="US: Destination America" tvg-id="1059" tvg-logo="https://logo.m3uassets.com/destinationamerica.png" group-title="CA",US: Destination America
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/f71f0bb4272cff4454c000960fc6bb35
+#EXTINF:0 channelID="x-ID.60" tvg-chno="1060" tvg-name="US: Nick Jr" tvg-id="1060" tvg-logo="https://logo.m3uassets.com/nickjr.png" group-title="CA",US: Nick Jr
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/10487fe823e5c780b617fa5501f0aeba
+#EXTINF:0 channelID="x-ID.61" tvg-chno="1061" tvg-name="US: Smithsonian Channel" tvg-id="1061" tvg-logo="https://logo.m3uassets.com/smithsonianchannel.png" group-title="CA",US: Smithsonian Channel
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/0b27c035243744a4a242cd268e75debd
+#EXTINF:0 channelID="x-ID.62" tvg-chno="1062" tvg-name="US: CMT" tvg-id="1062" tvg-logo="https://logo.m3uassets.com/cmt.png" group-title="CA",US: CMT
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/e3ca455b770a011d8fb62aae5f987b03
+#EXTINF:0 channelID="x-ID.63" tvg-chno="1063" tvg-name="US: Boomerang" tvg-id="1063" tvg-logo="https://logo.m3uassets.com/boomerang.png" group-title="CA",US: Boomerang
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/b21b9192c44904c4c289b8ea46ad7de2
+#EXTINF:0 channelID="x-ID.64" tvg-chno="1064" tvg-name="US: WE TV" tvg-id="1064" tvg-logo="https://logo.m3uassets.com/wetv.png" group-title="CA",US: WE TV
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/0cdf75b047a8b7d09714f3ab6fac8084
+#EXTINF:0 channelID="x-ID.65" tvg-chno="1065" tvg-name="US: E! Entertainment" tvg-id="1065" tvg-logo="https://logo.m3uassets.com/eentertainment.png" group-title="CA",US: E! Entertainment
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/e8cf39aa31acc8efba04abde95880c3e
+#EXTINF:0 channelID="x-ID.66" tvg-chno="1066" tvg-name="US: Hallmark Family" tvg-id="1066" tvg-logo="https://logo.m3uassets.com/hallmarkfamily.png" group-title="CA",US: Hallmark Family
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/c026d3c8ee44180e7a2a4925d5e28eff
+#EXTINF:0 channelID="x-ID.67" tvg-chno="1067" tvg-name="US: AHC" tvg-id="1067" tvg-logo="https://logo.m3uassets.com/americanheroeschannel.png" group-title="CA",US: AHC
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/1860a7d43a93d5ea6c48bf667c836627
+#EXTINF:0 channelID="x-ID.69" tvg-chno="1069" tvg-name="US: National Geographic Wild" tvg-id="1069" tvg-logo="https://logo.m3uassets.com/natgeowild.png" group-title="CA",US: National Geographic Wild
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/c65076a198f4ebb9318d91deccf72b30
+#EXTINF:0 channelID="x-ID.70" tvg-chno="1070" tvg-name="US: FYI Network" tvg-id="1070" tvg-logo="https://logo.iptveditor.com/fyi.png" group-title="CA",US: FYI Network
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/0557c1774250c3b999677c9738cf1e90
+#EXTINF:0 channelID="x-ID.71" tvg-chno="1071" tvg-name="US: BBC America" tvg-id="1071" tvg-logo="https://logo.m3uassets.com/bbcamerica.png" group-title="CA",US: BBC America
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/9557ed80348dc6ecf0e1c31674da2f78
+#EXTINF:0 channelID="x-ID.73" tvg-chno="1073" tvg-name="US: Discovery Life" tvg-id="1073" tvg-logo="https://logo.m3uassets.com/discovery.png" group-title="CA",US: Discovery Life
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/fba87f8d3661b8406198405b5588c0dc
+#EXTINF:0 channelID="x-ID.74" tvg-chno="1074" tvg-name="US: BUZZR" tvg-id="1074" tvg-logo="https://logo.m3uassets.com/buzzer.png" group-title="CA",US: BUZZR
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/1dfd28b29aa9a0797d932d054c28621b
+#EXTINF:0 channelID="x-ID.75" tvg-chno="1075" tvg-name="US: COMET" tvg-id="1075" tvg-logo="https://logo.m3uassets.com/comet.png" group-title="CA",US: COMET
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/d56337acb0be5c8241e164e7bbd563ed
+#EXTINF:0 channelID="x-ID.76" tvg-chno="1076" tvg-name="US: COZI" tvg-id="1076" tvg-logo="https://logo.m3uassets.com/cozitv.png" group-title="CA",US: COZI
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/fb12029eb0d8354d955a0d1101c79630
+#EXTINF:0 channelID="x-ID.77" tvg-chno="1077" tvg-name="US: Disney XD" tvg-id="1077" tvg-logo="https://logo.iptveditor.com/disneyxd.png" group-title="CA",US: Disney XD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/e8047e4d8849cf9e7ca09224dda8540d
+#EXTINF:0 channelID="x-ID.78" tvg-chno="1078" tvg-name="US: Viceland" tvg-id="1078" tvg-logo="https://logo.m3uassets.com/vice.png" group-title="CA",US: Viceland
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/c36582f8ebd2305eddca72a45c2f260c
+#EXTINF:0 channelID="x-ID.79" tvg-chno="1079" tvg-name="US: Cleo TV" tvg-id="1079" tvg-logo="https://logo.m3uassets.com/leo.png" group-title="CA",US: Cleo TV
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/243bfdeaf18434edb32f9f916ca1e36c
+#EXTINF:0 channelID="x-ID.80" tvg-chno="1080" tvg-name="US: Disney Channel" tvg-id="1080" tvg-logo="https://logo.m3uassets.com/disneychannel.png" group-title="CA",US: Disney Channel
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/52ceffd0f7fc18382e591e2d4b40f400
+#EXTINF:0 channelID="x-ID.82" tvg-chno="1082" tvg-name="US: TV Land (West)" tvg-id="1082" tvg-logo="https://logo.m3uassets.com/tvlandwest.png" group-title="CA",US: TV Land (West)
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/a5735d90e128d8465b6e96b810975f71
+#EXTINF:0 channelID="x-ID.83" tvg-chno="1083" tvg-name="US: LAFF TV" tvg-id="1083" tvg-logo="https://logo.m3uassets.com/lafftv.png" group-title="CA",US: LAFF TV
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/c98ed56a474c181544af8550b1bc5e76
+#EXTINF:0 channelID="x-ID.84" tvg-chno="1084" tvg-name="US: AXS TV" tvg-id="1084" tvg-logo="https://logo.m3uassets.com/axstv.png" group-title="CA",US: AXS TV
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/a651e9676c0de2e24c0502c02029b667
+#EXTINF:0 channelID="x-ID.85" tvg-chno="1085" tvg-name="US: REVOLT" tvg-id="1085" tvg-logo="https://logo.m3uassets.com/revolt.png" group-title="CA",US: REVOLT
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/9d9d59914ff18c9e0d3741f2351dcbb4
+#EXTINF:0 channelID="x-ID.87" tvg-chno="1087" tvg-name="US: Logo" tvg-id="1087" tvg-logo="https://logo.m3uassets.com/logo.png" group-title="CA",US: Logo
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/fea4e75c3450e542e9c192d0d3322671
+#EXTINF:0 channelID="x-ID.88" tvg-chno="1088" tvg-name="US: Cowboy Channel" tvg-id="1088" tvg-logo="https://logo.m3uassets.com/thecowboychannel.png" group-title="CA",US: Cowboy Channel
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/a1f3a3f0bc7a6f16a1d0af0a2789e406
+#EXTINF:0 channelID="x-ID.89" tvg-chno="1089" tvg-name="US: MTV Classic" tvg-id="1089" tvg-logo="https://logo.m3uassets.com/tvclassics.png" group-title="CA",US: MTV Classic
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/97a66fdceb0eb0f61db5bd4cf086f03c
+#EXTINF:0 channelID="x-ID.92" tvg-chno="1092" tvg-name="US: Discovery Family" tvg-id="1092" tvg-logo="https://logo.iptveditor.com/discoveryfamily.png" group-title="CA",US: Discovery Family
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/197bdaa134736be808885541dfc6280a
+#EXTINF:0 channelID="x-ID.93" tvg-chno="1093" tvg-name="US: AWE" tvg-id="1093" tvg-logo="https://logo.m3uassets.com/awe.png" group-title="CA",US: AWE
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/6028578452f7876f309c1e6399b553f4
+#EXTINF:0 channelID="x-ID.95" tvg-chno="1095" tvg-name="US: Outdoor TV" tvg-id="1095" tvg-logo="https://logo.m3uassets.com/outdoorchannel.png" group-title="CA",US: Outdoor TV
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/9b44139f0f984d2de99e845879af77a7
+#EXTINF:0 channelID="x-ID.96" tvg-chno="1096" tvg-name="US: Teen Nick" tvg-id="1096" tvg-logo="https://logo.m3uassets.com/teennick.png" group-title="CA",US: Teen Nick
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/63e1966662f1a0959a9910ff90bde718
+#EXTINF:0 channelID="x-ID.97" tvg-chno="1097" tvg-name="US: Dog TV" tvg-id="1097" tvg-logo="https://logo.m3uassets.com/dogtv.png" group-title="CA",US: Dog TV
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/b18a9e8ae9ca27b8cb850d50f8b5d9ff
+#EXTINF:0 channelID="x-ID.98" tvg-chno="1098" tvg-name="US: QVC" tvg-id="1098" tvg-logo="https://logo.iptveditor.com/qvc.png" group-title="CA",US: QVC
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/81fd192fe1da624537c213ecf7908aec
+#EXTINF:0 channelID="x-ID.99" tvg-chno="1099" tvg-name="US: VH1 (West)" tvg-id="1099" tvg-logo="https://logo.m3uassets.com/vh1west.png" group-title="CA",US: VH1 (West)
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/fb516f8f4f3a7781a4971c9ae58ebfa1
+#EXTINF:0 channelID="x-ID.100" tvg-chno="1100" tvg-name="US: Baby First" tvg-id="1100" tvg-logo="https://logo.m3uassets.com/babyfirst.png" group-title="CA",US: Baby First
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/725107c5a1f1b3c2b8fa48600ad05281
+#EXTINF:0 channelID="x-ID.102" tvg-chno="1102" tvg-name="US: PBS Kids" tvg-id="1102" tvg-logo="https://logo.m3uassets.com/pbskids.png" group-title="CA",US: PBS Kids
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/fedb410f7011944a647cfebcc04e6e08
+#EXTINF:0 channelID="x-ID.103" tvg-chno="1103" tvg-name="US: OVATION" tvg-id="1103" tvg-logo="https://logo.m3uassets.com/ovation.png" group-title="CA",US: OVATION
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/3fcaf86733044eec2f3a271ac69b6653
+#EXTINF:0 channelID="x-ID.106" tvg-chno="1106" tvg-name="US: BET Jams" tvg-id="1106" tvg-logo="https://logo.m3uassets.com/betjams.png" group-title="CA",US: BET Jams
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/a6548616d3d3169348e807c5825cd20b
+#EXTINF:0 channelID="x-ID.108" tvg-chno="1108" tvg-name="US: Baby TV" tvg-id="1108" tvg-logo="https://logo.m3uassets.com/babytv.png" group-title="CA",US: Baby TV
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/800585ed0642d750ba43a5651546cb60
+#EXTINF:0 channelID="x-ID.110" tvg-chno="1110" tvg-name="US: Outside" tvg-id="1110" tvg-logo="https://logo.m3uassets.com/outsidetv.png" group-title="CA",US: Outside
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/8af94e4026dbc106f4e497e6a84e7b53
+#EXTINF:0 channelID="x-ID.113" tvg-chno="1113" tvg-name="US: Aspire" tvg-id="1113" tvg-logo="https://logo.m3uassets.com/aspiretv.png" group-title="CA",US: Aspire
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/7f3fbafc11809a06ed0f031a40b6c508
+#EXTINF:0 channelID="x-ID.125" tvg-chno="1125" tvg-name="US: MTV2" tvg-id="1125" tvg-logo="https://logo.m3uassets.com/mtv2.png" group-title="CA",US: MTV2
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/a99a2057ac99eea6114347f2cfff4170
+#EXTINF:0 channelID="x-ID.127" tvg-chno="1127" tvg-name="US: Charge" tvg-id="1127" tvg-logo="https://logo.m3uassets.com/charge.png" group-title="CA",US: Charge
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/100e5f22b370cfcd3ed27e22243ebb27
+#EXTINF:0 channelID="x-ID.128" tvg-chno="1128" tvg-name="US: Great American Country" tvg-id="1128" tvg-logo="https://logo.m3uassets.com/gacfamily.png" group-title="CA",US: Great American Country
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/a7a91f765603428addef33563c710aa8
+#EXTINF:0 channelID="x-ID.129" tvg-chno="1129" tvg-name="US: FETV (Family Entertainment)" tvg-id="1129" tvg-logo="https://logo.m3uassets.com/fetv.png" group-title="CA",US: FETV (Family Entertainment)
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/bb7005680b7c7eb4207794ac488633ae
+#EXTINF:0 channelID="x-ID.130" tvg-chno="1130" tvg-name="US: UP TV" tvg-id="1130" tvg-logo="https://logo.m3uassets.com/uptv.png" group-title="CA",US: UP TV
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/238032b963f7273f9c13d0376b743078
+#EXTINF:0 channelID="x-ID.132" tvg-chno="1132" tvg-name="US: BET Soul" tvg-id="1132" tvg-logo="https://logo.m3uassets.com/betsoul.png" group-title="CA",US: BET Soul
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://169.150.219.152:12151/stream/0e26f6fb953736c971d97f1c587476d9
 #EXTINF:0 channelID="x-ID.1" tvg-chno="1001" tvg-name="LCN" tvg-id="1001" tvg-logo="https://zpmc.tmsimg.com/h3/NowShowing/17590/s17590_ll_h15_ad.png" group-title="CA",LCN
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://xteve.tv.ncbr.wtf/stream/45501b4a040d4ae621542e8bcb925c97
@@ -1557,58 +1557,58 @@ http://nas.netwalksimon.top:34400/stream/6a3a996ca4c2af63c5548df3f038aef2
 http://nas.netwalksimon.top:34400/stream/66dbd4dc6ed74e6b3827b4d0056ae5f6
 #EXTINF:0 channelID="x-ID.0" tvg-chno="1000" tvg-name="鳳凰衛視·資訊" tvg-id="1000" tvg-logo="/logo/凤凰资讯台.webp" group-title="CN",鳳凰衛視·資訊
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://xteve.yhlee.net/stream/dadc04a2343fdaf189987eae5a6a2ad5
+http://xteve.yhlee.net/stream/da152823482c180c2f637b8922331502
 #EXTINF:0 channelID="x-ID.1" tvg-chno="1001" tvg-name="鳳凰衛視·中文" tvg-id="1001" tvg-logo="/logo/凤凰中文台.webp" group-title="CN",鳳凰衛視·中文
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://xteve.yhlee.net/stream/988b48b82c7d5e5fe5cc6915f07be42c
+http://xteve.yhlee.net/stream/7c634c2b45cc9f1c50443b69c87b2074
 #EXTINF:0 channelID="x-ID.2" tvg-chno="1002" tvg-name="鳳凰衛視·香港" tvg-id="1002" tvg-logo="/logo/凤凰香港台.webp" group-title="CN",鳳凰衛視·香港
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://xteve.yhlee.net/stream/dd1f931265952c22a4e5dfd0afb423e2
+http://xteve.yhlee.net/stream/63cd4f3b4104e0ac6d005e4bc6f06301
 #EXTINF:0 channelID="x-ID.3" tvg-chno="1003" tvg-name="翡翠台" tvg-id="1003" tvg-logo="https://iptv.yang-1989.xyz/logo/翡翠台.webp" group-title="CN",翡翠台
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://xteve.yhlee.net/stream/3b2ec61c6a60796c34cd0f63649bc720
+http://xteve.yhlee.net/stream/607dac80efe46f2089212055f2cb2e68
 #EXTINF:0 channelID="x-ID.4" tvg-chno="1004" tvg-name="無綫新聞台" tvg-id="1004" tvg-logo="https://iptv.yang-1989.xyz/logo/無綫新聞台.webp" group-title="CN",無綫新聞台
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://xteve.yhlee.net/stream/948f84ded4ee7d696106ef782ec8dce4
+http://xteve.yhlee.net/stream/95766abd8a56ffeaa9328a3da9d3fbe5
 #EXTINF:0 channelID="x-ID.5" tvg-chno="1005" tvg-name="明珠台" tvg-id="1005" tvg-logo="https://iptv.yang-1989.xyz/logo/明珠台.webp" group-title="CN",明珠台
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://xteve.yhlee.net/stream/8dbfe9b56b74d8fbc1c6ce59515c7b8e
+http://xteve.yhlee.net/stream/7bc7a970a3d292f70b616ec007aaa5a9
 #EXTINF:0 channelID="x-ID.6" tvg-chno="1006" tvg-name="TVB Plus" tvg-id="1006" tvg-logo="https://iptv.yang-1989.xyz/logo/TVB%20Plus.webp" group-title="CN",TVB Plus
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://xteve.yhlee.net/stream/f6c763d59e8fa16e575cf684cf0d9022
+http://xteve.yhlee.net/stream/8d577042f8a125abd0590558dcf938b8
 #EXTINF:0 channelID="x-ID.7" tvg-chno="1007" tvg-name="Love Nature 4K" tvg-id="1007" tvg-logo="https://iptv.yang-1989.xyz/logo/Love%20Nature%204K.webp" group-title="CN",Love Nature 4K
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://xteve.yhlee.net/stream/b964efe6533d152773f8674798b95a9c
+http://xteve.yhlee.net/stream/1b71f3a16d03378c7986a4123738d285
 #EXTINF:0 channelID="x-ID.8" tvg-chno="1008" tvg-name="美亞電影台" tvg-id="1008" tvg-logo="https://iptv.yang-1989.xyz/logo/美亞電影台.webp" group-title="CN",美亞電影台
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://xteve.yhlee.net/stream/23b878b4e565d2883f3a56ada1bcbd05
+http://xteve.yhlee.net/stream/3949a4dd6a52b258b73d1d564fd1471a
 #EXTINF:0 channelID="x-ID.9" tvg-chno="1009" tvg-name="PopC" tvg-id="1009" tvg-logo="https://iptv.yang-1989.xyz/logo/PopC.webp" group-title="CN",PopC
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://xteve.yhlee.net/stream/04951c5d906a2354cf407e05f39221c2
+http://xteve.yhlee.net/stream/9a0318c6ae2c876ab3f8fff9c90052f6
 #EXTINF:0 channelID="x-ID.10" tvg-chno="1010" tvg-name="ViuTV" tvg-id="1010" tvg-logo="https://iptv.yang-1989.xyz/logo/ViuTV.webp" group-title="CN",ViuTV
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://xteve.yhlee.net/stream/4227321d9b0822e8fff705afdd6fb89d
+http://xteve.yhlee.net/stream/edb1b21734d55832f9956dfddcf644f6
 #EXTINF:0 channelID="x-ID.11" tvg-chno="1011" tvg-name="ViuTVsix" tvg-id="1011" tvg-logo="https://iptv.yang-1989.xyz/logo/ViuTVsix.webp" group-title="CN",ViuTVsix
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://xteve.yhlee.net/stream/3f797103c174cb143711fa787cf47515
+http://xteve.yhlee.net/stream/5cad789a3adec808499c50fe607a7807
 #EXTINF:0 channelID="x-ID.12" tvg-chno="1012" tvg-name="Now直播台" tvg-id="1012" tvg-logo="https://iptv.yang-1989.xyz/logo/Now直播台.webp" group-title="CN",Now直播台
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://xteve.yhlee.net/stream/11b958eb5d9bed5518afe5b1495ca395
+http://xteve.yhlee.net/stream/ddc71554a4cae3c9af9818e87a750722
 #EXTINF:0 channelID="x-ID.13" tvg-chno="1013" tvg-name="Now新聞台" tvg-id="1013" tvg-logo="https://iptv.yang-1989.xyz/logo/Now新聞台.webp" group-title="CN",Now新聞台
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://xteve.yhlee.net/stream/5575ca21549c1017546b246f0d9dda0c
+http://xteve.yhlee.net/stream/927fc20bf33c8e187ea0851b21abee77
 #EXTINF:0 channelID="x-ID.15" tvg-chno="1015" tvg-name="Now Sports 精選" tvg-id="1015" tvg-logo="https://iptv.yang-1989.xyz/logo/Now%20Sports%20精選.webp" group-title="CN",Now Sports 精選
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://xteve.yhlee.net/stream/6ddd570855bbed5354ae25687127e524
+http://xteve.yhlee.net/stream/df6ba5e2d88d254f76221a381bd776a9
 #EXTINF:0 channelID="x-ID.16" tvg-chno="1016" tvg-name="雷霆881" tvg-id="1016" tvg-logo="https://iptv.yang-1989.xyz/logo/雷霆881.webp" group-title="CN",雷霆881
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://xteve.yhlee.net/stream/89a337e3b226aaa565b5e396bec43642
+http://xteve.yhlee.net/stream/346e6af35e86d292763805c10a57a642
 #EXTINF:0 channelID="x-ID.17" tvg-chno="1017" tvg-name="叱咤903" tvg-id="1017" tvg-logo="https://iptv.yang-1989.xyz/logo/叱咤903.webp" group-title="CN",叱咤903
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://xteve.yhlee.net/stream/8efc1f68858bd867400865e423a6e0a0
+http://xteve.yhlee.net/stream/b25208b030f0ad9ad013401ac58e850b
 #EXTINF:0 channelID="x-ID.18" tvg-chno="1018" tvg-name="AM864" tvg-id="1018" tvg-logo="https://iptv.yang-1989.xyz/logo/AM864.webp" group-title="CN",AM864
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
-http://xteve.yhlee.net/stream/aa96fc8a1c134c1eadf5f0d728e2c939
+http://xteve.yhlee.net/stream/edb9d19db703dae14db67fcaefeeca99
 #EXTINF:0 channelID="x-ID.19" tvg-chno="1019" tvg-name="RTHK 31" tvg-id="1019" tvg-logo="https://www.rthk.hk/img/tv_logo_31_s.svg" group-title="CN",RTHK 31
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://xteve.yhlee.net/stream/a38aae8375802c177573e0e2c84973a9
@@ -2911,6 +2911,159 @@ http://46.4.77.157:4003/stream/8bdca4ff54069d62b95f2dff5d0755cb
 #EXTINF:0 channelID="x-ID.148" tvg-chno="388" tvg-name="388: PixL" tvg-id="388" tvg-logo="https://static.epg.best/us/PixLTV.us.png" group-title="DE",388: PixL
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://46.4.77.157:4003/stream/53cfe9aa58df0caca8ae8be772620163
+#EXTINF:0 channelID="x-ID.111" tvg-chno="1001" tvg-name="ETV" tvg-id="1001" tvg-logo="https://eestielu.goodnews.ee/wp-content/uploads/sites/2/2014/05/ETV-logo.jpg" group-title="EE",ETV
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://kava.uf0.space/stream/d9cfa6b8e5945c62d2ef0ed6732cdd9e
+#EXTINF:0 channelID="x-ID.113" tvg-chno="1002" tvg-name="ETV 2 HD" tvg-id="1002" tvg-logo="data:image/png;base64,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" group-title="EE",ETV 2 HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://kava.uf0.space/stream/78b5319149f6a5632e67f26b675d665d
+#EXTINF:0 channelID="x-ID.114" tvg-chno="1003" tvg-name="ETV+ HD" tvg-id="1003" tvg-logo="https://objektiiv.ee/app/uploads/2021/02/etv-1068x662.jpg" group-title="EE",ETV+ HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://kava.uf0.space/stream/f7e999269185cb1f8207599d49e10a9a
+#EXTINF:0 channelID="x-ID.116" tvg-chno="1005" tvg-name="Kanal 2 HD" tvg-id="1005" tvg-logo="data:image/png;base64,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" group-title="EE",Kanal 2 HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://kava.uf0.space/stream/a2407f401d769f684eb377c5243e9dcf
+#EXTINF:0 channelID="x-ID.112" tvg-chno="1007" tvg-name="TV 3" tvg-id="1007" tvg-logo="data:image/png;base64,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" group-title="EE",TV 3
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://kava.uf0.space/stream/9da4d4e9545f955938f7c2d7c00b104e
+#EXTINF:0 channelID="x-ID.108" tvg-chno="1008" tvg-name="Kanal 11 HD" tvg-id="1008" tvg-logo="https://r-scale-23.static.go3.tv/scale/go3/webuploads/rest/upload/live/939632/images/7823459?dsth=512&dstw=512&srcmode=0&quality=65&type=0&srcx=1&srcy=1&srcw=1/1&srch=1/1" group-title="EE",Kanal 11 HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://kava.uf0.space/stream/753e9e3b001ea2ebef31913655c88cdb
+#EXTINF:0 channelID="x-ID.109" tvg-chno="1109" tvg-name="TV6 HD" tvg-id="1109" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/TV6_Viasat.svg/200px-TV6_Viasat.svg.png" group-title="EE",TV6 HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://kava.uf0.space/stream/73f876417ee3c512c18b36f4ce301ea6
+#EXTINF:0 channelID="x-ID.110" tvg-chno="1110" tvg-name="WRC" tvg-id="1110" tvg-logo="https://i.imgur.com/fFABmOU.png" group-title="EE",WRC
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://kava.uf0.space/stream/8acb03e08c9abb0fdd4341cfc3dc9df9
+#EXTINF:0 channelID="x-ID.115" tvg-chno="1111" tvg-name="Kanal 12 HD" tvg-id="1111" tvg-logo="https://sport.goodnews.ee/wp-content/uploads/sites/10/2014/02/Kanal12-logo.png" group-title="EE",Kanal 12 HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://kava.uf0.space/stream/addd215d1f6b0f201f52c5fa8598b6c8
+#EXTINF:0 channelID="x-ID.0" tvg-chno="1000" tvg-name="CBNC INDONESIA HD" tvg-id="1000" tvg-logo="http://192.168.99.40:9981/imagecache/109" group-title="ID",CBNC INDONESIA HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://103.198.93.155:8887/stream/f3199385be38d2ad15e90b7535ffde94
+#EXTINF:0 channelID="x-ID.1" tvg-chno="1001" tvg-name="CNN INDONESIA HD" tvg-id="1001" tvg-logo="http://192.168.99.40:9981/imagecache/108" group-title="ID",CNN INDONESIA HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://103.198.93.155:8887/stream/37dbb59d187d5f5f7a8f6f5fa6964c19
+#EXTINF:0 channelID="x-ID.2" tvg-chno="1002" tvg-name="GTV HD" tvg-id="1002" tvg-logo="http://192.168.99.40:9981/imagecache/53" group-title="ID",GTV HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://103.198.93.155:8887/stream/926c0c280ad852dd9fae8c1ee57e3bca
+#EXTINF:0 channelID="x-ID.3" tvg-chno="1003" tvg-name="INDOSIAR HD" tvg-id="1003" tvg-logo="http://192.168.99.40:9981/imagecache/105" group-title="ID",INDOSIAR HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://103.198.93.155:8887/stream/4d234951a8eb3a2e7e6cb602d4968c1a
+#EXTINF:0 channelID="x-ID.4" tvg-chno="1004" tvg-name="iNews HD" tvg-id="1004" tvg-logo="http://192.168.99.40:9981/imagecache/54" group-title="ID",iNews HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://103.198.93.155:8887/stream/133e3fa16502cf44beadd6e3278b3d5e
+#EXTINF:0 channelID="x-ID.5" tvg-chno="1005" tvg-name="KOMPASTV HD" tvg-id="1005" tvg-logo="http://192.168.99.40:9981/imagecache/50" group-title="ID",KOMPASTV HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://103.198.93.155:8887/stream/243ea00677fd0a0c45b6779fd2afc7fe
+#EXTINF:0 channelID="x-ID.6" tvg-chno="1006" tvg-name="MENTARI HD" tvg-id="1006" tvg-logo="http://192.168.99.40:9981/imagecache/47" group-title="ID",MENTARI HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://103.198.93.155:8887/stream/a308dd821001ce816fa2d5ab0a774263
+#EXTINF:0 channelID="x-ID.7" tvg-chno="1007" tvg-name="MNCTV HD" tvg-id="1007" tvg-logo="http://192.168.99.40:9981/imagecache/52" group-title="ID",MNCTV HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://103.198.93.155:8887/stream/8fbd84d4c5f517215060270bc7d7dd3a
+#EXTINF:0 channelID="x-ID.8" tvg-chno="1008" tvg-name="MOJI HD" tvg-id="1008" tvg-logo="http://192.168.99.40:9981/imagecache/46" group-title="ID",MOJI HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://103.198.93.155:8887/stream/c5f90b6e497d8d33a0541ef8315260d8
+#EXTINF:0 channelID="x-ID.9" tvg-chno="1009" tvg-name="Nusantara TV" tvg-id="1009" tvg-logo="http://192.168.99.40:9981/imagecache/76" group-title="ID",Nusantara TV
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://103.198.93.155:8887/stream/2f5d28289708265eb60ebb239e7d86bc
+#EXTINF:0 channelID="x-ID.10" tvg-chno="1010" tvg-name="RCTI HD" tvg-id="1010" tvg-logo="http://192.168.99.40:9981/imagecache/51" group-title="ID",RCTI HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://103.198.93.155:8887/stream/7afc341b87717e0717458178b696d929
+#EXTINF:0 channelID="x-ID.11" tvg-chno="1011" tvg-name="REPUBLIKA TV" tvg-id="1011" tvg-logo="http://192.168.99.40:9981/imagecache/72" group-title="ID",REPUBLIKA TV
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://103.198.93.155:8887/stream/ff0d754d3852fbb0a60aa6a64e5c43e5
+#EXTINF:0 channelID="x-ID.12" tvg-chno="1012" tvg-name="SCTV HD" tvg-id="1012" tvg-logo="http://192.168.99.40:9981/imagecache/44" group-title="ID",SCTV HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://103.198.93.155:8887/stream/806e7cfcfe2fa2e54ade193a29ea020a
+#EXTINF:0 channelID="x-ID.13" tvg-chno="1013" tvg-name="SINPO TV HD" tvg-id="1013" tvg-logo="http://192.168.99.40:9981/imagecache/114" group-title="ID",SINPO TV HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://103.198.93.155:8887/stream/2a8c9b7048d95cb4630bce1bf3cfcf95
+#EXTINF:0 channelID="x-ID.14" tvg-chno="1014" tvg-name="TRANS7 HD" tvg-id="1014" tvg-logo="http://192.168.99.40:9981/imagecache/107" group-title="ID",TRANS7 HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://103.198.93.155:8887/stream/5a4cf899d018f2b1d0bff6e239f31a86
+#EXTINF:0 channelID="x-ID.15" tvg-chno="1015" tvg-name="TRANSTV HD" tvg-id="1015" tvg-logo="http://192.168.99.40:9981/imagecache/106" group-title="ID",TRANSTV HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://103.198.93.155:8887/stream/88012f74471e90cab5e2795700aff822
+#EXTINF:0 channelID="x-ID.16" tvg-chno="1016" tvg-name="TVRI DKI HD" tvg-id="1016" tvg-logo="http://192.168.99.40:9981/imagecache/113" group-title="ID",TVRI DKI HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://103.198.93.155:8887/stream/8dd9d21673ff86f84daf8246b07406a0
+#EXTINF:0 channelID="x-ID.17" tvg-chno="1017" tvg-name="TVRI Nasional" tvg-id="1017" tvg-logo="http://192.168.99.40:9981/imagecache/110" group-title="ID",TVRI Nasional
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://103.198.93.155:8887/stream/3fe5ac35f3c8f347c326f4b27235aad5
+#EXTINF:0 channelID="x-ID.18" tvg-chno="1018" tvg-name="TVRI Sport HD" tvg-id="1018" tvg-logo="http://192.168.99.40:9981/imagecache/111" group-title="ID",TVRI Sport HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://103.198.93.155:8887/stream/a364d4d7e54fec0d4b0e8fd82df803ce
+#EXTINF:0 channelID="x-ID.19" tvg-chno="1019" tvg-name="TVRI WORLD" tvg-id="1019" tvg-logo="http://192.168.99.40:9981/imagecache/112" group-title="ID",TVRI WORLD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://103.198.93.155:8887/stream/db263dd265c8039248d214d1eeeaae5c
+#EXTINF:0 channelID="x-ID.53" tvg-chno="1053" tvg-name="INDOSIAR HD Hellobox8" tvg-id="1053" tvg-logo="http://192.168.99.40:9981/imagecache/192" group-title="ID",INDOSIAR HD Hellobox8
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://103.198.93.155:8887/stream/6eabd0d2100e2b4aee22a57b64c78c98
+#EXTINF:0 channelID="x-ID.0" tvg-chno="1000" tvg-name="CBNC INDONESIA HD" tvg-id="1000" tvg-logo="http://192.168.99.40:9981/imagecache/109" group-title="ID",CBNC INDONESIA HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://158.140.175.101:8887/stream/f3199385be38d2ad15e90b7535ffde94
+#EXTINF:0 channelID="x-ID.1" tvg-chno="1001" tvg-name="CNN INDONESIA HD" tvg-id="1001" tvg-logo="http://192.168.99.40:9981/imagecache/108" group-title="ID",CNN INDONESIA HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://158.140.175.101:8887/stream/37dbb59d187d5f5f7a8f6f5fa6964c19
+#EXTINF:0 channelID="x-ID.2" tvg-chno="1002" tvg-name="GTV HD" tvg-id="1002" tvg-logo="http://192.168.99.40:9981/imagecache/53" group-title="ID",GTV HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://158.140.175.101:8887/stream/926c0c280ad852dd9fae8c1ee57e3bca
+#EXTINF:0 channelID="x-ID.3" tvg-chno="1003" tvg-name="INDOSIAR HD" tvg-id="1003" tvg-logo="http://192.168.99.40:9981/imagecache/105" group-title="ID",INDOSIAR HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://158.140.175.101:8887/stream/4d234951a8eb3a2e7e6cb602d4968c1a
+#EXTINF:0 channelID="x-ID.4" tvg-chno="1004" tvg-name="iNews HD" tvg-id="1004" tvg-logo="http://192.168.99.40:9981/imagecache/54" group-title="ID",iNews HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://158.140.175.101:8887/stream/133e3fa16502cf44beadd6e3278b3d5e
+#EXTINF:0 channelID="x-ID.5" tvg-chno="1005" tvg-name="KOMPASTV HD" tvg-id="1005" tvg-logo="http://192.168.99.40:9981/imagecache/50" group-title="ID",KOMPASTV HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://158.140.175.101:8887/stream/243ea00677fd0a0c45b6779fd2afc7fe
+#EXTINF:0 channelID="x-ID.6" tvg-chno="1006" tvg-name="MENTARI HD" tvg-id="1006" tvg-logo="http://192.168.99.40:9981/imagecache/47" group-title="ID",MENTARI HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://158.140.175.101:8887/stream/a308dd821001ce816fa2d5ab0a774263
+#EXTINF:0 channelID="x-ID.7" tvg-chno="1007" tvg-name="MNCTV HD" tvg-id="1007" tvg-logo="http://192.168.99.40:9981/imagecache/52" group-title="ID",MNCTV HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://158.140.175.101:8887/stream/8fbd84d4c5f517215060270bc7d7dd3a
+#EXTINF:0 channelID="x-ID.8" tvg-chno="1008" tvg-name="MOJI HD" tvg-id="1008" tvg-logo="http://192.168.99.40:9981/imagecache/46" group-title="ID",MOJI HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://158.140.175.101:8887/stream/c5f90b6e497d8d33a0541ef8315260d8
+#EXTINF:0 channelID="x-ID.9" tvg-chno="1009" tvg-name="Nusantara TV" tvg-id="1009" tvg-logo="http://192.168.99.40:9981/imagecache/76" group-title="ID",Nusantara TV
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://158.140.175.101:8887/stream/2f5d28289708265eb60ebb239e7d86bc
+#EXTINF:0 channelID="x-ID.10" tvg-chno="1010" tvg-name="RCTI HD" tvg-id="1010" tvg-logo="http://192.168.99.40:9981/imagecache/51" group-title="ID",RCTI HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://158.140.175.101:8887/stream/7afc341b87717e0717458178b696d929
+#EXTINF:0 channelID="x-ID.11" tvg-chno="1011" tvg-name="REPUBLIKA TV" tvg-id="1011" tvg-logo="http://192.168.99.40:9981/imagecache/72" group-title="ID",REPUBLIKA TV
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://158.140.175.101:8887/stream/ff0d754d3852fbb0a60aa6a64e5c43e5
+#EXTINF:0 channelID="x-ID.12" tvg-chno="1012" tvg-name="SCTV HD" tvg-id="1012" tvg-logo="http://192.168.99.40:9981/imagecache/44" group-title="ID",SCTV HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://158.140.175.101:8887/stream/806e7cfcfe2fa2e54ade193a29ea020a
+#EXTINF:0 channelID="x-ID.13" tvg-chno="1013" tvg-name="SINPO TV HD" tvg-id="1013" tvg-logo="http://192.168.99.40:9981/imagecache/114" group-title="ID",SINPO TV HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://158.140.175.101:8887/stream/2a8c9b7048d95cb4630bce1bf3cfcf95
+#EXTINF:0 channelID="x-ID.14" tvg-chno="1014" tvg-name="TRANS7 HD" tvg-id="1014" tvg-logo="http://192.168.99.40:9981/imagecache/107" group-title="ID",TRANS7 HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://158.140.175.101:8887/stream/5a4cf899d018f2b1d0bff6e239f31a86
+#EXTINF:0 channelID="x-ID.15" tvg-chno="1015" tvg-name="TRANSTV HD" tvg-id="1015" tvg-logo="http://192.168.99.40:9981/imagecache/106" group-title="ID",TRANSTV HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://158.140.175.101:8887/stream/88012f74471e90cab5e2795700aff822
+#EXTINF:0 channelID="x-ID.16" tvg-chno="1016" tvg-name="TVRI DKI HD" tvg-id="1016" tvg-logo="http://192.168.99.40:9981/imagecache/113" group-title="ID",TVRI DKI HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://158.140.175.101:8887/stream/8dd9d21673ff86f84daf8246b07406a0
+#EXTINF:0 channelID="x-ID.17" tvg-chno="1017" tvg-name="TVRI Nasional" tvg-id="1017" tvg-logo="http://192.168.99.40:9981/imagecache/110" group-title="ID",TVRI Nasional
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://158.140.175.101:8887/stream/3fe5ac35f3c8f347c326f4b27235aad5
+#EXTINF:0 channelID="x-ID.18" tvg-chno="1018" tvg-name="TVRI Sport HD" tvg-id="1018" tvg-logo="http://192.168.99.40:9981/imagecache/111" group-title="ID",TVRI Sport HD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://158.140.175.101:8887/stream/a364d4d7e54fec0d4b0e8fd82df803ce
+#EXTINF:0 channelID="x-ID.19" tvg-chno="1019" tvg-name="TVRI WORLD" tvg-id="1019" tvg-logo="http://192.168.99.40:9981/imagecache/112" group-title="ID",TVRI WORLD
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://158.140.175.101:8887/stream/db263dd265c8039248d214d1eeeaae5c
+#EXTINF:0 channelID="x-ID.53" tvg-chno="1053" tvg-name="INDOSIAR HD Hellobox8" tvg-id="1053" tvg-logo="http://192.168.99.40:9981/imagecache/192" group-title="ID",INDOSIAR HD Hellobox8
+#EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
+http://158.140.175.101:8887/stream/6eabd0d2100e2b4aee22a57b64c78c98
 #EXTINF:0 channelID="x-ID.43" tvg-chno="1043" tvg-name="UK-4K: SYFY" tvg-id="1043" tvg-logo="http://vodkom.com:25461/Logo/UK/LOGO/SYFY.png" group-title="IN",UK-4K: SYFY
 #EXTVLCOPT:http-user-agent=VLC/3.0.20 LibVLC/3.0.20
 http://144.24.131.5/stream/9a7347f4f25378aff3e8ac266bbac18e
